@@ -10,6 +10,8 @@ import { Analytics } from "@vercel/analytics/next";
 import { JsonLd } from "@/components/JsonLd";
 import { WhatsAppFab } from "@/components/WhatsAppFab";
 import { GTM_ID } from "@/lib/analytics";
+import { CookieConsent } from "@/components/CookieConsent";
+import { CONSENT_KEY, CONSENT_REQUIRED_REGIONS } from "@/lib/consent";
 import { SITE, organizationSchema } from "@/lib/seo";
 
 const poppins = Poppins({
@@ -66,9 +68,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         {/* Google tag (GTM container) — exactly one per page, at the top of <head>.
             dataLayer is initialised before gtm.js loads. */}
+        {/* Consent Mode v2 defaults, set before GTM loads: denied in the EEA/UK/CH
+            until the visitor chooses, granted elsewhere. A stored choice
+            (components/CookieConsent.tsx) is re-applied on every page load. */}
         <Script id="gtm-init" strategy="beforeInteractive">
           {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500,region:${JSON.stringify(CONSENT_REQUIRED_REGIONS)}});
+gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});
+try{var c=JSON.parse(localStorage.getItem('${CONSENT_KEY}'));if(c&&c.v===1){var a=c.analytics?'granted':'denied',m=c.marketing?'granted':'denied';gtag('consent','update',{analytics_storage:a,ad_storage:m,ad_user_data:m,ad_personalization:m});}}catch(e){}
 gtag('js', new Date());`}
         </Script>
         <Script
@@ -78,42 +86,7 @@ gtag('js', new Date());`}
         />
       </head>
       <body className="flex min-h-full flex-col font-sans">
-        {/* GTM fallback for visitors with JavaScript disabled */}
-        <noscript>
-          <iframe
-            src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
-            height="0"
-            width="0"
-            style={{ display: "none", visibility: "hidden" }}
-            title="Google Tag Manager"
-          />
-        </noscript>
-        {/* Meta Pixel */}
-        <Script id="meta-pixel" strategy="lazyOnload">
-          {`
-            !function(f,b,e,v,n,t,s)
-            {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-            n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-            if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-            n.queue=[];t=b.createElement(e);t.async=!0;
-            t.src=v;s=b.getElementsByTagName(e)[0];
-            s.parentNode.insertBefore(t,s)}(window, document,'script',
-            'https://connect.facebook.net/en_US/fbevents.js');
-            fbq('init', '28757198127235681');
-            fbq('track', 'PageView');
-          `}
-        </Script>
-        <noscript>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            height="1"
-            width="1"
-            style={{ display: "none" }}
-            src="https://www.facebook.com/tr?id=28757198127235681&ev=PageView&noscript=1"
-            alt=""
-          />
-        </noscript>
-
+        {/* Meta Pixel loads from CookieConsent, only when marketing is allowed. */}
         <JsonLd data={organizationSchema()} />
         <Navbar />
         <FloatingNavbar />
@@ -121,6 +94,7 @@ gtag('js', new Date());`}
         <Finalcta />
         <Footer />
         <WhatsAppFab />
+        <CookieConsent />
         <Analytics />
       </body>
     </html>

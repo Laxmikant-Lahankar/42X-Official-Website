@@ -1,4 +1,6 @@
 "use client";
+
+import { openCookieSettings } from "@/lib/consent";
 import React from "react";
 import { motion } from "motion/react";
 import {
@@ -229,6 +231,18 @@ export const Footer = () => {
                     </a>
                   </li>
                 ))}
+                <li>
+                  <button
+                    type="button"
+                    onClick={openCookieSettings}
+                    className="group inline-flex items-center text-sm text-neutral-400 hover:text-white transition-colors duration-150"
+                  >
+                    <span className="relative">
+                      Cookie settings
+                      <span className="absolute bottom-0 left-0 w-0 h-px bg-white transition-all duration-200 group-hover:w-full" />
+                    </span>
+                  </button>
+                </li>
               </ul>
             </div>
             )}

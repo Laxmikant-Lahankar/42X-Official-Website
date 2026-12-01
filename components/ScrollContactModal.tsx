@@ -1,5 +1,7 @@
 "use client";
 
+import { SpamTrap, readSpamTrap } from "@/components/SpamTrap";
+
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { CheckCircle2, Sparkles, X } from "lucide-react";
@@ -128,6 +130,7 @@ export default function ScrollContactModal() {
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const form = e.currentTarget;
 
     if (
       !formData.name.trim() ||
@@ -154,7 +157,7 @@ export default function ScrollContactModal() {
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({ ...formData, ...readSpamTrap(form) }),
       });
 
       if (!res.ok) {
@@ -264,6 +267,7 @@ export default function ScrollContactModal() {
 
             {/* Form */}
             <form className="mt-4 flex flex-col gap-3.5" onSubmit={handleSubmit}>
+          <SpamTrap />
               {/* Name */}
               <div>
                 <label htmlFor="modal-name" className={labelClass}>

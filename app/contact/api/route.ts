@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { ConfidentialClientApplication } from "@azure/msal-node";
+import { checkLead } from "@/lib/spam";
 
 const ALLOWED_COURSES = [
   "sap",
@@ -41,9 +42,26 @@ async function getGraphToken(): Promise<string> {
 }
 
 export async function POST(req: NextRequest) {
-  const { name, email, phone, course, experienceLevel } = await req.json();
+  let body: Record<string, unknown>;
+  try {
+    body = await req.json();
+  } catch {
+    return NextResponse.json({ error: "Invalid request" }, { status: 400 });
+  }
+  const { course, experienceLevel } = body as { course?: string; experienceLevel?: string };
 
-  if (!name || !email || !phone || !course || !experienceLevel) {
+  // Spam checks (honeypot, fill time, field formats). Bots get a fake success.
+  const verdict = checkLead(body);
+  if (!verdict.ok) {
+    if (verdict.kind === "bot") {
+      console.warn("Lead dropped as spam:", verdict.reason);
+      return NextResponse.json({ success: true });
+    }
+    return NextResponse.json({ error: verdict.message }, { status: 400 });
+  }
+  const { name, email, phone } = verdict;
+
+  if (!course || !experienceLevel) {
     return NextResponse.json({ error: "Missing fields" }, { status: 400 });
   }
 
@@ -68,13 +86,13 @@ export async function POST(req: NextRequest) {
         body: JSON.stringify({
           fields: {
             // Built-in first column — kept filled as a fallback/fallback display value
-            Title: name.trim(),
+            Title: name,
             // Custom column added separately; internal name usually differs from the
             // "Full Name" label because of the space — confirm via List settings →
             // click the column → check "Field=" in the URL. Swap this key if different.
-            FullName: name.trim(),
-            Email: email.trim(),
-            contact_number: phone.trim(),
+            FullName: name,
+            Email: email,
+            contact_number: phone,
             Course: course,
             Experience_level: experienceLevel,
           },

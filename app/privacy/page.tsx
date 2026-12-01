@@ -14,7 +14,7 @@ export const metadata: Metadata = pageMeta({
 
 export default function PrivacyPage() {
   return (
-    <LegalPage title="Privacy Policy" updated="24 November 2026">
+    <LegalPage title="Privacy Policy" updated="1 December 2026">
       <p>
         This policy explains what information 42X Academy (&ldquo;we&rdquo;,
         &ldquo;us&rdquo;) collects when you use {SITE.url.replace("https://", "")},
@@ -70,20 +70,28 @@ export default function PrivacyPage() {
         <li>
           <strong>Google Analytics</strong> (through Google Tag Manager) shows
           us how visitors find and use the site, such as which pages are
-          visited and which buttons are clicked. It uses cookies. You can opt
-          out with Google&apos;s{" "}
-          <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">
-            Analytics opt-out add-on
-          </a>{" "}
-          or by blocking cookies in your browser.
+          visited and which buttons are clicked. It sets cookies only if analytics
+          cookies are allowed. If they are not, Google&apos;s tags send only
+          limited signals without cookies.
         </li>
         <li>
           <strong>Meta Pixel</strong> (Facebook / Instagram) helps us measure our
           ads and show them to people who may be interested. Meta may use cookies
-          for this. You can manage ad preferences in your Meta account settings
-          and block cookies in your browser.
+          for this. It loads only if marketing cookies are allowed.
         </li>
       </ul>
+
+      <h2>Your cookie choices</h2>
+      <p>
+        When you first visit, a cookie message lets you accept all cookies,
+        reject them, or choose by category (analytics and marketing). Necessary
+        storage that keeps the site working is always on. For visitors in the
+        European Economic Area, the UK and Switzerland, analytics and
+        advertising cookies stay off until they choose. Elsewhere, they are on
+        unless you reject them. You can change your choice at any time with
+        the &quot;Cookie settings&quot; link at the bottom of every page. Your
+        choice is saved in your browser&apos;s local storage.
+      </p>
 
       <h2>How long we keep it</h2>
       <p>

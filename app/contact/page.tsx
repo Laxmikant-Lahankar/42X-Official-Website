@@ -1,5 +1,7 @@
 "use client";
 
+import { SpamTrap, readSpamTrap } from "@/components/SpamTrap";
+
 import { Suspense, useEffect, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { createPortal } from "react-dom";
@@ -120,6 +122,7 @@ function ContactContent() {
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const form = e.currentTarget;
     setErrorMessage("");
 
     if (
@@ -148,7 +151,7 @@ function ContactContent() {
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({ ...formData, ...readSpamTrap(form) }),
       });
 
       if (!res.ok) {
@@ -225,6 +228,7 @@ function ContactContent() {
 
         {/* Form */}
         <form className="flex flex-col gap-4" onSubmit={handleSubmit}>
+          <SpamTrap />
           {/* Name */}
           <div>
             <label htmlFor="name" className={labelClass}>

@@ -1,5 +1,7 @@
 "use client";
 
+import { SpamTrap, readSpamTrap } from "@/components/SpamTrap";
+
 import { useState, useEffect, useRef } from "react";
 import { getUserData, saveUserData } from "@/lib/userSession";
 import { trackEvent } from "@/lib/analytics";
@@ -81,6 +83,7 @@ const triggerDownload = () => {
 
 const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
   e.preventDefault();
+  const form = e.currentTarget;
   setError("");
 
   if (
@@ -110,6 +113,7 @@ const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
         phone: formData.phone,
         course: courseSlug,
         experienceLevel: formData.experienceLevel,
+        ...readSpamTrap(form),
       }),
     });
 
@@ -228,6 +232,7 @@ const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
           </p>
 
           <form className="mt-6 flex flex-col gap-4" onSubmit={handleSubmit}>
+            <SpamTrap />
             <div className="flex flex-col gap-1.5">
               <label className="text-xs text-[#94A3B8]">
                 Name <span className="text-red-400">*</span>
