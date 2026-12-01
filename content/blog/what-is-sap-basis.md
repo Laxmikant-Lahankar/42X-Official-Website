@@ -161,6 +161,8 @@ A completion certificate from 42X shows you finished our training. It is not an 
 
 42X Academy is an independent training provider and is not affiliated with SAP SE.
 
+Preparing for interviews? Our [SAP BASIS interview questions](/blog/sap-basis-interview-questions) guide covers architecture, transports, users, jobs, monitoring and troubleshooting scenarios.
+
 ## Next step
 
 If you are weighing BASIS against ABAP or a functional module, a short conversation usually settles it. [Book a free session](/contact?intent=demo) and a mentor will look at your background with you. Call or WhatsApp +91 84848 34242 for current fees and batch dates.

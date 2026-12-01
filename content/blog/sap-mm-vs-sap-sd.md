@@ -85,6 +85,8 @@ Special procurement covers cases where the simple "buy and receive" flow does no
 
 The last two are where MM starts to overlap with SD, which we come back to below.
 
+For every step of the buying cycle with its T-codes and accounting entries, see our [SAP P2P process walkthrough](/blog/sap-p2p-process-with-tcodes).
+
 ## What SAP SD does: order-to-cash
 
 SAP SD covers the order-to-cash cycle. A customer asks for a price, receives a quotation and places a sales order. The order is checked for price, availability and credit. Goods are picked, packed and shipped through an outbound delivery. Finally, a billing document creates the customer invoice and the receivable in finance.

@@ -149,6 +149,8 @@ Classes run live online for students anywhere, and in a classroom on J.M. Road, 
 
 42X Academy is an independent training provider and is not affiliated with SAP SE.
 
+Preparing for interviews? Our [SAP EWM interview questions](/blog/sap-ewm-interview-questions) guide covers structure, inbound, outbound, RF and scenario questions.
+
 ## Next step
 
 If you are deciding between staying with WM, moving to EWM or starting fresh, a short conversation helps. [Book a free session](/contact?intent=demo) with a mentor, online or at our J.M. Road centre, to talk through your background and the EWM track. For current fees and batch dates, WhatsApp +91 84848 34242.
