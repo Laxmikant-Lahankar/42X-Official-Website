@@ -156,7 +156,7 @@ Experienced candidates are often asked about the advanced functions. These are t
 
 ### What is cross-docking in EWM?
 
-Cross-docking moves goods from receiving to shipping with little or no storage in between. EWM supports planned cross-docking, where the flow is known in advance, and opportunistic cross-docking, where the system spots that incoming stock can serve a waiting outbound requirement.
+Cross-docking moves goods from receiving to shipping with little or no storage in between. EWM supports planned forms, such as transportation cross-docking and merchandise distribution, and opportunistic forms, such as push deployment and pick from goods receipt, where the system spots that incoming stock can serve a waiting outbound requirement.
 
 ### What is slotting?
 

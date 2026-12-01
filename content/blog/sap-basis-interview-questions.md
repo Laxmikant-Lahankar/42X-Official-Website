@@ -182,7 +182,7 @@ The Internet Communication Manager (ICM) handles HTTP and HTTPS communication fo
 
 ### How do you start and stop an SAP system?
 
-On the operating system level, the sapcontrol tool is used, for example with the StartSystem and StopSystem functions for a whole system. Start-up follows an order: database first, then central services (ASCS), then the application server instances; stopping runs in reverse.
+On the operating system level, the sapcontrol tool is used, for example with the StartSystem and StopSystem functions for a whole system. The database and the central services (ASCS) must be running before the application server instances start; stopping runs in reverse, with the application servers first.
 
 ## Quick reference: SAP BASIS T-codes for interviews
 
