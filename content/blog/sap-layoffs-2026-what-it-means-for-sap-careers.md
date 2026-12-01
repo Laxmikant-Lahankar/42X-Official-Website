@@ -83,6 +83,8 @@ SAP's official timeline keeps migration work on the agenda. Mainstream maintenan
 
 **The deadline is SAP's own.** In its [February 2020 announcement](https://news.sap.com/2020/02/sap-s4hana-maintenance-2040-clarity-choice-sap-business-suite-7/), SAP said mainstream maintenance for core SAP Business Suite 7 applications (the suite that includes ECC) runs to the end of 2027. Optional extended maintenance runs to the end of 2030, at a premium of two percentage points on the maintenance basis. SAP committed to maintaining S/4HANA through the end of 2040.
 
+Our guide to [SAP ECC end of support in 2027](/blog/sap-ecc-end-of-support-2027) explains these dates, and what happens after 2030, in more detail.
+
 **Many customers are mid-journey.** [SAPinsider's 2026 benchmark](https://sapinsider.org/blogs/sap-s4hana-erp-migration-trends-2026/) (2 April 2026) found that 55% of respondents have deployed S/4HANA or S/4HANA Cloud, but "only 34% have fully transitioned". It estimates that 20,000–25,000 legacy SAP ERP customers are not yet licensed for S/4HANA, and expects this to create a "talent bottleneck". 39% pointed to the 2027 deadline as a factor in their ERP strategy.
 
 **Projects are hard, and people are the constraint.** An ISG survey of 200 senior decision-makers, reported by [The Register on 5 February 2026](https://www.theregister.com/2026/02/05/sap_migrations_research/), found that "nearly 60%" of SAP migration projects are delayed and over budget. An ISG analyst said: "A lot of the delays are caused by people, not necessarily the technology." The same article cites Gartner data that 39% of SAP's 35,000 ECC customers had not migrated as of Q4 2024.

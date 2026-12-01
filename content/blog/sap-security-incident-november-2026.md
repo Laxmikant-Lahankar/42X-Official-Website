@@ -114,6 +114,8 @@ These are high-level steps drawn from SAP, CISA and researcher guidance. Your ow
 
 Every item on that checklist is everyday SAP BASIS work: applying notes and support packages, upgrading kernels, managing users and roles, configuring the Gateway and Web Dispatcher, and monitoring systems. Weeks like this show why companies running SAP need people who understand the platform, not just the business processes on top of it.
 
+BASIS teams also run the database work and system conversions behind S/4HANA migrations. Our guide to [SAP ECC end of support in 2027](/blog/sap-ecc-end-of-support-2027) explains the deadlines driving that work.
+
 If you are new to this area, start with our guide [what is SAP BASIS](/blog/what-is-sap-basis), which explains the role and daily tasks. Our [SAP BASIS course](/courses/sap-basis) covers users and roles, transports, background jobs, HANA, monitoring, patches, kernel upgrades and security basics over about 12.5 weeks. Developers can look at the [SAP ABAP course](/courses/sap-abap) and our roadmap on [how to become an SAP ABAP developer](/blog/how-to-become-sap-abap-developer). Not sure which track suits you? Read [which SAP module to choose](/blog/which-sap-module-to-choose) or compare all [courses](/courses).
 
 A training course is a starting point, not a security certification. Our course certificate is not an SAP certification.

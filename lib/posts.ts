@@ -17,6 +17,7 @@ const BLOG_SCENES: Record<string, SceneId> = {
   "sap-classes-in-pune": "warehouse",
   "sap-layoffs-2026-what-it-means-for-sap-careers": "o2c",
   "sap-security-incident-november-2026": "basis",
+  "sap-ecc-end-of-support-2027": "p2p",
 };
 
 const dir = path.join(process.cwd(), "content/blog");

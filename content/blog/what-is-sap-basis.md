@@ -118,6 +118,8 @@ What changes for you as a learner:
 
 The exact responsibilities in a RISE contract differ by customer, so read job descriptions carefully rather than assuming. Adjacent skills worth adding over time include **security and governance, risk and compliance (GRC)**, **SAP Business Technology Platform (BTP) administration**, and general **cloud fundamentals**. We are deliberately not quoting demand statistics here, because we have not found reliable, dated public data on BASIS hiring.
 
+For a current example of the security side of the job, see our explainer on the [November 2026 SAP security news](/blog/sap-security-incident-november-2026). For the deadlines behind today's migration projects, see [SAP ECC end of support in 2027](/blog/sap-ecc-end-of-support-2027).
+
 ## Who BASIS suits, and who should look elsewhere
 
 BASIS suits people who like systems more than business processes: sysadmins, database or network engineers, IT support staff and IT graduates who enjoy diagnosing problems. If you would rather write code, ABAP is a better fit. If you prefer business processes, a functional module such as MM, SD or EWM will suit you more.

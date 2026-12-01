@@ -113,6 +113,8 @@ Three cautions apply:
 
 At the time of writing (November 2026), the end-of-May-2026 date in that announcement has passed. Many blog posts still quote other dates, such as "2025" or "2027". Treat any date that does not link to an SAP source with care.
 
+The wider ECC maintenance dates (2027 and 2030) are separate from the WM timeline. Our guide to [SAP ECC end of support](/blog/sap-ecc-end-of-support-2027) explains them.
+
 ## What this means if you are learning today
 
 If you are starting now, learn EWM. It is SAP's direction for warehousing in S/4HANA, and new warehouse projects on S/4HANA are generally EWM or Stock Room Management. Classic WM knowledge is still useful for understanding legacy systems and supporting migrations, but it should not be your main skill.

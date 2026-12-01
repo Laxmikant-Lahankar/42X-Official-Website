@@ -116,6 +116,8 @@ That said, the five tracks we teach are not narrow choices. MM and SD both post 
 
 If you want to explore before committing, SAP offers free, self-paced learning on [SAP Learning](https://learning.sap.com/). The [SAP S/4HANA Sales overview](https://learning.sap.com/products/supply-chain-management/sales) is a good example of how SAP describes a module in its own words. Technical readers can try the free tutorials on the [SAP Developer Center](https://developers.sap.com/learn/).
 
+**Why S/4HANA skills matter right now.** SAP's mainstream maintenance for ECC ends in 2027, so many companies are moving to S/4HANA. Our guide to [SAP ECC end of support](/blog/sap-ecc-end-of-support-2027) explains the dates, and our analysis of the [reported SAP layoffs](/blog/sap-layoffs-2026-what-it-means-for-sap-careers) explains why job cuts at SAP itself are a separate question from demand for SAP skills.
+
 ## Mistakes to avoid when picking a module
 
 Most bad module choices come from the same few mistakes: following hype or salary rumours, forcing yourself into ABAP without enjoying code, ignoring how modules connect, and trusting institutes that promise placement or official certification. Avoid these and your choice is already better than most.

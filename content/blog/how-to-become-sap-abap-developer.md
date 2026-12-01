@@ -111,6 +111,8 @@ Debugging is a daily skill, not a final chapter. Learn the ABAP debugger properl
 
 Classic ABAP still runs a huge amount of existing custom code, and that code needs maintaining, fixing and migrating. New extension work, however, is moving toward a "clean core" approach using ABAP Cloud. Learn the classic foundations first, then add ABAP Cloud and the RESTful Application Programming Model (RAP) as your next step.
 
+Much of that migration work is driven by SAP's maintenance timeline for ECC, explained in our guide to [SAP ECC end of support in 2027](/blog/sap-ecc-end-of-support-2027).
+
 ### What ABAP Cloud is
 
 ABAP Cloud is SAP's current development model for extensions that stay upgrade-safe. In practice it combines:
