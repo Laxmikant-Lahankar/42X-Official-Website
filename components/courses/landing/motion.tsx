@@ -80,7 +80,9 @@ export function CountUp({
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true });
   const reduce = useReducedMotion();
-  const [animated, setValue] = useState(0);
+  // Start at the final value so the server HTML (and crawlers) read the real
+  // number; the count-up from 0 only plays once the stat scrolls into view.
+  const [animated, setValue] = useState(to);
   const value = reduce ? to : animated;
 
   useEffect(() => {
@@ -95,12 +97,9 @@ export function CountUp({
 
   return (
     <span ref={ref}>
-      <span className="sr-only">{`${prefix}${to}${suffix}`}</span>
-      <span aria-hidden="true">
-        {prefix}
-        {value}
-        {suffix}
-      </span>
+      {prefix}
+      {value}
+      {suffix}
     </span>
   );
 }
