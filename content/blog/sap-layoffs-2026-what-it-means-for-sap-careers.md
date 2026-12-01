@@ -127,4 +127,4 @@ You can compare all tracks, including SD and BASIS, on the [courses page](/cours
 
 ## Next step
 
-If this news has you rethinking your plans, talk it through before you decide anything. [Book a free session](/contact?intent=demo) with a mentor, online from anywhere or at our J.M. Road centre in Pune, and we will help you work out which SAP skills fit your background.
+If this news has you rethinking your plans, talk it through before you decide anything. [Book a free session](/contact?intent=demo&src=blog-sap-layoffs-2026-what-it-means-for-sap-careers-body) with a mentor, online from anywhere or at our J.M. Road centre in Pune, and we will help you work out which SAP skills fit your background.

@@ -10,6 +10,7 @@ secondaryKeywords:
   - SAP MM P2P process S/4HANA
   - three-way match in SAP
   - GR/IR account in SAP
+  - SAP MM tcodes for P2P
 date: 2026-12-01T12:00:00.000+05:30
 title: "SAP P2P Process Step by Step: Procure-to-Pay with T-codes in S/4HANA"
 intro: "The SAP P2P (procure-to-pay) process is the chain of steps a company follows to buy goods or services and pay for them: purchase requisition, purchase order, goods receipt, invoice verification and payment. This walkthrough explains each step in SAP S/4HANA, the transaction codes and Fiori apps used, the accounting entries behind them and the problems that come up most often, so you can follow a purchase from request to payment."
@@ -58,11 +59,13 @@ Every P2P step reads master data, so most P2P problems start here. Three objects
 
 Source lists (ME01) can restrict which suppliers may be used for a material. Interviewers often ask about this, so it is worth knowing.
 
+The process also runs inside an organizational structure. Purchasing happens in a **purchasing organization**, by a **purchasing group** (the buyer or team), for a **plant** and **storage location**, and the accounting entries land in a **company code**. Getting these assignments right is a big part of MM configuration.
+
 ## Step 1: Purchase requisition (ME51N)
 
 A purchase requisition is an internal request for goods or services. It is not sent to the supplier. A user creates it in ME51N, or materials requirements planning (MRP) creates it automatically when stock is short.
 
-The requisition records the material, quantity, delivery date, plant and, often, the account assignment, such as a cost center for items that are consumed rather than stocked. ME52N changes a requisition and ME53N displays it. Depending on value or category, a release (approval) strategy may require someone to approve it before it can become a purchase order.
+The requisition records the material, quantity, delivery date, plant and, often, the account assignment, such as a cost center for items that are consumed rather than stocked. ME52N changes a requisition and ME53N displays it. Depending on value or category, a release (approval) strategy may require someone to approve it, in ME54N, before it can become a purchase order.
 
 ## Step 2: Choosing a source of supply
 
@@ -70,11 +73,13 @@ Choosing a source means deciding which supplier to buy from and at what price. F
 
 The classic quotation steps are: request for quotation (ME41), entering the quotations received (ME47) and comparing prices (ME49). Many companies now run sourcing in dedicated tools, but knowing these steps helps in interviews and on older processes.
 
+For regular purchases, companies also use long-term agreements: **contracts** (ME31K), which fix prices or values over a period, and **scheduling agreements** (ME31L), which set delivery schedules over time. Purchase orders or delivery schedules then refer to them.
+
 ## Step 3: Purchase order (ME21N)
 
 The purchase order (PO) is the formal order sent to the supplier. It commits the company to buy at the agreed price and terms. It is created in ME21N, usually with reference to a requisition, so data carries over and the requisition is closed.
 
-The PO holds the supplier, material, quantity, price, delivery date, plant and storage location. ME22N changes it and ME23N displays it. In Fiori, buyers often use the Manage Purchase Orders app. If a release strategy applies, the PO must be approved before it can be output to the supplier or received against. ME2N, ME2M and ME2L list purchase orders by number, material and supplier.
+The PO holds the supplier, material, quantity, price, delivery date, plant and storage location. ME22N changes it and ME23N displays it. In Fiori, buyers often use the Manage Purchase Orders app. If a release strategy applies, the PO must be approved, in ME29N for one PO or ME28 for many, before it can be output to the supplier or received against. ME2N, ME2M and ME2L list purchase orders by number, material and supplier.
 
 ## Step 4: Goods receipt (MIGO, movement type 101)
 
@@ -87,7 +92,13 @@ For stocked materials, the typical accounting entry is:
 | Inventory (stock) account | Debit | Stock value increases |
 | GR/IR clearing account | Credit | Goods received, invoice not yet posted |
 
-If the warehouse uses EWM, the receipt may be processed through an inbound delivery and putaway steps in EWM instead. Our [SAP EWM interview questions](/blog/sap-ewm-interview-questions) guide explains how that inbound flow works. MMBE shows stock for a material, and MB51 lists material documents.
+The value posted depends on the material's price control. With moving average price (V), stock is valued at the purchase order price. With standard price (S), stock is valued at the standard price and any difference goes to a price difference account. Which G/L accounts are used is set in automatic account determination (transaction OBYC), through transaction keys such as BSX (inventory), WRX (GR/IR clearing) and PRD (price differences).
+
+Mistakes are corrected with movements too: movement type 102 reverses a goods receipt, and 122 records a return delivery to the supplier. If the warehouse uses EWM, the receipt may be processed through an inbound delivery and putaway steps in EWM; see our guide to [SAP WM vs EWM](/blog/sap-wm-vs-ewm). MMBE shows stock for a material, and MB51 lists material documents.
+
+### What about services?
+
+Services, such as maintenance or consulting, have no goods receipt. Instead, the work performed is recorded on a **service entry sheet** against the purchase order, and its acceptance plays the role of the goods receipt in three-way match. Classic MM uses ML81N for this, and S/4HANA also offers Fiori apps for managing service entry sheets.
 
 ## Step 5: Invoice verification (MIRO)
 
@@ -102,11 +113,17 @@ When the invoice matches within the configured tolerances, posting it creates th
 
 If quantities or prices differ beyond tolerance, the invoice can be posted but blocked for payment. Blocked invoices are reviewed and released in MRBR. Some companies skip manual invoice entry for trusted suppliers with evaluated receipt settlement (ERS), run in MRRL, which creates the invoice from the goods receipt.
 
+An invoice can also be **parked** in MIR7, saved for someone else to check and post, and a posted invoice is cancelled with MR8M. Invoices with no purchase order, such as some utility bills, are posted directly in Financial Accounting with FB60, outside the three-way match.
+
 ## Step 6: Payment (F110)
 
 Payment closes the cycle. It is part of Financial Accounting, not MM. Most companies pay suppliers with the automatic payment run, transaction F110, which selects due open items, applies the payment method and creates payment documents and files for the bank.
 
-The payment clears the supplier's open item: the supplier account is debited and the bank (or bank clearing) account is credited. Invoices still blocked from Step 5 are not paid until they are released.
+The payment clears the supplier's open item: the supplier account is debited and the bank (or bank clearing) account is credited. Invoices still blocked from Step 5 are not paid until they are released. One-off manual payments can be posted with F-53.
+
+## Month-end: reconciling the GR/IR account
+
+At month-end, finance and MM teams review the GR/IR clearing account. Open balances mean goods were received but not invoiced, or invoiced but not received. Matching entries are cleared automatically with F.13, small permanent differences can be written off with MR11, and S/4HANA also offers Fiori apps to monitor GR/IR reconciliation. A growing GR/IR balance is often the first sign of a broken P2P process.
 
 ## Common P2P problems and where to look
 
@@ -114,7 +131,7 @@ Most P2P issues fall into a few patterns. Knowing where to look is what support 
 
 - **Cannot post goods receipt.** Check whether the PO is released, whether the item is marked as delivered or deleted, and whether the material is set up for the plant and storage location.
 - **Invoice blocked for payment.** Check price and quantity differences against the PO and goods receipt, then review and release in MRBR if the difference is justified.
-- **GR/IR account not clearing.** Compare goods receipts and invoices for the PO; a quantity or price difference, or a missing document, leaves a balance.
+- **GR/IR account not clearing.** Compare goods receipts and invoices for the PO; a quantity or price difference, or a missing document, leaves a balance. Check the PO history first.
 - **Wrong price on the PO.** Check the info record, contract and pricing conditions that defaulted the price.
 
 ## How P2P connects to the rest of SAP
@@ -131,4 +148,4 @@ Our [SAP MM course](/courses/sap-mm) runs about 15 weeks across 13 modules, incl
 
 ## Next step
 
-If you want to run the full P2P cycle yourself with a mentor, [book a free session](/contact?intent=demo). We will look at your background and help you decide whether MM is the right track.
+If you want to run the full P2P cycle yourself with a mentor, [book a free session](/contact?intent=demo&src=blog-sap-p2p-process-with-tcodes-body). We will look at your background and help you decide whether MM is the right track.

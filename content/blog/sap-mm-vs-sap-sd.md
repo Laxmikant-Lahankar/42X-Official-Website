@@ -189,4 +189,4 @@ A course certificate is not an SAP certification. SAP runs its own exams, such a
 
 ## Next step
 
-The quickest way to decide is a short conversation about your background and goals. [Book a free session](/contact?intent=demo) with a mentor, online or at our J.M. Road centre, and we will walk you through both tracks and help you pick the one that fits. For current fees and batch dates, you can also WhatsApp +91 84848 34242.
+The quickest way to decide is a short conversation about your background and goals. [Book a free session](/contact?intent=demo&src=blog-sap-mm-vs-sap-sd-body) with a mentor, online or at our J.M. Road centre, and we will walk you through both tracks and help you pick the one that fits. For current fees and batch dates, you can also WhatsApp +91 84848 34242.

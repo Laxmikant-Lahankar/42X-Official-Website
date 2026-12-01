@@ -120,4 +120,4 @@ We also teach [SAP SD](/courses/sap-sd). We do not teach FI/CO. Not sure which t
 
 ## Next step
 
-[Book a free session](/contact?intent=demo) with a mentor to talk through your background and the SAP role that fits it, online from anywhere or at our J.M. Road centre in Pune.
+[Book a free session](/contact?intent=demo&src=blog-sap-ecc-end-of-support-2027-body) with a mentor to talk through your background and the SAP role that fits it, online from anywhere or at our J.M. Road centre in Pune.

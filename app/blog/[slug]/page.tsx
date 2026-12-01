@@ -94,12 +94,21 @@ export default async function BlogPostPage({ params }: Props) {
           "@type": "BlogPosting",
           headline: post.title,
           description: post.description,
-          ...(post.image ? { image: `https://42xacademy.com${post.image}` } : {}),
+          // Uploaded cover if present, otherwise the generated 1200x630 share card.
+          image: post.image
+            ? `https://42xacademy.com${post.image}`
+            : `https://42xacademy.com/blog/${post.slug}/opengraph-image`,
           datePublished: post.date || undefined,
           dateModified: post.date || undefined,
-          author: post.author
-            ? { "@type": "Person", name: post.author }
-            : { "@type": "Organization", name: "42X Academy" },
+          // A team byline is an organisation, not a person.
+          author:
+            post.author && !/team|academy/i.test(post.author)
+              ? { "@type": "Person", name: post.author }
+              : {
+                  "@type": "Organization",
+                  name: "42X Academy",
+                  url: "https://42xacademy.com",
+                },
           publisher: { "@id": "https://42xacademy.com/#organization" },
           mainEntityOfPage: `https://42xacademy.com/blog/${post.slug}`,
           inLanguage: "en",

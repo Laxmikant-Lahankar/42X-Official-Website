@@ -169,4 +169,4 @@ Every track also includes professional skills used on real projects: Jira and Ag
 
 ## Still unsure? Talk to a mentor
 
-If you have read this far and still cannot decide, that is fine. A short conversation about your degree, experience and interests usually settles it. [Book a free session](/contact?intent=demo) with a mentor, online from anywhere or at our J.M. Road centre, and we will help you pick a module that fits you, not the trend.
+If you have read this far and still cannot decide, that is fine. A short conversation about your degree, experience and interests usually settles it. [Book a free session](/contact?intent=demo&src=blog-which-sap-module-to-choose-body) with a mentor, online from anywhere or at our J.M. Road centre, and we will help you pick a module that fits you, not the trend.

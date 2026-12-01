@@ -1,27 +1,28 @@
 ---
 author: 42X Academy Team
 slug: sap-basis-interview-questions
-seoTitle: "SAP BASIS Interview Questions and Answers | 42X Academy"
-description: "SAP BASIS interview questions with clear answers: architecture, work processes, transports, users and roles, jobs, monitoring, patching and scenarios."
+seoTitle: "33 SAP BASIS Interview Questions & Answers | 42X Academy"
+description: "33 SAP BASIS interview questions with answers and T-codes: architecture, transports, users, jobs, monitoring, HANA and real troubleshooting scenarios."
 primaryKeyword: SAP BASIS interview questions
 secondaryKeywords:
   - SAP BASIS interview questions and answers
   - SAP BASIS interview questions for freshers
+  - SAP BASIS T-codes list
   - SAP BASIS scenario based interview questions
   - SAP work process types
   - SAP transport management interview questions
 date: 2026-12-01T12:00:00.000+05:30
-title: "SAP BASIS Interview Questions and Answers (Freshers to Experienced)"
+title: "33 SAP BASIS Interview Questions and Answers (Freshers to Experienced)"
 intro: "SAP BASIS interview questions check whether you understand how an SAP system is built, how changes move safely from development to production, and how you keep a live system healthy when something goes wrong. This guide groups the questions interviewers ask most often, with short answers and the transaction codes you are expected to know, followed by troubleshooting scenarios where your approach matters more than a memorised answer."
 faqs:
   - question: "How should a fresher prepare for an SAP BASIS interview?"
     answer: "Learn the architecture (application server, work processes, database, message and enqueue servers) and the transport flow until you can draw them. Then practise the everyday transactions in a real system: users, roles, jobs, transports and the logs you check when something breaks. Interviewers value calm, structured troubleshooting over long lists of codes."
   - question: "What are the most important SAP BASIS topics for interviews?"
     answer: "Three-tier architecture and work process types, clients, the Transport Management System, user and role administration, background jobs, system monitoring (work processes, logs, dumps, locks and update records), support packages and kernel updates, and SAP HANA basics. Experienced candidates are also asked about upgrades, S/4HANA conversions, performance and security."
-  - question: "Do SAP BASIS interviews include coding questions?"
-    answer: "Rarely. BASIS is an administration role, so questions focus on architecture, tools and troubleshooting. Basic operating system and scripting knowledge, and the ability to read an error trace or a short dump, help a lot."
-  - question: "Is SAP BASIS a good career for freshers?"
-    answer: "It can be, especially for freshers with IT, computer science or infrastructure backgrounds who enjoy systems work. Many start in monitoring or support roles. The work is shifting with cloud offerings such as RISE with SAP, but customers and partners still need people for application management, migrations and security."
+  - question: "What do experienced SAP BASIS interviews focus on?"
+    answer: "Beyond the basics, expect questions on upgrades and S/4HANA conversions with SUM, SAP HANA administration and backups, performance analysis, high availability, security notes and certificates, and how you handled real production incidents. Interviewers often ask you to walk through one problem you solved, step by step."
+  - question: "Which SAP BASIS topics come up for S/4HANA projects?"
+    answer: "System conversion from ECC with the Software Update Manager (SUM) and its Database Migration Option, SAP HANA administration, the Fiori front-end server and its connections to the back end, and maintenance planning. Knowing why conversions are urgent, such as SAP's 2027 ECC maintenance deadline, also helps."
   - question: "Which SAP BASIS transaction codes should I know for an interview?"
     answer: "At minimum: SU01 and PFCG for users and roles, STMS for transports, SM36 and SM37 for jobs, SM50 and SM66 for work processes, SM21 for the system log, ST22 for short dumps, SM12 for locks, SM13 for update records, SM59 for RFC connections and RZ10 for profile parameters. Know what each is for, not just its name."
 cta:
@@ -53,7 +54,7 @@ An instance is a group of processes on a host that share one set of memory and w
 
 ### What are the work process types in SAP?
 
-The main types are dialog (interactive user requests), update (writing changes to the database asynchronously), background (scheduled jobs), enqueue (lock management) and spool (printing). The number of each type is set by profile parameters and is a common tuning topic.
+The main types are dialog (DIA, interactive user requests), update (writing changes to the database asynchronously), background (BTC, scheduled jobs), enqueue (ENQ, lock management) and spool (SPO, printing). Update work processes come in two kinds: V1 (UPD) for critical updates and V2 (UP2) for lower-priority ones such as statistics. In systems with a central services instance (ASCS), locks are handled by the standalone enqueue server, so application servers usually run no enqueue work processes. You see the work processes of a server in SM50, and their numbers are set by profile parameters.
 
 ### What does the dispatcher do?
 
@@ -155,14 +156,69 @@ SAP publishes security notes on its monthly Patch Day. A BASIS team reviews them
 
 Profile parameters are maintained in RZ10, in the default profile (for the whole system) or instance profiles (for one instance). Many changes need an instance restart, so they follow the change process like any other production change.
 
+## Performance, HANA and operations questions for experienced candidates
+
+Experienced candidates should expect deeper questions on performance, the database and day-to-day operations. These are where real project experience shows.
+
+### Which transactions do you use for performance analysis?
+
+ST03N shows workload and response times by transaction, user and time period. ST02 shows buffer usage and swaps, ST04 or DBACOCKPIT shows database performance, and ST06 shows operating system load. Together they help you decide whether a problem sits in the application, the database or the host.
+
+### What is SNOTE used for?
+
+SNOTE is the Note Assistant. It downloads SAP Notes and implements the code corrections they contain into the ABAP repository, checking prerequisites along the way. It is used for individual corrections between support packages, such as urgent security fixes.
+
+### What is a system refresh?
+
+A system refresh, or system copy, overwrites a test system such as QAS with a recent copy of production, so testing happens on realistic data. It needs careful pre- and post-steps, such as saving and restoring the target system's transport settings, RFC destinations and user data, and protecting sensitive data where required.
+
+### How are SAP HANA databases backed up?
+
+SAP HANA uses data backups, which save the full database, together with log backups, which save changes continuously so the database can be recovered to a point in time. For high availability and disaster recovery, HANA system replication keeps a secondary system in sync with the primary.
+
+### What is the ICM?
+
+The Internet Communication Manager (ICM) handles HTTP and HTTPS communication for the SAP system, for example for Fiori apps and web services. SMICM is used to monitor it, and the SAP Web Dispatcher usually sits in front of it to route and balance incoming web traffic.
+
+### How do you start and stop an SAP system?
+
+On the operating system level, the sapcontrol tool is used, for example with the StartSystem and StopSystem functions for a whole system. Start-up follows an order: database first, then central services (ASCS), then the application server instances; stopping runs in reverse.
+
+## Quick reference: SAP BASIS T-codes for interviews
+
+| T-code | Used for |
+|---|---|
+| SU01 / PFCG / SU53 | Users, roles, failed authorization checks |
+| STMS / SE01 | Transports and transport requests |
+| SM36 / SM37 | Scheduling and monitoring background jobs |
+| SM50 / SM66 / SM51 | Work processes and application servers |
+| SM21 / ST22 | System log and short dumps |
+| SM12 / SM13 | Locks and update records |
+| SM59 | RFC destinations |
+| RZ10 | Profile parameters |
+| SPAM / SAINT / SNOTE | Support packages, add-ons and SAP Notes |
+| ST03N / ST02 / ST04 / ST06 | Workload, buffers, database and OS performance |
+| SMICM / STRUST | ICM monitoring and SSL certificates |
+
 ## Scenario-based SAP BASIS interview questions
 
-There is no single right answer to these. Explain what you check first, what each check tells you, and when you escalate.
+There is no single right answer to these. Explain what you check first, what each check tells you, and when you escalate. Here are four common ones with a sensible approach.
 
-- **Users say the system is very slow.** Check SM66 or SM50 for busy or stuck work processes, the dispatcher queue, long-running jobs, locks and database load, then compare with normal behaviour before acting.
-- **A transport worked in QAS but fails in PRD.** Compare the import logs, check for missing prerequisite transports and differences between the systems, and avoid ad hoc fixes directly in production.
-- **An interface to an external system has stopped.** Test the RFC destination in SM59, check the system log and any queues the interface uses, and confirm whether credentials or certificates have changed.
-- **The file system or log volume is filling up.** Identify what is growing, such as logs, traces or backups, clear or archive it safely, and set up monitoring so it does not happen again.
+### Users say the system is very slow. What do you check?
+
+Check SM66 or SM50 for busy or stuck work processes and the dispatcher queue, then look for long-running jobs, locks and database load. Compare with normal behaviour in ST03N before acting, so you fix the cause rather than the symptom.
+
+### A transport worked in QAS but fails in PRD. What do you do?
+
+Compare the import logs from both systems and check for missing prerequisite transports or differences between the systems. Avoid ad hoc fixes directly in production; correct the cause and re-import through the normal process.
+
+### An interface to an external system has stopped. Where do you start?
+
+Test the RFC destination in SM59, then check the system log and any queues the interface uses. Confirm whether credentials or certificates have changed recently, for example in STRUST.
+
+### The file system or log volume is filling up. How do you handle it?
+
+Identify what is growing, such as logs, traces or backups, and clear or archive it safely. Then set up monitoring and housekeeping so it does not happen again.
 
 ## How to prepare for an SAP BASIS interview
 
@@ -174,4 +230,4 @@ Our [SAP BASIS course](/courses/sap-basis) runs about 12.5 weeks across 9 module
 
 ## Next step
 
-If you want to practise these scenarios with a mentor, [book a free session](/contact?intent=demo). We will look at your background and help you decide whether BASIS is the right path.
+If you want to practise these scenarios with a mentor, [book a free session](/contact?intent=demo&src=blog-sap-basis-interview-questions-body). We will look at your background and help you decide whether BASIS is the right path.

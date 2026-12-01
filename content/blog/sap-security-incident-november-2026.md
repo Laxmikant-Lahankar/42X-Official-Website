@@ -124,4 +124,4 @@ A training course is a starting point, not a security certification. Our course 
 
 ## Next step
 
-If you would like to work on the systems side of SAP, [book a free session](/contact?intent=demo) with a mentor. Join live online classes from anywhere, or the classroom on J.M. Road, Pune.
+If you would like to work on the systems side of SAP, [book a free session](/contact?intent=demo&src=blog-sap-security-incident-november-2026-body) with a mentor. Join live online classes from anywhere, or the classroom on J.M. Road, Pune.
