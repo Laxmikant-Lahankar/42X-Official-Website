@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.ico">
+<title>42X Email Signature</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE: corporate stationery desk, calm and exact.
+   IDEA: a letterhead proof: the signature sits in a real email, ready to lift out.
+   PICTURE: an email window with the live signature, large, beside a short form.
+   COLOUR and TYPE: 42X deep indigo ground, brand blue to purple accent; Montserrat + Inter.
+   LAYOUT: form column left, email proof right; stacks below 900px. */
+:root{color-scheme:light dark;--bg:light-dark(#F5F5FA,#0A1530);--panel:light-dark(#FFFFFF,#102148);--ink:light-dark(#0F172A,#EEF2FA);--soft:light-dark(#4A5568,#B7C3DA);--line:light-dark(#E2E8F0,#24396A);--accent:light-dark(#6A2EE8,#00E5FF);--field:light-dark(#FFFFFF,#0B1A3C)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,Arial,sans-serif;overflow-x:clip}
+.top{background:#0B1F44;color:#F5F5FA;padding:28px max(5vw,16px) 30px;border-bottom:4px solid;border-image:linear-gradient(90deg,#00B4FF,#7B3DFF) 1}
+.top h1{font:800 clamp(26px,3.4vw,40px)/1.08 Montserrat,Arial,sans-serif;margin:0;text-wrap:balance}
+.top p{margin:8px 0 0;color:#C8D3E6;max-width:68ch}
+.wrap{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:32px;padding:32px max(5vw,16px) 48px;max-width:1320px;margin:0 auto}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+h2{font:700 18px/1.3 Montserrat,Arial,sans-serif;margin:0 0 14px}
+label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}
+input[type=text],input[type=email],input[type=tel]{width:100%;font:16px Inter,Arial,sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--field);color:var(--ink);min-height:44px}
+input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.chk{display:flex;gap:10px;align-items:center;font-weight:500;margin-top:16px;min-height:44px}
+.chk input{width:20px;height:20px;accent-color:#6A2EE8}
+.hint{font-size:13px;color:var(--soft);margin:4px 0 0}
+.mail{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(11,31,68,.12)}
+.mail-bar{padding:12px 22px;border-bottom:1px solid var(--line);font:600 14px Inter,Arial,sans-serif;color:var(--soft)}
+.dot{width:11px;height:11px;border-radius:50%;background:var(--line)}
+.mail-head{padding:14px 22px;border-bottom:1px solid var(--line);font-size:14px;color:var(--soft)}
+.mail-head b{color:var(--ink);font-weight:600}
+.paper{background:#FFFFFF;color:#1E293B;padding:32px 28px 36px;overflow-x:auto}
+.paper .body{font:15px/1.6 Arial,Helvetica,sans-serif;color:#1E293B;margin:0 0 22px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+button{font:600 15px Inter,Arial,sans-serif;min-height:44px;padding:10px 18px;border-radius:10px;cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+button.primary{background:linear-gradient(90deg,#0091D1,#5B2BD9);color:#FFFFFF;border:0}
+.status{font-size:14px;color:var(--accent);min-height:22px;margin-top:10px}
+.steps{margin-top:24px}
+.steps h3{font:700 15px Montserrat,Arial,sans-serif;margin:16px 0 6px}
+.steps ol{margin:0;padding-left:20px;color:var(--soft)}
+.steps li{margin:3px 0}
+.note{font-size:13px;color:var(--soft);margin-top:16px}
+#copySrc{position:fixed;left:-9999px;top:0;background:#fff}
+@media(prefers-reduced-motion:no-preference){.paper table{animation:in .5s ease-out both}@keyframes in{from{opacity:0;transform:translateY(8px)}}}
+</style>
+</head>
+<body>
+<header class="top">
+<h1>42X Academy email signature</h1>
+<p>Enter your details, check the preview, then copy the signature into Outlook or Gmail. Phone, email and web links stay clickable.</p>
+</header>
+<main class="wrap">
+<form class="card" id="f" autocomplete="off">
+<h2>Your details</h2>
+<label for="name">Full name</label><input id="name" type="text" value="Aarti Kulkarni">
+<label for="title">Job title</label><input id="title" type="text" value="Academic Counsellor">
+<label for="mobile">Mobile (optional)</label><input id="mobile" type="tel" value="">
+<p class="hint">Leave empty to show only the office number.</p>
+<label for="email">Email</label><input id="email" type="email" value="contact@42xacademy.com">
+<label class="chk"><input id="addr" type="checkbox" checked> Show office address</label>
+<label class="chk"><input id="disc" type="checkbox" checked> Show confidentiality notice</label>
+<p class="note">Sample name and title shown; replace them with your own.</p>
+</form>
+<section>
+<div class="mail" aria-label="Signature preview">
+<div class="mail-bar">Preview</div>
+<div class="paper"><div id="preview"></div></div>
+</div>
+<div class="actions">
+<button class="primary" type="button" id="copyRich">Copy signature</button>
+<button type="button" id="copyHtml">Copy HTML code</button>
+</div>
+<p class="status" id="status" role="status"></p>
+<div class="card steps">
+<h2>Add it to your email</h2>
+<h3>Outlook on the web or new Outlook</h3>
+<ol><li>Settings › Account › Signatures › New signature.</li><li>Click in the box and paste (Ctrl+V). Save.</li><li>Pick it as the default for new messages and replies.</li></ol>
+<h3>Classic Outlook for Windows</h3>
+<ol><li>File › Options › Mail › Signatures › New.</li><li>Paste into the edit box and click OK.</li></ol>
+<h3>Gmail</h3>
+<ol><li>Settings › See all settings › General › Signature › Create new.</li><li>Paste, then Save changes at the bottom of the page.</li></ol>
+<p class="note">The logo loads from 42xacademy.com. Some email apps hide images until the reader allows them; the text and links still show.</p>
+</div>
+</section>
+</main>
+<div id="copySrc" aria-hidden="true"></div>
+<script>
+{
+const LOGO_URL='https://42xacademy.com/email/42x-logo-signature.png';
+const LOGO_DATA='/email/42x-logo-signature.png';
+const OFFICE='+91 84848 34242';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tel=s=>'tel:'+String(s).replace(/[^\d+]/g,'');
+const font='font-family:Arial,Helvetica,sans-serif;';
+const link='color:#1E293B;text-decoration:none;';
+function sig(logo){
+  const name=esc($('name').value.trim()||'Your Name');
+  const title=esc($('title').value.trim()||'Job Title');
+  const mob=$('mobile').value.trim();
+  const mail=esc($('email').value.trim()||'contact@42xacademy.com');
+  const row=(k,v)=>`<tr><td style="${font}font-size:12px;color:#6A2EE8;font-weight:bold;padding:1px 8px 1px 0;white-space:nowrap;">${k}</td><td style="${font}font-size:12px;color:#1E293B;padding:1px 0;white-space:nowrap;">${v}</td></tr>`;
+  let rows='';
+  if(mob) rows+=row('M',`<a href="${tel(mob)}" style="${link}">${esc(mob)}</a>`);
+  rows+=row(mob?'O':'T',`<a href="${tel(OFFICE)}" style="${link}">${OFFICE}</a>`);
+  rows+=row('E',`<a href="mailto:${mail}" style="${link}">${mail}</a>`);
+  rows+=row('W',`<a href="https://42xacademy.com" style="${link}">42xacademy.com</a>`);
+  const addr=$('addr').checked?`<tr><td style="${font}font-size:11px;color:#64748B;padding-top:10px;">Office No. 15, 2nd Floor, Bhosale Shinde Arcade, J.M. Road, Pune 411004, India</td></tr>`:'';
+  const disc=$('disc').checked?`<tr><td style="${font}font-size:10px;line-height:1.45;color:#94A3B8;padding-top:12px;border-top:1px solid #E2E8F0;">This email and any attachments are confidential and intended only for the named recipient. If you received it in error, please tell the sender and delete it. 42X Academy is an independent training provider and is not affiliated with SAP SE.</td></tr>`:'';
+  return `<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;max-width:560px;"><tr><td>
+<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;">
+<tr><td style="padding:0;">
+<div style="${font}font-size:17px;font-weight:bold;color:#0B1F44;line-height:1.25;">${name}</div>
+<div style="${font}font-size:13px;color:#475569;line-height:1.4;padding-bottom:8px;">${title}</div>
+<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;">${rows}</table>
+<div style="${font}font-size:12px;padding-top:8px;"><span style="color:#0091D1;font-weight:bold;">Skills for What&rsquo;s Next</span> &nbsp;<span style="color:#CBD5E1;">|</span>&nbsp; <a href="https://www.linkedin.com/company/42x-academy/" style="color:#6A2EE8;text-decoration:none;font-weight:bold;">LinkedIn</a> &nbsp;<a href="https://www.instagram.com/42xacademy" style="color:#6A2EE8;text-decoration:none;font-weight:bold;">Instagram</a></div>
+</td></tr>
+<tr><td style="padding:14px 0 0 0;"><table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;"><tr><td style="height:3px;width:300px;background:#6A2EE8;background-image:linear-gradient(90deg,#00B4FF,#7B3DFF);font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>
+<tr><td style="padding:12px 0 0 0;"><a href="https://42xacademy.com" style="text-decoration:none;"><img src="${logo}" width="230" height="40" alt="42X Academy" style="display:block;border:0;width:230px;height:40px;"></a></td></tr>
+</table>
+</td></tr>
+${addr}${disc}
+</table>`;
+}
+function render(){ $('preview').innerHTML=sig(LOGO_DATA); $('copySrc').innerHTML=sig(LOGO_URL); save(); }
+const ids=['name','title','mobile','email'];
+function save(){ try{localStorage.setItem('42x-sig',JSON.stringify({v:ids.map(i=>$(i).value),a:$('addr').checked,d:$('disc').checked}))}catch(e){} }
+try{const s=JSON.parse(localStorage.getItem('42x-sig'));if(s){ids.forEach((i,n)=>$(i).value=s.v[n]??$(i).value);$('addr').checked=s.a;$('disc').checked=s.d;}}catch(e){}
+$('f').addEventListener('input',render);
+$('f').addEventListener('submit',e=>e.preventDefault());
+const say=m=>{$('status').textContent=m};
+function selectCopy(){
+  const r=document.createRange();r.selectNodeContents($('copySrc'));const s=getSelection();s.removeAllRanges();s.addRange(r);
+  let ok=false;try{ok=document.execCommand('copy')}catch(e){}
+  s.removeAllRanges();return ok;
+}
+$('copyRich').addEventListener('click',async()=>{
+  const html=$('copySrc').innerHTML;
+  try{
+    await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([$('copySrc').innerText],{type:'text/plain'})})]);
+    say('Copied. Paste it into your email signature settings.');
+  }catch(e){ say(selectCopy()?'Copied. Paste it into your email signature settings.':'Copy was blocked here. Select the signature in the preview and press Ctrl+C.'); }
+});
+$('copyHtml').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText($('copySrc').innerHTML);say('HTML code copied.');}
+  catch(e){say('Copy was blocked here. Try “Copy signature” instead.');}
+});
+render();
+}
+</script>
+</body>
+</html>

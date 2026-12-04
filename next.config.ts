@@ -17,7 +17,23 @@ const nextConfig: NextConfig = {
     },
   },
   async rewrites() {
-    return [{ source: "/admin", destination: "/admin/index.html" }];
+    return [
+      { source: "/admin", destination: "/admin/index.html" },
+      // Internal tool: unlisted (not in nav or sitemap) and noindex.
+      { source: "/email-signature", destination: "/tools/email-signature.html" },
+    ];
+  },
+  async headers() {
+    return [
+      {
+        source: "/tools/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+      {
+        source: "/email-signature",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+    ];
   },
   async redirects() {
     return [
