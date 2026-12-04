@@ -23,18 +23,6 @@ const nextConfig: NextConfig = {
       { source: "/email-signature", destination: "/tools/email-signature.html" },
     ];
   },
-  async headers() {
-    return [
-      {
-        source: "/tools/:path*",
-        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
-      },
-      {
-        source: "/email-signature",
-        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
-      },
-    ];
-  },
   async redirects() {
     return [
       // The /apply form does not persist submissions yet; send visitors to the
