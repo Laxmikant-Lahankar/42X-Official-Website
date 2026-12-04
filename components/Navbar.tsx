@@ -28,9 +28,9 @@ export default function Navbar() {
             className="relative z-10 flex items-center gap-2.5 text-white"
           >
             <Image
-              src="/logo2.png"
+              src="/logo-42x.png"
               alt="42X Academy"
-              width={160}
+              width={156}
               height={64}
               priority
               className="h-8 w-auto"

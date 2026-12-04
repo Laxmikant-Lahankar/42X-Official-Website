@@ -70,9 +70,9 @@ export const Footer = () => {
                   className="group inline-flex items-center gap-2.5 text-2xl sm:text-3xl font-black tracking-tight text-white hover:text-neutral-200 transition-colors"
                 >
                   <Image
-                    src="/logo2.png"
+                    src="/logo-42x.png"
                     alt="42X Academy"
-                    width={160}
+                    width={156}
                     height={64}
                     priority
                     className="h-8 w-auto"

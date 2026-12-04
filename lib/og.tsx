@@ -67,7 +67,7 @@ export async function renderOgCard({
 
         <div style={{ display: "flex", alignItems: "center" }}>
           {/* eslint-disable-next-line @next/next/no-img-element, jsx-a11y/alt-text */}
-          <img src={logo} height={56} width={142} />
+          <img src={logo} height={56} width={136} />
           <div style={{ marginLeft: 18, fontSize: 30, fontWeight: 700, letterSpacing: 1 }}>
             Academy
           </div>

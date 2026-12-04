@@ -52,10 +52,10 @@ export default function FloatingNavbar() {
             className="flex shrink-0 items-center px-1.5"
           >
             <Image
-              src="/logo2.png"
+              src="/logo-42x.png"
               alt=""
-              width={70}
-              height={40}
+              width={73}
+              height={30}
               className="h-6 w-auto"
             />
           </Link>
