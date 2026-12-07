@@ -114,7 +114,7 @@ Some signs that classroom may suit you better:
 - Your home is noisy or shared, and you have no quiet space for live sessions.
 - You value meeting mentors and other learners in person.
 
-For local readers, our guide to [SAP classes in Pune](/blog/sap-classes-in-pune) covers the classroom option at our J.M. Road centre in detail.
+For local readers, our guide to [SAP classes in Pune](/sap-course-in-pune) covers the classroom option at our J.M. Road centre in detail.
 
 ## Questions to ask before enrolling in any online SAP course
 

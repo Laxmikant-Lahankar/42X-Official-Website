@@ -218,7 +218,7 @@ Explain the inbound and outbound flows aloud until you can do it without notes. 
 
 If you are still deciding whether EWM is right for you, read [which SAP module to choose](/blog/which-sap-module-to-choose). If you prefer the buying side of logistics, our [SAP P2P process walkthrough](/blog/sap-p2p-process-with-tcodes) shows how purchasing feeds the warehouse.
 
-Our [SAP EWM course](/courses/sap-ewm) runs about 14 weeks across 11 modules, from EWM structure and master data through inbound, outbound, the warehouse monitor and RF framework, to advanced topics such as yard, slotting, cross-docking and kitting. Classes run live online for students anywhere and in a classroom in Pune. You can compare it with our other tracks on the [courses page](/courses), or read about [SAP classes in Pune](/blog/sap-classes-in-pune). Our course certificate is not an SAP certification; SAP runs its own exams separately.
+Our [SAP EWM course](/courses/sap-ewm) runs about 14 weeks across 11 modules, from EWM structure and master data through inbound, outbound, the warehouse monitor and RF framework, to advanced topics such as yard, slotting, cross-docking and kitting. Classes run live online for students anywhere and in a classroom in Pune. You can compare it with our other tracks on the [courses page](/courses), or read about [SAP classes in Pune](/sap-course-in-pune). Our course certificate is not an SAP certification; SAP runs its own exams separately.
 
 42X Academy is an independent training provider and is not affiliated with SAP SE.
 

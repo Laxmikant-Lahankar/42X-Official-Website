@@ -171,7 +171,7 @@ export function courseSchema(
     "@context": "https://schema.org",
     "@type": "Course",
     "@id": `${SITE.url}/courses/${course.slug}#course`,
-    name: `${course.title} Training`,
+    name: `${course.title} Course`,
     description: course.subtitle,
     url: `${SITE.url}/courses/${course.slug}`,
     provider: {

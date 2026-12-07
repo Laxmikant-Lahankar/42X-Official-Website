@@ -181,7 +181,7 @@ Both tracks are functional programmes with a capstone, embedded ABAP debugging a
 
 Both tracks include 1-on-1 mentorship and professional skills: Jira and Agile, professional communication, structured problem solving and meeting facilitation. You can compare them with the other tracks on the [all courses](/courses) page.
 
-If you live in or near Pune and prefer a classroom, see our guide to [SAP classes in Pune](/blog/sap-classes-in-pune). If you will study from another city or country, our post on how to [learn SAP online](/blog/learn-sap-online) explains what to look for in live online training.
+If you live in or near Pune and prefer a classroom, see our guide to [SAP classes in Pune](/sap-course-in-pune). If you will study from another city or country, our post on how to [learn SAP online](/blog/learn-sap-online) explains what to look for in live online training.
 
 A course certificate is not an SAP certification. SAP runs its own exams, such as the [C_TS452 Sourcing and Procurement certification](https://learning.sap.com/live-sessions/get-certified-sap-certified-associate-sap-s-4hana-cloud-private-edition-sourcing-and-procurement), which you book and take separately with SAP.
 

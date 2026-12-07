@@ -25,12 +25,17 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      // The /apply form does not persist submissions yet; send visitors to the
-      // contact form, which saves leads to SharePoint. Temporary (302).
+      // The old /apply form was retired; its leads now go through /contact.
       {
         source: "/apply",
         destination: "/contact?src=apply",
-        permanent: false,
+        permanent: true,
+      },
+      // The Pune guide became a dedicated course page (SEO audit, Dec 2026).
+      {
+        source: "/blog/sap-classes-in-pune",
+        destination: "/sap-course-in-pune",
+        permanent: true,
       },
       {
         source: "/blogs",

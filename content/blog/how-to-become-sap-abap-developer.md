@@ -182,7 +182,7 @@ In short, the track covers:
 
 No prior SAP experience is needed. Any programming background helps, but we start from ABAP fundamentals. Every track also includes professional skills: Jira and Agile, professional communication, problem solving and meeting facilitation.
 
-Classes run live online for students anywhere. If you are outside India, read how to [learn SAP online](/blog/learn-sap-online) for practical tips. If you would rather learn in person, see our guide to [SAP classes in Pune](/blog/sap-classes-in-pune). You can compare all tracks on the [courses page](/courses).
+Classes run live online for students anywhere. If you are outside India, read how to [learn SAP online](/blog/learn-sap-online) for practical tips. If you would rather learn in person, see our guide to [SAP classes in Pune](/sap-course-in-pune). You can compare all tracks on the [courses page](/courses).
 
 A completion certificate from 42X shows you finished our training. It is not an SAP certification; SAP runs its own exams.
 

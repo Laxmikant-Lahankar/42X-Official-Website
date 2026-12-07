@@ -121,7 +121,7 @@ We teach five SAP tracks, live online for students anywhere and in a classroom i
 - The [SAP EWM course](/courses/sap-ewm) covers warehouse operations, SAP's direction for warehousing in S/4HANA, over about 14 weeks.
 - The [SAP ABAP course](/courses/sap-abap) runs about 13.5 weeks, from fundamentals through enhancements, OO ABAP, BAPIs and RFCs to Fiori/UI5 and OData basics. It does not cover RAP, CDS views or ABAP Cloud. Those are sensible next steps, using SAP's free learning resources.
 
-You can compare all tracks, including SD and BASIS, on the [courses page](/courses). If you will study from another city or country, read how to [learn SAP online](/blog/learn-sap-online). If you are near Pune, see our guide to [SAP classes in Pune](/blog/sap-classes-in-pune). Our course certificate is not an SAP certification; SAP runs its own exams separately.
+You can compare all tracks, including SD and BASIS, on the [courses page](/courses). If you will study from another city or country, read how to [learn SAP online](/blog/learn-sap-online). If you are near Pune, see our guide to [SAP classes in Pune](/sap-course-in-pune). Our course certificate is not an SAP certification; SAP runs its own exams separately.
 
 42X Academy is an independent training provider and is not affiliated with SAP SE.
 

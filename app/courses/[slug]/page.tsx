@@ -51,7 +51,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const course = getCourse(slug);
   if (!course) return {};
   return pageMeta({
-    title: `${course.title} Training – ${MODES_SHORT}`,
+    title: `${course.title} Course – ${MODES_SHORT}`,
     description:
       LANDINGS[course.slug]?.seoDescription ??
       COURSE_SEO_DESCRIPTIONS[course.slug] ??
@@ -124,7 +124,7 @@ export default async function CourseDetailPage({ params }: Props) {
           <h1
             className={`${HEADING} mt-4 max-w-3xl text-3xl font-bold tracking-tight text-white md:text-4xl`}
           >
-            {course.title} Training
+            {course.title} Course
           </h1>
           <p
             className={`mt-4 max-w-2xl text-sm leading-relaxed ${TEXT} md:text-base`}

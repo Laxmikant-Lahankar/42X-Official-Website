@@ -453,10 +453,38 @@ function ContactContent() {
   );
 }
 
+/**
+ * Server-rendered stand-in shown until the form (which reads the URL's query
+ * string) loads in the browser. It is also what search engines read, so it
+ * carries the page's heading and contact details.
+ */
+function ContactFallback() {
+  return (
+    <div className="min-h-[60vh] bg-black px-6 py-16 md:px-12">
+      <h1 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">
+        Contact 42X Academy: join online or visit us in Pune
+      </h1>
+      <p className="mt-4 max-w-xl text-white/70">
+        Book a free session for SAP, Power Platform, Data Engineering or DevOps
+        with AI. Live online classes for students anywhere, and a classroom on
+        J.M. Road, Pune.
+      </p>
+      <ul className="mt-6 space-y-2 text-white/75">
+        <li>Phone and WhatsApp: +91 84848 34242</li>
+        <li>Email: contact@42xacademy.com</li>
+        <li>
+          Office No. 15, 2nd Floor, Bhosale Shinde Arcade, opp. Lenskart, J.M.
+          Road, Pune 411004
+        </li>
+      </ul>
+    </div>
+  );
+}
+
 export default function ContactPage() {
   return (
     <Customsection>
-      <Suspense fallback={<div className="min-h-[60vh] bg-black" />}>
+      <Suspense fallback={<ContactFallback />}>
         <ContactContent />
       </Suspense>
     </Customsection>

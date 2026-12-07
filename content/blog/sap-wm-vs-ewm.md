@@ -145,7 +145,7 @@ SAP's own [Implementing Extended Warehouse Management in SAP S/4HANA Cloud learn
 
 **The 42X EWM track in brief.** It runs about 14 weeks: 11 modules plus a capstone, covering Basic and Advanced EWM with embedded debugging. Module 1 includes a classic WM comparison. The capstone simulates warehouse operations from inbound to outbound, in Jira sprints with a stakeholder demo, and asks you to resolve an injected exception, such as a warehouse task stuck in a queue. No prior SAP experience is needed, you get 1-on-1 mentorship, and you should plan for 8 to 12 hours a week.
 
-Classes run live online for students anywhere, and in a classroom on J.M. Road, Pune, with the same syllabus, mentors and capstone. Local readers can read more in our guide to [SAP classes in Pune](/blog/sap-classes-in-pune). See the [SAP EWM course](/courses/sap-ewm) page for the module list, or compare all tracks on the [courses](/courses) page.
+Classes run live online for students anywhere, and in a classroom on J.M. Road, Pune, with the same syllabus, mentors and capstone. Local readers can read more in our guide to [SAP classes in Pune](/sap-course-in-pune). See the [SAP EWM course](/courses/sap-ewm) page for the module list, or compare all tracks on the [courses](/courses) page.
 
 42X Academy is an independent training provider and is not affiliated with SAP SE.
 

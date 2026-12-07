@@ -113,7 +113,7 @@ export function CourseLanding({
                 </p>
               </div>
               <h1 className="mt-5 font-[family-name:var(--font-montserrat)] text-[40px] font-bold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
-                {course.title} Training
+                {course.title} Course
                 <span className={`mt-2 block ${GRADIENT_TEXT}`}>
                   {copy.headlineAccent}
                 </span>
@@ -269,6 +269,14 @@ export function CourseLanding({
                   >
                     {m.cta}
                   </TrackedLink>
+                  {m.tag === "Classroom" && course.category === "sap" && (
+                    <Link
+                      href="/sap-course-in-pune"
+                      className="mt-4 text-sm text-white/70 underline decoration-white/25 underline-offset-4 hover:text-white"
+                    >
+                      About the Pune classroom
+                    </Link>
+                  )}
                 </article>
               </FadeIn>
             ))}
@@ -335,7 +343,7 @@ export function CourseLanding({
                       </div>
                       <span className="mt-3 flex items-center justify-between px-1 pb-1">
                         <span className="font-[family-name:var(--font-montserrat)] font-semibold text-white">
-                          {r.title} Training
+                          {r.title} Course
                         </span>
                         <span className="text-xs text-[#94A3B8]">{r.weeks} wks</span>
                       </span>
@@ -348,7 +356,7 @@ export function CourseLanding({
             <p className="mt-8 text-center text-[15px] text-white/70">
               Not sure which one fits you? Read our guide to{" "}
               <Link
-                href="/blog/sap-classes-in-pune"
+                href="/blog/which-sap-module-to-choose"
                 className="font-medium text-white underline decoration-[#00B4FF]/60 underline-offset-4 hover:decoration-[#00E5FF]"
               >
                 choosing an SAP track

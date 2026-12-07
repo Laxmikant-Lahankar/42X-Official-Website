@@ -142,7 +142,7 @@ If you are deciding which SAP area to learn, start with [which SAP module to cho
 
 ## Learning P2P with 42X Academy
 
-Our [SAP MM course](/courses/sap-mm) runs about 15 weeks across 13 modules, including master data, procurement (P2P), inventory management, invoice verification, valuation and account determination, MRP, special procurement and integration, with ABAP debugging skills for MM consultants built in. It ends in a live P2P capstone. Classes run live online for students anywhere and in a classroom in Pune; see all tracks on the [courses page](/courses) or read about [SAP classes in Pune](/blog/sap-classes-in-pune). Our course certificate is not an SAP certification; SAP runs its own exams separately.
+Our [SAP MM course](/courses/sap-mm) runs about 15 weeks across 13 modules, including master data, procurement (P2P), inventory management, invoice verification, valuation and account determination, MRP, special procurement and integration, with ABAP debugging skills for MM consultants built in. It ends in a live P2P capstone. Classes run live online for students anywhere and in a classroom in Pune; see all tracks on the [courses page](/courses) or read about [SAP classes in Pune](/sap-course-in-pune). Our course certificate is not an SAP certification; SAP runs its own exams separately.
 
 42X Academy is an independent training provider and is not affiliated with SAP SE.
 

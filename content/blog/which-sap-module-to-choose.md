@@ -161,7 +161,7 @@ If two answers conflict, that is normal. Read the comparison posts for the modul
 
 All five 42X SAP tracks run as live online classes, open to students anywhere, and as classroom batches at our centre on J.M. Road, Pune. The syllabus, mentors and capstone are the same in both modes. Each track takes 8 to 12 hours a week, so you can study alongside a job or college.
 
-If you will study from another city or country, our guide on how to [learn SAP online](/blog/learn-sap-online) explains what to look for in live online training. If you live in or near Pune and prefer to learn in person, see our guide to [SAP classes in Pune](/blog/sap-classes-in-pune). You can compare all five tracks side by side on the [courses](/courses) page.
+If you will study from another city or country, our guide on how to [learn SAP online](/blog/learn-sap-online) explains what to look for in live online training. If you live in or near Pune and prefer to learn in person, see our guide to [SAP classes in Pune](/sap-course-in-pune). You can compare all five tracks side by side on the [courses](/courses) page.
 
 Every track also includes professional skills used on real projects: Jira and Agile, professional communication, structured problem solving and meeting facilitation. For current fees and batch dates, book a free session or WhatsApp +91 84848 34242.
 
