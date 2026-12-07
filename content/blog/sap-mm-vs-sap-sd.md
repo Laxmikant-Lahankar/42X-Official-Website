@@ -187,6 +187,8 @@ A course certificate is not an SAP certification. SAP runs its own exams, such a
 
 42X Academy is an independent training provider and is not affiliated with SAP SE.
 
+Preparing for an MM interview? See our [SAP MM interview questions](/blog/sap-mm-interview-questions).
+
 ## Next step
 
 The quickest way to decide is a short conversation about your background and goals. [Book a free session](/contact?intent=demo&src=blog-sap-mm-vs-sap-sd-body) with a mentor, online or at our J.M. Road centre, and we will walk you through both tracks and help you pick the one that fits. For current fees and batch dates, you can also WhatsApp +91 84848 34242.

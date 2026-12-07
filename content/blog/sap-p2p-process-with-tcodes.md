@@ -140,6 +140,8 @@ P2P touches almost every other area: MRP creates requisitions, the warehouse rec
 
 If you are deciding which SAP area to learn, start with [which SAP module to choose](/blog/which-sap-module-to-choose). If you plan to study from another city or country, see how to [learn SAP online](/blog/learn-sap-online).
 
+Preparing for interviews? Our [SAP MM interview questions](/blog/sap-mm-interview-questions) cover P2P, movement types, valuation, MRP and real scenarios.
+
 ## Learning P2P with 42X Academy
 
 Our [SAP MM course](/courses/sap-mm) runs about 15 weeks across 13 modules, including master data, procurement (P2P), inventory management, invoice verification, valuation and account determination, MRP, special procurement and integration, with ABAP debugging skills for MM consultants built in. It ends in a live P2P capstone. Classes run live online for students anywhere and in a classroom in Pune; see all tracks on the [courses page](/courses) or read about [SAP classes in Pune](/sap-course-in-pune). Our course certificate is not an SAP certification; SAP runs its own exams separately.

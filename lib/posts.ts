@@ -20,6 +20,8 @@ const BLOG_SCENES: Record<string, SceneId> = {
   "sap-ewm-interview-questions": "warehouse",
   "sap-basis-interview-questions": "basis",
   "sap-p2p-process-with-tcodes": "p2p",
+  "sap-mm-interview-questions": "p2p",
+  "sap-abap-interview-questions": "abap",
 };
 
 const dir = path.join(process.cwd(), "content/blog");

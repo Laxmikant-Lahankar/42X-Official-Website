@@ -188,6 +188,8 @@ A completion certificate from 42X shows you finished our training. It is not an 
 
 42X Academy is an independent training provider and is not affiliated with SAP SE.
 
+When you start applying for roles, practise with our [SAP ABAP interview questions](/blog/sap-abap-interview-questions).
+
 ## Next step
 
 The fastest way to know whether ABAP suits you is to talk it through with someone who does it. [Book a free session](/contact?intent=demo&src=blog-how-to-become-sap-abap-developer-body) to discuss your background and the roadmap. Call or WhatsApp +91 84848 34242 for current fees and batch dates.
