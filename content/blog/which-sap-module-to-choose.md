@@ -37,6 +37,8 @@ cta:
     - label: View all SAP courses
       url: https://42xacademy.com/courses
 ---
+New to SAP altogether? Start with [what an SAP course is](/blog/what-is-sap-course): SAP's full form, the main modules, course duration and eligibility.
+
 ## First, functional vs technical SAP roles
 
 SAP roles split into two families. Functional roles work on business processes and configure SAP to run them: MM for buying, SD for selling, EWM for warehousing. Technical roles work on the system itself: ABAP developers write and fix code, and BASIS administrators install, connect and run SAP systems. Decide which family suits you before picking a module.

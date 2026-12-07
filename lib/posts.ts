@@ -22,6 +22,8 @@ const BLOG_SCENES: Record<string, SceneId> = {
   "sap-p2p-process-with-tcodes": "p2p",
   "sap-mm-interview-questions": "p2p",
   "sap-abap-interview-questions": "abap",
+  "sap-sd-interview-questions": "o2c",
+  "what-is-sap-course": "lowcode",
 };
 
 const dir = path.join(process.cwd(), "content/blog");

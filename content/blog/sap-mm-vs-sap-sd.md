@@ -187,7 +187,7 @@ A course certificate is not an SAP certification. SAP runs its own exams, such a
 
 42X Academy is an independent training provider and is not affiliated with SAP SE.
 
-Preparing for an MM interview? See our [SAP MM interview questions](/blog/sap-mm-interview-questions).
+Preparing for interviews? See our [SAP MM interview questions](/blog/sap-mm-interview-questions) and [SAP SD interview questions](/blog/sap-sd-interview-questions).
 
 ## Next step
 

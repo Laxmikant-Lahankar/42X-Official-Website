@@ -37,6 +37,8 @@ cta:
     - label: View all SAP courses
       url: https://42xacademy.com/courses
 ---
+If you are still working out what SAP is, read [what an SAP course is](/blog/what-is-sap-course) first.
+
 ## Three ways to learn SAP
 
 There are three main ways to learn SAP: live online classes with an instructor, in-person classroom training, and self-paced e-learning. Live online and classroom are both instructor-led; the difference is where you sit. Self-paced study gives you full flexibility but no live trainer. Most successful learners combine more than one.
