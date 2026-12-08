@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Courses from "@/components/Courses";
 import Hero from "@/components/Hero";
+import HowItWorksVideo from "@/components/HowItWorksVideo";
 import LearningPath from "@/components/Path";
 import Perks from "@/components/Perks";
 import WhyUs from "@/components/WhyUs";
@@ -25,6 +26,7 @@ export default function Home() {
       <JsonLd data={faqSchema(FAQS)} />
       <ScrollContactModal />
       <Hero />
+      <HowItWorksVideo />
       {/* <Problem /> */}
       <Courses />
       <WhyUs />
