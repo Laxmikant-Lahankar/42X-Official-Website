@@ -25,6 +25,7 @@ const BLOG_SCENES: Record<string, SceneId> = {
   "sap-sd-interview-questions": "o2c",
   "what-is-sap-course": "lowcode",
   "sap-news-december-2026": "basis",
+  "sap-vs-claude": "lowcode",
 };
 
 const dir = path.join(process.cwd(), "content/blog");
