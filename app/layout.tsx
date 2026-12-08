@@ -9,7 +9,7 @@ import { Footer } from "@/components/Footer";
 import { Analytics } from "@vercel/analytics/next";
 import { JsonLd } from "@/components/JsonLd";
 import { WhatsAppFab } from "@/components/WhatsAppFab";
-import { GTM_ID } from "@/lib/analytics";
+import { GTM_IDS } from "@/lib/analytics";
 import { CookieConsent } from "@/components/CookieConsent";
 import { CONSENT_KEY, CONSENT_REQUIRED_REGIONS } from "@/lib/consent";
 import { SITE, organizationSchema } from "@/lib/seo";
@@ -66,7 +66,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${poppins.variable} ${geistMono.variable} h-full scroll-smooth antialiased`}
     >
       <head>
-        {/* Google tag (GTM container) — exactly one per page, at the top of <head>.
+        {/* Google tag (GTM containers, see GTM_IDS) — loaded once each, at the top of <head>.
             dataLayer is initialised before gtm.js loads. */}
         {/* Consent Mode v2 defaults, set before GTM loads: denied in the EEA/UK/CH
             until the visitor chooses, granted elsewhere. A stored choice
@@ -79,11 +79,14 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
 try{var c=JSON.parse(localStorage.getItem('${CONSENT_KEY}'));if(c&&c.v===1){var a=c.analytics?'granted':'denied',m=c.marketing?'granted':'denied';gtag('consent','update',{analytics_storage:a,ad_storage:m,ad_user_data:m,ad_personalization:m});}}catch(e){}
 gtag('js', new Date());`}
         </Script>
-        <Script
-          id="gtm"
-          strategy="afterInteractive"
-          src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`}
-        />
+        {GTM_IDS.map((id) => (
+          <Script
+            key={id}
+            id={`gtm-${id}`}
+            strategy="afterInteractive"
+            src={`https://www.googletagmanager.com/gtm.js?id=${id}`}
+          />
+        ))}
       </head>
       <body className="flex min-h-full flex-col font-sans">
         {/* Meta Pixel loads from CookieConsent, only when marketing is allowed. */}
