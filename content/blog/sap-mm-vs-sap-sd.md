@@ -167,14 +167,14 @@ Both tracks are functional programmes with a capstone, embedded ABAP debugging a
 
 **SAP MM: procure-to-pay**
 
-- About 15 weeks: 13 modules plus a capstone.
+- About 16.5 weeks: 15 modules plus a capstone.
 - Covers navigation and organisational structures, master data, procurement, inventory, invoice verification, valuation and MRP, plus integration with FI/CO, SD, PP, QM and EWM/WM.
 - Capstone: a live client simulation of a full P2P cycle, run in Jira sprints, with stakeholder sign-off and a root-cause write-up for an injected data issue.
 - See the full module list on the [SAP MM course](/courses/sap-mm) page.
 
 **SAP SD: order-to-cash**
 
-- About 13 weeks: 12 modules plus a capstone.
+- About 14.5 weeks: 14 modules plus a capstone.
 - Covers enterprise structure and master data, end-to-end order-to-cash, pricing, ATP, credit management, delivery, billing and returns, plus integration with MM, FI/CO and PP.
 - Capstone: a live O2C simulation in Jira sprints, with a client demo and a documented resolution for an injected pricing or credit-block issue.
 - See the full module list on the [SAP SD course](/courses/sap-sd) page.

@@ -117,9 +117,9 @@ If you are not sure where to start, our guide on [which SAP module to choose](/b
 
 We teach five SAP tracks, live online for students anywhere and in a classroom in Pune. Three of them map onto skills named in the 2026 sources: MM and EWM among the scarce modules, and ABAP for development. We do not teach FI/CO, so if finance is your path, look elsewhere for that module.
 
-- The [SAP MM course](/courses/sap-mm) covers procure-to-pay over about 15 weeks.
-- The [SAP EWM course](/courses/sap-ewm) covers warehouse operations, SAP's direction for warehousing in S/4HANA, over about 14 weeks.
-- The [SAP ABAP course](/courses/sap-abap) runs about 13.5 weeks, from fundamentals through enhancements, OO ABAP, BAPIs and RFCs to Fiori/UI5 and OData basics. It does not cover RAP, CDS views or ABAP Cloud. Those are sensible next steps, using SAP's free learning resources.
+- The [SAP MM course](/courses/sap-mm) covers procure-to-pay over about 16.5 weeks.
+- The [SAP EWM course](/courses/sap-ewm) covers warehouse operations, SAP's direction for warehousing in S/4HANA, over about 15.5 weeks.
+- The [SAP ABAP course](/courses/sap-abap) runs about 15 weeks, from fundamentals through enhancements, OO ABAP, BAPIs and RFCs to Fiori/UI5 and OData basics. It does not cover RAP, CDS views or ABAP Cloud. Those are sensible next steps, using SAP's free learning resources.
 
 You can compare all tracks, including SD and BASIS, on the [courses page](/courses). If you will study from another city or country, read how to [learn SAP online](/blog/learn-sap-online). If you are near Pune, see our guide to [SAP classes in Pune](/sap-course-in-pune). Our course certificate is not an SAP certification; SAP runs its own exams separately.
 

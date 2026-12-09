@@ -41,7 +41,7 @@ faqs:
   - question: "What are SAP course fees in Pune at 42X Academy?"
     answer: "Fees depend on the track. Call 8484-83-4242 or send an enquiry through the contact page and the team will share current details."
   - question: "How long does the SAP course take?"
-    answer: "Each track runs for roughly 12–15 weeks including its capstone: SAP BASIS about 12.5 weeks, SAP SD about 13, SAP ABAP about 13.5, SAP EWM about 14 and SAP MM about 15. Plan for 8–12 hours a week."
+    answer: "Each track runs for roughly 14–16.5 weeks including its capstone: SAP BASIS about 14 weeks, SAP SD about 14.5, SAP ABAP about 15, SAP EWM about 15.5 and SAP MM about 16.5. Every track includes a Consultant Lab (analysing a BRD, challenging requirements and writing specifications) and a Project Delivery & Jira module. Plan for 8–12 hours a week."
   - question: "Do I need coding knowledge to learn SAP?"
     answer: "Not for the functional tracks such as MM, SD and EWM. ABAP involves programming, and BASIS focuses on technical administration."
   - question: "Is SAP a good career for freshers?"
@@ -66,35 +66,35 @@ It also helps to learn near where you will work. You can meet mentors in person,
 
 ## SAP Classes in Pune at 42X Academy: Five Tracks
 
-42X Academy offers five SAP tracks. Each one is split into modules, built around the work consultants and developers do on real projects, and finished with a capstone.
+42X Academy offers five SAP tracks. Each one is split into modules, built around the work consultants and developers do on real projects, and finished with a capstone. Every track also includes a Consultant Lab, where you analyse a business requirements document, challenge unclear requirements and write the specification your role produces, and a Project Delivery & Jira module covering SAP Activate phases, user stories, sprints, RAID logs and cutover. Your capstone then runs as three Jira sprints.
 
 SAP MM (Materials Management)
 
-A functional, procure-to-pay track with 13 modules. You start with SAP and ERP fundamentals and master data, then move through procurement, inventory, invoice verification, valuation and MRP, and see how MM connects with FI/CO, SD, PP, QM and EWM. Embedded ABAP debugging and BASIS awareness help you understand what happens behind the screen. The capstone is a live client simulation of a full procure-to-pay cycle, with Jira sprints, stakeholder sign-off and a root-cause write-up for a data issue you must track down.
+A functional, procure-to-pay track with 15 modules. You start with SAP and ERP fundamentals and master data, then move through procurement, inventory, invoice verification, valuation and MRP, and see how MM connects with FI/CO, SD, PP, QM and EWM. Embedded ABAP debugging and BASIS awareness help you understand what happens behind the screen. The capstone is a live client simulation of a full procure-to-pay cycle, with Jira sprints, stakeholder sign-off and a root-cause write-up for a data issue you must track down.
 
 [Explore the SAP MM course in Pune →](/courses/sap-mm)
 
 SAP SD (Sales & Distribution)
 
-A functional, order-to-cash track with 12 modules covering enterprise structure, master data, pricing, availability checks, credit management, delivery, billing and returns, plus integration with MM, FI/CO and PP. The capstone is an order-to-cash simulation with a client demo and a documented fix for a pricing or credit-block problem.
+A functional, order-to-cash track with 14 modules covering enterprise structure, master data, pricing, availability checks, credit management, delivery, billing and returns, plus integration with MM, FI/CO and PP. The capstone is an order-to-cash simulation with a client demo and a documented fix for a pricing or credit-block problem.
 
 [Explore the SAP SD course in Pune →](/courses/sap-sd)
 
 SAP EWM (Extended Warehouse Management)
 
-A Basic and Advanced track with 11 modules. You learn EWM architecture, warehouse structures and master data, inbound and outbound processing, putaway, picking, packing and waves, monitoring and RF, and then advanced topics such as yard management, slotting, cross-docking, kitting and production integration. The capstone simulates warehouse operations from inbound to outbound and asks you to resolve an exception.
+A Basic and Advanced track with 13 modules. You learn EWM architecture, warehouse structures and master data, inbound and outbound processing, putaway, picking, packing and waves, monitoring and RF, and then advanced topics such as yard management, slotting, cross-docking, kitting and production integration. The capstone simulates warehouse operations from inbound to outbound and asks you to resolve an exception.
 
 [Explore the SAP EWM course in Pune →](/courses/sap-ewm)
 
 SAP ABAP (Technical / Developer)
 
-A developer track with 9 modules covering ABAP programming and the Data Dictionary, reports and ALV, dialog programming, enhancements and BAdIs, object-oriented ABAP, BAPIs and RFCs, data transfer, Fiori/UI5 and OData, debugging and performance analysis. In the capstone you build and debug a custom report and a BAdI for a client requirement, with a code walkthrough and a defect log.
+A developer track with 11 modules covering ABAP programming and the Data Dictionary, reports and ALV, dialog programming, enhancements and BAdIs, object-oriented ABAP, BAPIs and RFCs, data transfer, Fiori/UI5 and OData, debugging and performance analysis. In the capstone you build and debug a custom report and a BAdI for a client requirement, with a code walkthrough and a defect log.
 
 [Explore the SAP ABAP course in Pune →](/courses/sap-abap)
 
 SAP BASIS (Technical / Administration)
 
-An administration track with 9 modules covering SAP architecture, DEV/QA/PRD landscapes, installation and setup, user and client administration, the transport system, background jobs, spool, performance monitoring, dumps, logs, patching and security. The capstone is a system health-check: you diagnose three issues, track them as tickets, write an incident report and debrief stakeholders.
+An administration track with 11 modules covering SAP architecture, DEV/QA/PRD landscapes, installation and setup, user and client administration, the transport system, background jobs, spool, performance monitoring, dumps, logs, patching and security. The capstone is a system health-check: you diagnose three issues, track them as tickets, write an incident report and debrief stakeholders.
 
 [Explore the SAP BASIS course in Pune →](/courses/sap-basis)
 

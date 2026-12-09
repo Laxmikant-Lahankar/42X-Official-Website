@@ -67,3 +67,17 @@ export function standardFaqs({
     },
   ];
 }
+
+/** Consultant Lab + Project Delivery & Jira FAQs, shared by all SAP tracks. */
+export const CONSULTANT_FAQS: LandingFaq[] = [
+  {
+    question: "Will I learn to analyse a BRD and write specifications?",
+    answer:
+      "Yes. Every SAP track includes a Consultant Lab. You work through a sample business requirements document for your track, raise clarifying questions, decide what standard SAP can cover, and write the document your role produces: a functional specification for MM, SD and EWM, a technical specification for ABAP, or a change plan and runbook for BASIS. Your mentor reviews it against a clear checklist, and you use the same skills again in your capstone.",
+  },
+  {
+    question: "Will I learn Jira and how SAP projects are actually run?",
+    answer:
+      "Yes. Every SAP track includes a Project Delivery & Jira module covering SAP Activate phases, team roles, user stories, sprints, RAID logs, status reports, defect triage and cutover. You then run your capstone in Jira across three sprints with your mentor acting as the client. It is practical training, not an official certification.",
+  },
+];

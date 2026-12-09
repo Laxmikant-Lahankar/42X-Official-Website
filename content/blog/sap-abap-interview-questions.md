@@ -211,7 +211,7 @@ A common cause is FOR ALL ENTRIES with an empty driver table, which ignores that
 
 Write small programs every day and practise explaining them aloud. Keep a short portfolio: one report with ALV, one enhancement and one class. If you are comparing ABAP with functional or administration roles, read [which SAP module to choose](/blog/which-sap-module-to-choose).
 
-Our [SAP ABAP course](/courses/sap-abap) runs about 13.5 weeks across 9 modules, from ABAP fundamentals, reports and dialog programming through enhancements, object-oriented ABAP, function modules, BAPIs and RFCs, and data transfer, to Fiori/UI5 and OData basics and debugging and performance tuning. It does not cover RAP, CDS views or ABAP Cloud; those are sensible next steps using SAP's free learning resources. Classes run live online for students anywhere and in our [Pune classroom](/sap-course-in-pune). Compare all tracks on the [courses page](/courses). Our course certificate is not an SAP certification; SAP runs its own exams separately.
+Our [SAP ABAP course](/courses/sap-abap) runs about 15 weeks across 11 modules, from ABAP fundamentals, reports and dialog programming through enhancements, object-oriented ABAP, function modules, BAPIs and RFCs, and data transfer, to Fiori/UI5 and OData basics and debugging and performance tuning. It does not cover RAP, CDS views or ABAP Cloud; those are sensible next steps using SAP's free learning resources. Classes run live online for students anywhere and in our [Pune classroom](/sap-course-in-pune). Compare all tracks on the [courses page](/courses). Our course certificate is not an SAP certification; SAP runs its own exams separately.
 
 42X Academy is an independent training provider and is not affiliated with SAP SE.
 

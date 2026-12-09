@@ -110,9 +110,9 @@ For context on what is happening at SAP itself, read our analysis of the [report
 
 We teach five SAP tracks, live online for students anywhere and in a classroom in Pune. Three of them line up directly with migration work:
 
-- The [SAP MM course](/courses/sap-mm) (about 15 weeks) and the [SAP EWM course](/courses/sap-ewm) (about 14 weeks) for functional roles.
-- The [SAP BASIS course](/courses/sap-basis) (about 12.5 weeks) for system administration, patching and security.
-- The [SAP ABAP course](/courses/sap-abap) (about 13.5 weeks) for development.
+- The [SAP MM course](/courses/sap-mm) (about 16.5 weeks) and the [SAP EWM course](/courses/sap-ewm) (about 15.5 weeks) for functional roles.
+- The [SAP BASIS course](/courses/sap-basis) (about 14 weeks) for system administration, patching and security.
+- The [SAP ABAP course](/courses/sap-abap) (about 15 weeks) for development.
 
 We also teach [SAP SD](/courses/sap-sd). We do not teach FI/CO. Not sure which track suits you? Start with [which SAP module to choose](/blog/which-sap-module-to-choose), or compare all [courses](/courses). Our course certificate is not an SAP certification; SAP runs its own exams separately.
 

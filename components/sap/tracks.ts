@@ -27,7 +27,7 @@ export const SCHEDULE =
 export const PROFESSIONAL_SKILLS = [
   {
     title: "Jira & Agile",
-    body: "Agile and Scrum fundamentals, Jira projects and issue types, backlog grooming, sprint planning, and Scrum or Kanban boards.",
+    body: "Agile and Scrum fundamentals, Jira epics, stories and sprints, backlog grooming, RAID logs, status reports, and defect and change-request tracking.",
   },
   {
     title: "Professional communication",
@@ -49,7 +49,7 @@ export const SAP_TRACKS: SapTrack[] = [
     code: "SAP MM",
     name: "Materials Management",
     focus: "Procure-to-Pay (P2P) functional program",
-    duration: "~15 weeks",
+    duration: "~16.5 weeks",
     structure: "Functional, with embedded ABAP and BASIS awareness, plus a capstone",
     audience:
       "Learners aiming at SAP MM, procurement, and materials-management consulting.",
@@ -58,6 +58,8 @@ export const SAP_TRACKS: SapTrack[] = [
       "Master data, procurement, inventory, invoice verification, valuation, and MRP.",
       "How MM connects to FI/CO, SD, PP, QM, and EWM/WM.",
       "Embedded ABAP debugging and BASIS awareness.",
+      "Consultant skills most classes skip: questioning requirements, writing functional specs and testing what you build.",
+      "A capstone run like a real SAP project: Jira sprints, status reports, defects and a go-live checklist.",
     ],
     modules: [
       {
@@ -129,6 +131,18 @@ export const SAP_TRACKS: SapTrack[] = [
         focus: "What the system landscape means when a process fails",
         duration: "0.5 week",
       },
+      {
+        name: "Consultant Lab: Requirement to Spec",
+        focus:
+          "Analyse and challenge a BRD, run Fit-to-Standard workshops, build a fit-gap sheet, write a functional spec, test scripts and UAT, handle change requests",
+        duration: "1 week",
+      },
+      {
+        name: "SAP Project Delivery & Jira",
+        focus:
+          "SAP Activate phases and team roles, Jira epics, stories and sprints, user stories with acceptance criteria, RAID log and status reports, SIT/UAT defects, cutover and hypercare",
+        duration: "0.5 week",
+      },
     ],
     skills: [
       "Run a procure-to-pay cycle",
@@ -136,9 +150,11 @@ export const SAP_TRACKS: SapTrack[] = [
       "Read MRP and valuation",
       "Investigate a functional issue",
       "Write client-style documentation",
+      "Challenge a BRD and write a functional spec",
+      "Deliver work in Jira sprints",
     ],
     capstone:
-      "A live client simulation of a full P2P cycle, run in Jira sprints, with stakeholder sign-off and a root-cause write-up for an injected data issue.",
+      "A live client simulation of a full P2P cycle, run as three Jira sprints: question the client's BRD, write a fit-gap and functional spec, handle a mid-project change request, then get stakeholder sign-off and write a root-cause note for an injected data issue.",
     outcomes: [
       "Navigate the core MM processes.",
       "Work through procurement and inventory scenarios.",
@@ -159,7 +175,7 @@ export const SAP_TRACKS: SapTrack[] = [
     code: "SAP SD",
     name: "Sales & Distribution",
     focus: "Order-to-Cash (O2C) functional program",
-    duration: "~13 weeks",
+    duration: "~14.5 weeks",
     structure: "Functional, with embedded ABAP and BASIS awareness, plus a capstone",
     audience:
       "Learners aiming at SAP SD and sales or order-management consulting.",
@@ -169,6 +185,8 @@ export const SAP_TRACKS: SapTrack[] = [
       "Pricing, ATP, credit management, delivery, billing, and returns.",
       "Integration with MM, FI/CO, and PP.",
       "Embedded debugging and BASIS awareness.",
+      "Consultant skills most classes skip: questioning requirements, writing functional specs and testing what you build.",
+      "A capstone run like a real SAP project: Jira sprints, status reports, defects and a go-live checklist.",
     ],
     modules: [
       {
@@ -232,6 +250,18 @@ export const SAP_TRACKS: SapTrack[] = [
         focus: "What the landscape means when an order process fails",
         duration: "0.5 week",
       },
+      {
+        name: "Consultant Lab: Requirement to Spec",
+        focus:
+          "Analyse and challenge a BRD, run Fit-to-Standard workshops, build a fit-gap sheet, write a functional spec, test scripts and UAT, handle change requests",
+        duration: "1 week",
+      },
+      {
+        name: "SAP Project Delivery & Jira",
+        focus:
+          "SAP Activate phases and team roles, Jira epics, stories and sprints, user stories with acceptance criteria, RAID log and status reports, SIT/UAT defects, cutover and hypercare",
+        duration: "0.5 week",
+      },
     ],
     skills: [
       "Run an order-to-cash process",
@@ -239,9 +269,11 @@ export const SAP_TRACKS: SapTrack[] = [
       "Handle delivery, billing, and returns",
       "Investigate pricing and output issues",
       "Demo the process and document it",
+      "Challenge a BRD and write a functional spec",
+      "Deliver work in Jira sprints",
     ],
     capstone:
-      "A live order-to-cash simulation with Jira sprints, a client demo, and a documented fix for an injected pricing or credit-block issue.",
+      "A live order-to-cash simulation run as three Jira sprints: question the client's BRD, write a fit-gap and functional spec, absorb a pricing change request, run SIT/UAT, give a client demo and document the fix for an injected pricing or credit-block issue.",
     outcomes: [
       "Execute the order-to-cash lifecycle.",
       "Work with sales master data.",
@@ -262,7 +294,7 @@ export const SAP_TRACKS: SapTrack[] = [
     code: "SAP EWM",
     name: "Extended Warehouse Management",
     focus: "Warehouse program covering Basic and Advanced EWM",
-    duration: "~14 weeks",
+    duration: "~15.5 weeks",
     structure: "Basic and Advanced, with embedded debugging, plus a capstone",
     audience: "Learners interested in warehouse operations and EWM consulting.",
     gains: [
@@ -271,6 +303,8 @@ export const SAP_TRACKS: SapTrack[] = [
       "Inbound and outbound operations.",
       "Monitoring, RF, and exception handling.",
       "Yard, slotting, cross-docking, kitting, and production integration.",
+      "Consultant skills most classes skip: questioning requirements, writing functional specs and testing what you build.",
+      "A capstone run like a real SAP project: Jira sprints, status reports, defects and a go-live checklist.",
     ],
     modules: [
       {
@@ -328,6 +362,18 @@ export const SAP_TRACKS: SapTrack[] = [
         focus: "What the landscape means when warehouse integration fails",
         duration: "0.5 week",
       },
+      {
+        name: "Consultant Lab: Requirement to Spec",
+        focus:
+          "Analyse and challenge a BRD, run Fit-to-Standard workshops, build a fit-gap sheet, write a functional spec, test scripts and UAT, handle change requests",
+        duration: "1 week",
+      },
+      {
+        name: "SAP Project Delivery & Jira",
+        focus:
+          "SAP Activate phases and team roles, Jira epics, stories and sprints, user stories with acceptance criteria, RAID log and status reports, SIT/UAT defects, cutover and hypercare",
+        duration: "0.5 week",
+      },
     ],
     skills: [
       "Run inbound and outbound flows",
@@ -335,9 +381,11 @@ export const SAP_TRACKS: SapTrack[] = [
       "Use the monitor and RF",
       "Work advanced warehouse processes",
       "Investigate exceptions",
+      "Challenge a BRD and write a functional spec",
+      "Deliver work in Jira sprints",
     ],
     capstone:
-      "A warehouse simulation from inbound to outbound, run in Jira sprints, with a stakeholder demo and a resolved injected exception.",
+      "A warehouse operations simulation from inbound to outbound, run as three Jira sprints: question the client's BRD, write a fit-gap and functional spec, test RF processes, plan cutover, give a stakeholder demo and resolve an injected exception.",
     outcomes: [
       "Explain EWM structure and processes.",
       "Execute warehouse scenarios.",
@@ -358,7 +406,7 @@ export const SAP_TRACKS: SapTrack[] = [
     code: "SAP ABAP",
     name: "Technical / Developer",
     focus: "A dedicated SAP development program",
-    duration: "~13.5 weeks",
+    duration: "~15 weeks",
     structure: "Technical developer track plus a capstone",
     audience: "Learners pursuing an SAP technical developer path.",
     gains: [
@@ -367,6 +415,8 @@ export const SAP_TRACKS: SapTrack[] = [
       "Enhancements, BAdIs, and object-oriented ABAP.",
       "BAPIs, RFCs, and data-transfer techniques.",
       "Fiori and UI5, OData, debugging, and performance analysis.",
+      "Consultant skills most classes skip: questioning specs, writing technical specs and estimating effort.",
+      "A capstone run like a real SAP project: Jira sprints, status reports, defects and a go-live checklist.",
     ],
     modules: [
       {
@@ -414,6 +464,18 @@ export const SAP_TRACKS: SapTrack[] = [
         focus: "Find the slow path and the broken one",
         duration: "1.5 weeks",
       },
+      {
+        name: "Consultant Lab: FS to Code",
+        focus:
+          "Read and question functional specs, write technical specifications, estimate effort, clarify gaps with consultants",
+        duration: "1 week",
+      },
+      {
+        name: "SAP Project Delivery & Jira",
+        focus:
+          "SAP Activate phases and team roles, Jira epics, stories and sprints, user stories with acceptance criteria, RAID log and status reports, SIT/UAT defects, cutover and hypercare",
+        duration: "0.5 week",
+      },
     ],
     skills: [
       "Write and debug ABAP reports",
@@ -421,9 +483,11 @@ export const SAP_TRACKS: SapTrack[] = [
       "Build enhancements and BAdIs",
       "Move data with integration techniques",
       "Investigate performance",
+      "Turn a functional spec into a technical spec",
+      "Deliver work in Jira sprints",
     ],
     capstone:
-      "Build and debug a custom report plus a BAdI for an injected client requirement, with Jira sprints, a code walkthrough, and a test and defect log.",
+      "Build and debug a custom report and BAdI for an injected client requirement, run as three Jira sprints: question the functional spec, write a technical spec, pass code review, move it through transports, and finish with a code walkthrough and test/defect log.",
     outcomes: [
       "Develop core ABAP programs.",
       "Work with enhancements and object-oriented concepts.",
@@ -444,7 +508,7 @@ export const SAP_TRACKS: SapTrack[] = [
     code: "SAP BASIS",
     name: "Technical / Administration",
     focus: "SAP system administration and operations",
-    duration: "~12.5 weeks",
+    duration: "~14 weeks",
     structure: "Technical administration track plus a capstone",
     audience:
       "Learners pursuing SAP administration, monitoring, and technical operations.",
@@ -454,6 +518,8 @@ export const SAP_TRACKS: SapTrack[] = [
       "Background jobs, spool, and database concepts.",
       "Performance monitoring, dumps, and logs.",
       "Patching, security, and troubleshooting.",
+      "Consultant skills most classes skip: turning requests into designs, runbooks and change requests.",
+      "A capstone run like a real SAP project: Jira sprints, status reports, defects and a go-live checklist.",
     ],
     modules: [
       {
@@ -501,6 +567,18 @@ export const SAP_TRACKS: SapTrack[] = [
         focus: "Incidents, logs, and security fundamentals",
         duration: "1 week",
       },
+      {
+        name: "Consultant Lab: Request to Runbook",
+        focus:
+          "Turn requests into designs, plan transports and roles, write step-by-step runbooks, raise CAB change requests",
+        duration: "1 week",
+      },
+      {
+        name: "SAP Project Delivery & Jira",
+        focus:
+          "SAP Activate phases and team roles, Jira epics, stories and sprints, user stories with acceptance criteria, RAID log and status reports, SIT/UAT defects, cutover and hypercare",
+        duration: "0.5 week",
+      },
     ],
     skills: [
       "Read architecture and landscapes",
@@ -508,9 +586,11 @@ export const SAP_TRACKS: SapTrack[] = [
       "Manage transports and jobs",
       "Monitor and diagnose incidents",
       "Cover database, patching, and security fundamentals",
+      "Plan changes with tickets and runbooks",
+      "Deliver work in Jira sprints",
     ],
     capstone:
-      "A system health-check simulation: diagnose three injected issues, track them as Jira tickets, write an incident report, and debrief stakeholders.",
+      "A system health-check simulation run as three Jira sprints: work change and incident tickets, plan a maintenance window with a runbook and CAB change request, diagnose three injected issues, write an incident report and lead a stakeholder debrief.",
     outcomes: [
       "Understand SAP technical architecture.",
       "Handle core administration scenarios.",

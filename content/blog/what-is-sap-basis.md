@@ -19,7 +19,7 @@ title: "SAP BASIS: What It Is, What Admins Do and How to Learn It"
 intro: "SAP BASIS is the technical administration of SAP systems: installing them, connecting them, securing them and keeping them running so everyone else can work. If MM, SD and EWM are the business processes, BASIS is the engine room underneath. This guide explains what SAP BASIS is in practical terms, what an administrator does on a normal day, how cloud offerings such as RISE with SAP are changing the job, and how to start learning it."
 faqs:
   - question: "How long does it take to learn SAP BASIS?"
-    answer: "The 42X SAP BASIS course runs about 12.5 weeks across 9 modules plus a capstone, with 8 to 12 hours of study a week. Becoming confident on live systems takes longer: most people build that through support or junior administration roles after the course."
+    answer: "The 42X SAP BASIS course runs about 14 weeks across 11 modules plus a capstone, with 8 to 12 hours of study a week. Becoming confident on live systems takes longer: most people build that through support or junior administration roles after the course."
   - question: "Does SAP BASIS require coding?"
     answer: "Not in the way ABAP development does. BASIS work is mostly administration, monitoring and troubleshooting. Basic scripting and the ability to read an error trace or a short dump help a lot, but you are not writing business programs."
   - question: "Is SAP BASIS good for freshers?"
@@ -179,7 +179,7 @@ Start with the concepts (architecture, landscape, clients), then practise the co
 
 **Hands-on practice.** Reading is not enough for BASIS. You need to schedule a job and watch it fail, assign a role and test it, and read a real dump. Whatever route you choose, make sure it includes practical work and someone to review it.
 
-**The 42X SAP BASIS track.** Our [SAP BASIS course](/courses/sap-basis) runs about 12.5 weeks: 9 modules plus a capstone. It covers SAP architecture and DEV/QA/PRD landscapes, user and client administration and TMS, background jobs, spool and database concepts, performance monitoring, dumps and logs, and patching, security and troubleshooting. The capstone is a system health-check: you diagnose three injected issues, track them as Jira tickets, write an incident report and debrief stakeholders.
+**The 42X SAP BASIS track.** Our [SAP BASIS course](/courses/sap-basis) runs about 14 weeks: 11 modules plus a capstone. It covers SAP architecture and DEV/QA/PRD landscapes, user and client administration and TMS, background jobs, spool and database concepts, performance monitoring, dumps and logs, and patching, security and troubleshooting. The capstone is a system health-check: you diagnose three injected issues, track them as Jira tickets, write an incident report and debrief stakeholders.
 
 You get 1-on-1 mentorship, plus professional skills such as Jira and Agile, problem solving and meeting facilitation. Plan for 8 to 12 hours a week, which works alongside a job. Classes run live online for students anywhere, and in classroom batches on J.M. Road. If you would rather study in person, see our guide to [SAP classes in Pune](/sap-course-in-pune). If you are abroad, read how to [learn SAP online](/blog/learn-sap-online) first. You can compare every track on the [courses page](/courses).
 

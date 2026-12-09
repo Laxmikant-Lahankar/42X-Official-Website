@@ -142,11 +142,11 @@ Two red flags deserve a mention:
 
 We teach five SAP tracks. You can compare them on the [courses page](/courses):
 
-- [SAP MM course](/courses/sap-mm): Materials Management, procure-to-pay. About 15 weeks, 13 modules plus a capstone.
-- [SAP SD course](/courses/sap-sd): Sales and Distribution, order-to-cash. About 13 weeks, 12 modules plus a capstone.
-- [SAP EWM course](/courses/sap-ewm): Extended Warehouse Management, basic and advanced. About 14 weeks, 11 modules plus a capstone.
-- [SAP ABAP course](/courses/sap-abap): technical development track. About 13.5 weeks, 9 modules plus a capstone.
-- [SAP BASIS course](/courses/sap-basis): technical administration track. About 12.5 weeks, 9 modules plus a capstone.
+- [SAP MM course](/courses/sap-mm): Materials Management, procure-to-pay. About 16.5 weeks, 15 modules plus a capstone.
+- [SAP SD course](/courses/sap-sd): Sales and Distribution, order-to-cash. About 14.5 weeks, 14 modules plus a capstone.
+- [SAP EWM course](/courses/sap-ewm): Extended Warehouse Management, basic and advanced. About 15.5 weeks, 13 modules plus a capstone.
+- [SAP ABAP course](/courses/sap-abap): technical development track. About 15 weeks, 11 modules plus a capstone.
+- [SAP BASIS course](/courses/sap-basis): technical administration track. About 14 weeks, 11 modules plus a capstone.
 
 Torn between the two main logistics modules? Our comparison of [SAP MM vs SAP SD](/blog/sap-mm-vs-sap-sd) walks through both. No prior SAP experience is needed for any track. Every track also builds professional skills: Jira and Agile, professional communication, problem solving and meeting facilitation, which matter just as much in a remote team.
 

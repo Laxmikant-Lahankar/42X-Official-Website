@@ -81,15 +81,15 @@ For two examples of what employers test, see our [SAP MM interview questions](/b
 
 How long an SAP course takes depends on the module, the depth and how many hours a week you study. Short introductions can take days, but a course that prepares you for a role, with practice and a project, usually runs for a few months.
 
-At 42X Academy, each SAP track runs between about 12.5 and 15 weeks, with 8 to 12 hours of study a week:
+At 42X Academy, each SAP track runs between about 14 and 16.5 weeks, with 8 to 12 hours of study a week:
 
 | Course | Duration |
 |---|---|
-| [SAP BASIS](/courses/sap-basis) | About 12.5 weeks |
-| [SAP SD](/courses/sap-sd) | About 13 weeks |
-| [SAP ABAP](/courses/sap-abap) | About 13.5 weeks |
-| [SAP EWM](/courses/sap-ewm) | About 14 weeks |
-| [SAP MM](/courses/sap-mm) | About 15 weeks |
+| [SAP BASIS](/courses/sap-basis) | About 14 weeks |
+| [SAP SD](/courses/sap-sd) | About 14.5 weeks |
+| [SAP ABAP](/courses/sap-abap) | About 15 weeks |
+| [SAP EWM](/courses/sap-ewm) | About 15.5 weeks |
+| [SAP MM](/courses/sap-mm) | About 16.5 weeks |
 
 ## Who is eligible for an SAP course?
 

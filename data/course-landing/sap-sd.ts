@@ -1,12 +1,12 @@
-import { EYEBROW, standardFaqs, type CourseLanding } from "./types";
+import { CONSULTANT_FAQS, EYEBROW, standardFaqs, type CourseLanding } from "./types";
 
 export const SAP_SD_LANDING: CourseLanding = {
   seoDescription:
-    "SAP SD course online or in Pune: order-to-cash in S/4HANA, sales orders, pricing, ATP, credit, delivery and billing, with a live O2C capstone. ~13 weeks.",
+    "SAP SD course online or in Pune: order-to-cash in S/4HANA, sales orders, pricing, ATP, credit, delivery and billing, with a live O2C capstone. ~14.5 weeks.",
   eyebrow: EYEBROW,
   headlineAccent: "Master order-to-cash in SAP.",
   lede: "Take an order from quotation to cash in SAP S/4HANA: pricing, availability, credit, delivery and billing, with debugging skills built in.",
-  totalWeeks: "~13",
+  totalWeeks: "~14.5",
   reading: ["sap-sd-interview-questions", "sap-mm-vs-sap-sd", "which-sap-module-to-choose"],
   scene: "o2c",
   roles: [
@@ -29,11 +29,14 @@ export const SAP_SD_LANDING: CourseLanding = {
       { tone: "ok", text: "Resolved · Order released, billed, demoed" },
     ],
   },
-  faqs: standardFaqs({
-    name: "SAP SD",
-    weeks: "~13",
-    modules: 12,
-    prerequisite:
-      "No. We start with the SD enterprise structure and the O2C flow before configuration. Graduates, sales and customer-service professionals and career-switchers all follow the same path, with 1-on-1 mentorship.",
-  }),
+  faqs: [
+    ...standardFaqs({
+      name: "SAP SD",
+      weeks: "~14.5",
+      modules: 14,
+      prerequisite:
+        "No. We start with the SD enterprise structure and the O2C flow before configuration. Graduates, sales and customer-service professionals and career-switchers all follow the same path, with 1-on-1 mentorship.",
+    }),
+    ...CONSULTANT_FAQS,
+  ],
 };

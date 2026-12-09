@@ -223,7 +223,7 @@ Check the MRP type and MRP views in the material master, the planning settings f
 
 Explain the P2P cycle and the main movement types aloud until you can do it without notes. Then practise in a real system: post documents, check stock and trace the accounting entries. If you are deciding between modules, read [SAP MM vs SAP SD](/blog/sap-mm-vs-sap-sd) or [which SAP module to choose](/blog/which-sap-module-to-choose).
 
-Our [SAP MM course](/courses/sap-mm) runs about 15 weeks across 13 modules, including master data, procurement (P2P), inventory management, invoice verification, valuation and account determination, MRP, special procurement and integration, with ABAP debugging skills for MM consultants built in. Classes run live online for students anywhere and in our [Pune classroom](/sap-course-in-pune). Compare all tracks on the [courses page](/courses). Our course certificate is not an SAP certification; SAP runs its own exams separately.
+Our [SAP MM course](/courses/sap-mm) runs about 16.5 weeks across 15 modules, including master data, procurement (P2P), inventory management, invoice verification, valuation and account determination, MRP, special procurement and integration, with ABAP debugging skills for MM consultants built in. Classes run live online for students anywhere and in our [Pune classroom](/sap-course-in-pune). Compare all tracks on the [courses page](/courses). Our course certificate is not an SAP certification; SAP runs its own exams separately.
 
 42X Academy is an independent training provider and is not affiliated with SAP SE.
 

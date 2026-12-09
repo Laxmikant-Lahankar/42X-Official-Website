@@ -74,7 +74,7 @@ SAP MM (Materials Management) runs everything a company buys. You work with purc
 
 A typical problem: a supplier invoice is blocked for a price variance. You check the purchase order history and the goods receipt / invoice receipt (GR/IR) position, and find that a wrong price in the info record caused it.
 
-MM suits people from purchasing, supply chain, stores or engineering who like structured, operational work. The 42X track runs about 15 weeks, with 13 modules plus a capstone that simulates a full procure-to-pay cycle. See the [SAP MM course](/courses/sap-mm) for details.
+MM suits people from purchasing, supply chain, stores or engineering who like structured, operational work. The 42X track runs about 16.5 weeks, with 15 modules plus a capstone that simulates a full procure-to-pay cycle. See the [SAP MM course](/courses/sap-mm) for details.
 
 ### SAP SD: order-to-cash
 
@@ -82,7 +82,7 @@ SAP SD (Sales and Distribution) runs everything a company sells. You work with q
 
 A typical problem: a sales order is stuck on credit block and the customer is waiting. You read the credit check and the pricing log, and find that a wrong condition record inflated the order value.
 
-SD suits people from sales, customer service, commerce or marketing who like customer-facing processes. The 42X track runs about 13 weeks, with 12 modules plus an order-to-cash capstone. See the [SAP SD course](/courses/sap-sd). If you are torn between these two, read [SAP MM vs SAP SD](/blog/sap-mm-vs-sap-sd).
+SD suits people from sales, customer service, commerce or marketing who like customer-facing processes. The 42X track runs about 14.5 weeks, with 14 modules plus an order-to-cash capstone. See the [SAP SD course](/courses/sap-sd). If you are torn between these two, read [SAP MM vs SAP SD](/blog/sap-mm-vs-sap-sd).
 
 ### SAP EWM: warehouse operations
 
@@ -90,7 +90,7 @@ SAP EWM (Extended Warehouse Management) controls what happens inside a warehouse
 
 A typical problem: a warehouse task is stuck in a queue and outbound shipping has stopped. You trace how the task was created and find a wrong storage type search sequence.
 
-EWM suits logistics and warehouse people, and MM consultants who want to go deeper into execution. The 42X track runs about 14 weeks, with 11 modules plus a warehouse capstone. See the [SAP EWM course](/courses/sap-ewm). If you have heard of "WM" in job ads, our post on [SAP WM vs EWM](/blog/sap-wm-vs-ewm) explains the difference.
+EWM suits logistics and warehouse people, and MM consultants who want to go deeper into execution. The 42X track runs about 15.5 weeks, with 13 modules plus a warehouse capstone. See the [SAP EWM course](/courses/sap-ewm). If you have heard of "WM" in job ads, our post on [SAP WM vs EWM](/blog/sap-wm-vs-ewm) explains the difference.
 
 ### SAP ABAP: development
 
@@ -98,7 +98,7 @@ ABAP is SAP's own programming language. ABAP developers build what standard SAP 
 
 A typical problem: a custom report times out in the test system. You run an SQL trace and find a database SELECT inside a loop, rewrite the query and get the code reviewed.
 
-ABAP suits people who enjoy programming, including CS and IT graduates and developers from other languages. Any programming background helps, but the course starts from fundamentals. The 42X track runs about 13.5 weeks, with 9 modules plus a capstone. See the [SAP ABAP course](/courses/sap-abap), and read [how to become an SAP ABAP developer](/blog/how-to-become-sap-abap-developer) for the full roadmap.
+ABAP suits people who enjoy programming, including CS and IT graduates and developers from other languages. Any programming background helps, but the course starts from fundamentals. The 42X track runs about 15 weeks, with 11 modules plus a capstone. See the [SAP ABAP course](/courses/sap-abap), and read [how to become an SAP ABAP developer](/blog/how-to-become-sap-abap-developer) for the full roadmap.
 
 ### SAP BASIS: administration
 
@@ -106,7 +106,7 @@ SAP BASIS is the technical foundation that keeps SAP systems running. BASIS admi
 
 A typical problem: short dumps start spiking in production. You check the dump analysis and system log, trace the cause to a failed chain of background jobs, reschedule them and file an incident report.
 
-BASIS suits people from IT infrastructure, system administration or support who like keeping systems healthy. Comfort with operating systems and networking basics helps. The 42X track runs about 12.5 weeks, with 9 modules plus a capstone. See the [SAP BASIS course](/courses/sap-basis), and read [what is SAP BASIS](/blog/what-is-sap-basis) for a closer look at the role.
+BASIS suits people from IT infrastructure, system administration or support who like keeping systems healthy. Comfort with operating systems and networking basics helps. The 42X track runs about 14 weeks, with 11 modules plus a capstone. See the [SAP BASIS course](/courses/sap-basis), and read [what is SAP BASIS](/blog/what-is-sap-basis) for a closer look at the role.
 
 ## What about FICO, SuccessFactors and others?
 

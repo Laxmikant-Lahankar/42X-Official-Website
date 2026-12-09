@@ -1,12 +1,12 @@
-import { EYEBROW, standardFaqs, type CourseLanding } from "./types";
+import { CONSULTANT_FAQS, EYEBROW, standardFaqs, type CourseLanding } from "./types";
 
 export const SAP_MM_LANDING: CourseLanding = {
   seoDescription:
-    "SAP MM course online or in Pune: procure-to-pay in S/4HANA, purchasing, inventory, MIRO, valuation and MRP, with a live P2P capstone. ~15 weeks.",
+    "SAP MM course online or in Pune: procure-to-pay in S/4HANA, purchasing, inventory, MIRO, valuation and MRP, with a live P2P capstone. ~16.5 weeks.",
   eyebrow: EYEBROW,
   headlineAccent: "Master procure-to-pay in SAP.",
   lede: "Run the full P2P cycle in SAP S/4HANA: purchasing, inventory, invoice verification and MRP, with debugging skills built in.",
-  totalWeeks: "~15",
+  totalWeeks: "~16.5",
   reading: ["sap-mm-interview-questions", "sap-p2p-process-with-tcodes", "sap-mm-vs-sap-sd"],
   scene: "p2p",
   roles: [
@@ -29,11 +29,14 @@ export const SAP_MM_LANDING: CourseLanding = {
       { tone: "ok", text: "Resolved · Invoice posted, root cause documented" },
     ],
   },
-  faqs: standardFaqs({
-    name: "SAP MM",
-    weeks: "~15",
-    modules: 13,
-    prerequisite:
-      "No. We start with SAP navigation and organisational structures before procurement. Graduates, procurement professionals and career-switchers all follow the same path, with 1-on-1 mentorship.",
-  }),
+  faqs: [
+    ...standardFaqs({
+      name: "SAP MM",
+      weeks: "~16.5",
+      modules: 15,
+      prerequisite:
+        "No. We start with SAP navigation and organisational structures before procurement. Graduates, procurement professionals and career-switchers all follow the same path, with 1-on-1 mentorship.",
+    }),
+    ...CONSULTANT_FAQS,
+  ],
 };

@@ -19,7 +19,7 @@ faqs:
   - question: "Can a fresher become an SAP ABAP developer?"
     answer: "Yes. Freshers with a computer science, IT or engineering background often adapt quickly, but any graduate who enjoys logical problem solving can learn it. What matters most is steady practice and a portfolio that shows you can build and debug real programs."
   - question: "How long does it take to learn SAP ABAP?"
-    answer: "It depends on your starting point and how much you practise. The 42X SAP ABAP track runs about 13.5 weeks (9 modules plus a capstone) at 8 to 12 hours a week. Becoming confident on live projects takes further time on real systems after that."
+    answer: "It depends on your starting point and how much you practise. The 42X SAP ABAP track runs about 15 weeks (11 modules plus a capstone) at 8 to 12 hours a week. Becoming confident on live projects takes further time on real systems after that."
   - question: "Is ABAP still relevant with S/4HANA and ABAP Cloud?"
     answer: "Yes. Many companies run large amounts of custom classic ABAP code that must be maintained, fixed and migrated. At the same time, SAP is steering new extensions toward ABAP Cloud, so the strongest developers know both."
   - question: "Do I need Java or another language before ABAP?"
@@ -170,7 +170,7 @@ On careers, we are not quoting salary figures. Pay varies widely by country, com
 
 ## Learning ABAP with 42X
 
-Our [SAP ABAP course](/courses/sap-abap) runs about 13.5 weeks: 9 modules plus a capstone, at 8 to 12 hours a week, so you can study alongside a job. It covers stages 1 to 7 of this roadmap. You get 1-on-1 mentorship and the same syllabus whether you join live online or in the classroom.
+Our [SAP ABAP course](/courses/sap-abap) runs about 15 weeks: 11 modules plus a capstone, at 8 to 12 hours a week, so you can study alongside a job. It covers stages 1 to 7 of this roadmap. You get 1-on-1 mentorship and the same syllabus whether you join live online or in the classroom.
 
 In short, the track covers:
 

@@ -160,6 +160,8 @@ export const COURSES: CourseContent[] = [
       "Master data, procurement, inventory, invoice verification, valuation and MRP",
       "Integration with FI/CO, SD, PP, QM and EWM/WM",
       "Embedded ABAP debugging and BASIS awareness",
+      "Consultant skills most classes skip: questioning requirements, writing specs and testing what you build",
+      "Run your capstone like a real SAP project: Jira sprints, status reports, defects and a go-live checklist",
     ],
     modules: [
       m("SAP & ERP Fundamentals", "1 week", [
@@ -235,6 +237,22 @@ export const COURSES: CourseContent[] = [
         "Roles and authorizations overview",
         "Background jobs overview",
       ]),
+      m("Consultant Lab: Requirement to Spec", "1 week", [
+        "Analyse and challenge a BRD",
+        "Run Fit-to-Standard workshops",
+        "Build a fit-gap sheet",
+        "Write a RICEFW functional spec",
+        "Test scripts and UAT",
+        "Handle change requests",
+      ]),
+      m("SAP Project Delivery & Jira", "0.5 week", [
+        "SAP Activate phases and team roles",
+        "Jira epics, stories and sprints",
+        "Writing user stories with acceptance criteria",
+        "RAID log and weekly status",
+        "SIT/UAT defects and change requests",
+        "Cutover, go-live and hypercare basics",
+      ]),
     ],
     skills: [
       "P2P execution",
@@ -242,15 +260,20 @@ export const COURSES: CourseContent[] = [
       "MRP and valuation awareness",
       "Functional issue investigation",
       "Client-style documentation",
+      "Requirements analysis",
+      "Functional specification",
+      "Jira and agile delivery",
     ],
     capstone:
-      "Live client simulation of a full P2P cycle, Jira sprints, stakeholder sign-off and root-cause write-up for an injected data issue.",
+      "Live client simulation of a full P2P cycle, run as three Jira sprints: question the client's BRD, write a fit-gap and functional spec, handle a mid-project change request, test a 3-way-match defect, then get stakeholder sign-off and write a root-cause note for an injected data issue.",
     outcomes: [
       "Navigate core MM processes",
       "Understand procurement and inventory scenarios",
       "Explain integration points",
       "Investigate common functional issues",
       "Present and document a solution",
+      "Challenge a BRD and write a functional spec",
+      "Work in Jira sprints on an SAP project",
     ],
     roles: [
       "SAP MM Consultant",
@@ -275,6 +298,8 @@ export const COURSES: CourseContent[] = [
       "Pricing, ATP, credit management, delivery, billing and returns",
       "Integration with MM, FI/CO and PP",
       "Embedded debugging and BASIS awareness",
+      "Consultant skills most classes skip: questioning requirements, writing specs and testing what you build",
+      "Run your capstone like a real SAP project: Jira sprints, status reports, defects and a go-live checklist",
     ],
     modules: [
       m("SD Basics & Enterprise Structure", "1 week", [
@@ -351,6 +376,22 @@ export const COURSES: CourseContent[] = [
         "Roles and authorizations overview",
         "Background jobs overview",
       ]),
+      m("Consultant Lab: Requirement to Spec", "1 week", [
+        "Analyse and challenge a BRD",
+        "Run Fit-to-Standard workshops",
+        "Build a fit-gap sheet",
+        "Write a RICEFW functional spec",
+        "Test scripts and UAT",
+        "Handle change requests",
+      ]),
+      m("SAP Project Delivery & Jira", "0.5 week", [
+        "SAP Activate phases and team roles",
+        "Jira epics, stories and sprints",
+        "Writing user stories with acceptance criteria",
+        "RAID log and weekly status",
+        "SIT/UAT defects and change requests",
+        "Cutover, go-live and hypercare basics",
+      ]),
     ],
     skills: [
       "O2C process execution",
@@ -358,15 +399,20 @@ export const COURSES: CourseContent[] = [
       "Delivery, billing and returns",
       "Pricing/output issue investigation",
       "Client demo and documentation",
+      "Requirements analysis",
+      "Functional specification",
+      "Jira and agile delivery",
     ],
     capstone:
-      "Live O2C simulation with Jira sprints, client demo and documented resolution for an injected pricing/credit-block issue.",
+      "Live O2C simulation run as three Jira sprints: question the client's BRD, write a fit-gap and functional spec, absorb a pricing change request, run SIT/UAT, give a client demo and document the fix for an injected pricing/credit-block issue.",
     outcomes: [
       "Execute the O2C lifecycle",
       "Work with sales master data",
       "Understand integration",
       "Approach functional issues systematically",
       "Demonstrate an end-to-end process",
+      "Challenge a BRD and write a functional spec",
+      "Work in Jira sprints on an SAP project",
     ],
     roles: [
       "SAP SD Consultant",
@@ -391,6 +437,8 @@ export const COURSES: CourseContent[] = [
       "Inbound and outbound operations",
       "Monitoring, RF and exception handling",
       "Advanced yard, slotting, cross-docking, kitting and production integration",
+      "Consultant skills most classes skip: questioning requirements, writing specs and testing what you build",
+      "Run your capstone like a real SAP project: Jira sprints, status reports, defects and a go-live checklist",
     ],
     modules: [
       m("Introduction to EWM", "1 week", [
@@ -456,6 +504,22 @@ export const COURSES: CourseContent[] = [
         "Roles and authorizations overview",
         "Background jobs overview",
       ]),
+      m("Consultant Lab: Requirement to Spec", "1 week", [
+        "Analyse and challenge a BRD",
+        "Run Fit-to-Standard workshops",
+        "Build a fit-gap sheet",
+        "Write a RICEFW functional spec",
+        "Test scripts and UAT",
+        "Handle change requests",
+      ]),
+      m("SAP Project Delivery & Jira", "0.5 week", [
+        "SAP Activate phases and team roles",
+        "Jira epics, stories and sprints",
+        "Writing user stories with acceptance criteria",
+        "RAID log and weekly status",
+        "SIT/UAT defects and change requests",
+        "Cutover, go-live and hypercare basics",
+      ]),
     ],
     skills: [
       "Inbound/outbound execution",
@@ -463,15 +527,20 @@ export const COURSES: CourseContent[] = [
       "Monitoring and RF awareness",
       "Advanced warehouse processes",
       "Exception investigation",
+      "Requirements analysis",
+      "Functional specification",
+      "Jira and agile delivery",
     ],
     capstone:
-      "Warehouse operations simulation from inbound to outbound, Jira sprints, stakeholder demo and resolution of an injected exception.",
+      "Warehouse operations simulation from inbound to outbound, run as three Jira sprints: question the client's BRD, write a fit-gap and functional spec, test RF processes, plan a bin load and cutover, give a stakeholder demo and resolve an injected exception.",
     outcomes: [
       "Explain EWM structure and processes",
       "Execute warehouse scenarios",
       "Understand ERP–EWM integration",
       "Investigate exceptions",
       "Demonstrate end-to-end warehouse flow",
+      "Challenge a BRD and write a functional spec",
+      "Work in Jira sprints on an SAP project",
     ],
     roles: [
       "SAP EWM Consultant",
@@ -495,6 +564,8 @@ export const COURSES: CourseContent[] = [
       "Enhancements, BAdIs and OO ABAP",
       "BAPIs/RFCs and data-transfer techniques",
       "Fiori/UI5, OData, debugging and performance analysis",
+      "Consultant skills most classes skip: questioning requirements, writing specs and testing what you build",
+      "Run your capstone like a real SAP project: Jira sprints, status reports, defects and a go-live checklist",
     ],
     modules: [
       m("ABAP Fundamentals", "2 weeks", [
@@ -541,6 +612,20 @@ export const COURSES: CourseContent[] = [
         "Runtime analysis (SAT)",
         "Code inspector and optimization",
       ]),
+      m("Consultant Lab: FS to Code", "1 week", [
+        "Read and question functional specs",
+        "Write technical specifications",
+        "Estimate development effort",
+        "Clarify gaps with consultants",
+      ]),
+      m("SAP Project Delivery & Jira", "0.5 week", [
+        "SAP Activate phases and team roles",
+        "Jira epics, stories and sprints",
+        "Writing user stories with acceptance criteria",
+        "RAID log and weekly status",
+        "SIT/UAT defects and change requests",
+        "Cutover, go-live and hypercare basics",
+      ]),
     ],
     skills: [
       "ABAP reports and debugging",
@@ -548,15 +633,20 @@ export const COURSES: CourseContent[] = [
       "Enhancements/BAdIs",
       "Integration and data transfer",
       "Performance investigation",
+      "Requirements analysis",
+      "Technical specification",
+      "Jira and agile delivery",
     ],
     capstone:
-      "Build and debug a custom report + BAdI for an injected client requirement, with Jira sprints, code walkthrough and test/defect log.",
+      "Build and debug a custom report + BAdI for an injected client requirement, run as three Jira sprints: question the functional spec, write a technical spec, pass code review, move it through transports, and finish with a code walkthrough and test/defect log.",
     outcomes: [
       "Develop core ABAP programs",
       "Work with enhancements and OO concepts",
       "Understand integration and data transfer",
       "Debug performance issues",
       "Present a development solution",
+      "Turn a functional spec into a technical spec and estimate",
+      "Work in Jira sprints on an SAP project",
     ],
     roles: [
       "SAP ABAP Developer",
@@ -581,6 +671,8 @@ export const COURSES: CourseContent[] = [
       "Background jobs, spool and database concepts",
       "Performance monitoring, dumps and logs",
       "Patching, security and troubleshooting",
+      "Consultant skills most classes skip: questioning requirements, writing specs and testing what you build",
+      "Run your capstone like a real SAP project: Jira sprints, status reports, defects and a go-live checklist",
     ],
     modules: [
       m("SAP Architecture & System Landscape", "1 week", [
@@ -629,6 +721,20 @@ export const COURSES: CourseContent[] = [
         "Security audit basics",
         "Incident troubleshooting",
       ]),
+      m("Consultant Lab: Request to Runbook", "1 week", [
+        "Turn requests into designs",
+        "Plan transports and roles",
+        "Write step-by-step runbooks",
+        "Raise CAB change requests",
+      ]),
+      m("SAP Project Delivery & Jira", "0.5 week", [
+        "SAP Activate phases and team roles",
+        "Jira epics, stories and sprints",
+        "Writing user stories with acceptance criteria",
+        "RAID log and weekly status",
+        "SIT/UAT defects and change requests",
+        "Cutover, go-live and hypercare basics",
+      ]),
     ],
     skills: [
       "Architecture and landscape",
@@ -636,15 +742,20 @@ export const COURSES: CourseContent[] = [
       "Transport and job management",
       "Monitoring and incident diagnosis",
       "Database, patching and security fundamentals",
+      "Requirements analysis",
+      "Change management",
+      "Jira and agile delivery",
     ],
     capstone:
-      "System health-check simulation: diagnose three injected issues, track them as Jira tickets, prepare an incident report and conduct a stakeholder debrief.",
+      "System health-check simulation run as three Jira sprints: work change and incident tickets, plan a maintenance window with a runbook and CAB change request, diagnose three injected issues, prepare an incident report and lead a stakeholder debrief.",
     outcomes: [
       "Understand SAP technical architecture",
       "Handle core administration scenarios",
       "Monitor and troubleshoot issues",
       "Document incidents",
       "Communicate resolutions",
+      "Plan and document changes through tickets and runbooks",
+      "Work in Jira sprints on an SAP project",
     ],
     roles: [
       "SAP BASIS Administrator",
@@ -917,7 +1028,7 @@ export const PROFESSIONAL_SKILLS: { area: string; practice: string }[] = [
   {
     area: "Jira & Agile",
     practice:
-      "Agile/Scrum fundamentals, Jira projects and issue types, backlog grooming, sprint planning, Scrum/Kanban board.",
+      "Agile/Scrum fundamentals, Jira epics, stories and sprints, backlog grooming, RAID logs, status reports, defect and change-request tracking.",
   },
   {
     area: "Professional communication",
