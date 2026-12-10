@@ -13,6 +13,7 @@ import {
   saveConsent,
   subscribeConsent,
 } from "@/lib/consent";
+import { watchWhatsAppClicks } from "@/lib/analytics";
 
 // Server render and first client render: nothing (avoids hydration mismatch).
 const SERVER = "__server__";
@@ -44,6 +45,9 @@ export function CookieConsent() {
     window.addEventListener(OPEN_SETTINGS_EVENT, open);
     return () => window.removeEventListener(OPEN_SETTINGS_EVENT, open);
   }, []);
+
+  // WhatsApp clicks count as Meta "Contact" (only sent if the Pixel is loaded).
+  useEffect(() => watchWhatsAppClicks(), []);
 
   // Meta Pixel follows the stored choice (or the regional default).
   const marketing = ready ? marketingAllowed(consent) : false;
