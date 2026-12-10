@@ -11,7 +11,7 @@
 export const CONSENT_KEY = "42x_consent";
 export const CONSENT_EVENT = "42x:consent";
 export const OPEN_SETTINGS_EVENT = "42x:open-cookie-settings";
-const META_PIXEL_ID = "28757198127235681";
+const META_PIXEL_ID = "1832044461467075"; // 42X Academy portfolio dataset (Dec 2026)
 
 /** EEA + UK + Switzerland, used for Google Consent Mode region defaults. */
 export const CONSENT_REQUIRED_REGIONS = [
