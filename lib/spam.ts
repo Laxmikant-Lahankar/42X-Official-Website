@@ -6,7 +6,8 @@
  * "invalid": a real validation error the visitor should see.
  */
 
-const MIN_FILL_MS = 2500;
+// Low on purpose: returning visitors (prefilled) and browser autofill submit in ~1s.
+const MIN_FILL_MS = 300;
 const URLISH = /(https?:\/\/|www\.|\.(com|net|ru|xyz|top|info|biz)\b|<|>)/i;
 const EMAIL = /^[^\s@<>]{1,64}@[^\s@<>]+\.[a-z]{2,}$/i;
 
@@ -27,8 +28,10 @@ export function checkLead(body: LeadInput): SpamVerdict {
   if (typeof body.hp === "string" && body.hp.trim() !== "") {
     return { ok: false, kind: "bot", reason: "honeypot" };
   }
-  const elapsed = Number(body.elapsedMs);
-  if (!Number.isFinite(elapsed) || elapsed < MIN_FILL_MS) {
+  // Unknown start time (null/missing) is not treated as a bot: losing a real
+  // lead costs far more than letting an odd spam entry through.
+  const elapsed = body.elapsedMs == null ? null : Number(body.elapsedMs);
+  if (elapsed !== null && (!Number.isFinite(elapsed) || elapsed < MIN_FILL_MS)) {
     return { ok: false, kind: "bot", reason: `too fast (${body.elapsedMs})` };
   }
 
