@@ -437,6 +437,9 @@ export const COURSES: CourseContent[] = [
       "Inbound and outbound operations",
       "Monitoring, RF and exception handling",
       "Advanced yard, slotting, cross-docking, kitting and production integration",
+      "3 months of SAP system access to configure and run every process yourself",
+      "Core processes covered in depth: POSC/LOSC, WOCR, waves, HU, RF, replenishment and physical inventory",
+      "Troubleshooting with qRFC queues, application logs, PPF and BAdIs, and a clean handover to the ABAP developer",
       "Consultant skills most classes skip: questioning requirements, writing specs and testing what you build",
       "Run your capstone like a real SAP project: Jira sprints, status reports, defects and a go-live checklist",
     ],
@@ -452,19 +455,29 @@ export const COURSES: CourseContent[] = [
         "Storage types, sections and bins",
         "Activity areas and work centers",
         "Product master and packaging specifications",
+        "Warehouse process types and stock types",
       ]),
       m("ERP–EWM Integration", "1 week", [
         "CIF",
-        "Delivery integration",
-        "IDocs",
+        "MM: purchase orders to inbound deliveries",
+        "SD: sales orders to outbound deliveries",
+        "Delivery integration and IDocs",
+        "qRFC queues (SMQ1/SMQ2): monitoring and reprocessing",
       ]),
-      m("Inbound Processing", "1.5 weeks", ["GR", "Putaway", "HU management"]),
+      m("Inbound Processing", "1.5 weeks", [
+        "Goods receipt from inbound delivery",
+        "Unloading, deconsolidation and putaway",
+        "Putaway strategies and storage type search sequence",
+        "Process-oriented storage control (POSC)",
+        "Layout-oriented storage control (LOSC)",
+        "HU management and packing",
+      ]),
       m("Outbound Processing", "1.5 weeks", [
-        "Picking",
-        "Packing",
-        "Staging",
-        "GI",
-        "Wave management",
+        "Picking and removal strategies",
+        "Warehouse order creation rules (WOCR)",
+        "Wave management and wave templates",
+        "Packing, staging and loading",
+        "Goods issue",
       ]),
       m("Warehouse Monitor & RF Framework", "1 week", [
         // added
@@ -472,9 +485,11 @@ export const COURSES: CourseContent[] = [
         "RF menus and screens",
         "Warehouse task confirmation via RF",
         "Queues and resources",
+        "Exception codes and pick denial",
       ]),
-      m("Physical Inventory & Replenishment", "0.5 week", [
-        // added
+      m("Internal Processes, Physical Inventory & Replenishment", "0.5 week", [
+        "Ad hoc movements and rearrangement",
+        "Posting changes and stock transfers",
         "Physical inventory procedures",
         "Counting and difference posting",
         "Replenishment strategies",
@@ -496,6 +511,9 @@ export const COURSES: CourseContent[] = [
         "Debugger basics and breakpoints",
         "Tracing warehouse task creation",
         "Analyzing integration and IDoc issues",
+        "Application logs (SLG1) and PPF actions",
+        "Finding the BAdI behind a behaviour",
+        "Handing a clear, reproducible case to the ABAP developer",
       ]),
       m("BASIS Awareness", "0.5 week", [
         // added
@@ -519,6 +537,9 @@ export const COURSES: CourseContent[] = [
         "RAID log and weekly status",
         "SIT/UAT defects and change requests",
         "Cutover, go-live and hypercare basics",
+        "Implementation, rollout, upgrade and support projects",
+        "Support work: incidents, SLAs, root cause and enhancements",
+        "Who owns what: L2/L3, senior consultant, lead and solution architect",
       ]),
     ],
     skills: [
