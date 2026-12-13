@@ -54,7 +54,7 @@ button.primary{background:linear-gradient(90deg,#0091D1,#5B2BD9);color:#FFFFFF;b
 <body>
 <header class="top">
 <h1>42X Academy email signature</h1>
-<p>Enter your details, check the preview, then copy the signature into Outlook or Gmail. Phone, email and web links stay clickable.</p>
+<p>Enter your details, check the preview, then copy the signature into Outlook or Gmail. Phone, WhatsApp, email, directions and the module-finder game link all stay clickable.</p>
 </header>
 <main class="wrap">
 <form class="card" id="f" autocomplete="off">
@@ -64,14 +64,16 @@ button.primary{background:linear-gradient(90deg,#0091D1,#5B2BD9);color:#FFFFFF;b
 <label for="mobile">Mobile (optional)</label><input id="mobile" type="tel" value="">
 <p class="hint">Leave empty to show only the office number.</p>
 <label for="email">Email</label><input id="email" type="email" value="contact@42xacademy.com">
-<label class="chk"><input id="addr" type="checkbox" checked> Show office address</label>
+<label class="chk"><input id="addr" type="checkbox" checked> Show Pune office address</label>
+<label class="chk"><input id="game" type="checkbox" checked> Show &ldquo;Find your SAP module&rdquo; game banner</label>
 <label class="chk"><input id="disc" type="checkbox" checked> Show confidentiality notice</label>
 <p class="note">Sample name and title shown; replace them with your own.</p>
 </form>
 <section>
 <div class="mail" aria-label="Signature preview">
 <div class="mail-bar">Preview</div>
-<div class="paper"><div id="preview"></div></div>
+<div class="mail-head"><b>To:</b> priya.sharma@example.com &nbsp; <b>Subject:</b> Your SAP career session</div>
+<div class="paper"><p class="body">Hi Priya,<br><br>Thank you for your time today. I have shared the details we discussed below.<br><br>Best regards,</p><div id="preview"></div></div>
 </div>
 <div class="actions">
 <button class="primary" type="button" id="copyRich">Copy signature</button>
@@ -96,6 +98,11 @@ button.primary{background:linear-gradient(90deg,#0091D1,#5B2BD9);color:#FFFFFF;b
 const LOGO_URL='https://42xacademy.com/email/42x-logo-signature.png';
 const LOGO_DATA='/email/42x-logo-signature.png';
 const OFFICE='+91 84848 34242';
+const WA='https://wa.me/918484834242';
+const SITE='https://42xacademy.com';
+const GAME='https://42xacademy.com/sap-module-finder?utm_source=email_signature&utm_medium=email&utm_campaign=module_finder';
+const ADDRESS='Office No. 15, 2nd Floor, Bhosale Shinde Arcade, Opp. Lenskart,<br>J.M. Road, Pune 411004, Maharashtra, India';
+const MAPS='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('42X Academy, Bhosale Shinde Arcade, J.M. Road, Pune 411004');
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tel=s=>'tel:'+String(s).replace(/[^\d+]/g,'');
@@ -106,33 +113,40 @@ function sig(logo){
   const title=esc($('title').value.trim()||'Job Title');
   const mob=$('mobile').value.trim();
   const mail=esc($('email').value.trim()||'contact@42xacademy.com');
-  const row=(k,v)=>`<tr><td style="${font}font-size:12px;color:#6A2EE8;font-weight:bold;padding:1px 8px 1px 0;white-space:nowrap;">${k}</td><td style="${font}font-size:12px;color:#1E293B;padding:1px 0;white-space:nowrap;">${v}</td></tr>`;
+  const lbl=`${font}font-size:10px;font-weight:bold;letter-spacing:1px;color:#5B2BD9;padding:2px 10px 2px 0;white-space:nowrap;vertical-align:top;`;
+  const val=`${font}font-size:12px;color:#1E293B;padding:2px 0;white-space:nowrap;vertical-align:top;`;
+  const row=(k,v)=>`<tr><td style="${lbl}">${k}</td><td style="${val}">${v}</td></tr>`;
   let rows='';
-  if(mob) rows+=row('M',`<a href="${tel(mob)}" style="${link}">${esc(mob)}</a>`);
-  rows+=row(mob?'O':'T',`<a href="${tel(OFFICE)}" style="${link}">${OFFICE}</a>`);
-  rows+=row('E',`<a href="mailto:${mail}" style="${link}">${mail}</a>`);
-  rows+=row('W',`<a href="https://42xacademy.com" style="${link}">42xacademy.com</a>`);
-  const addr=$('addr').checked?`<tr><td style="${font}font-size:11px;color:#64748B;padding-top:10px;">Office No. 15, 2nd Floor, Bhosale Shinde Arcade, J.M. Road, Pune 411004, India</td></tr>`:'';
-  const disc=$('disc').checked?`<tr><td style="${font}font-size:10px;line-height:1.45;color:#94A3B8;padding-top:12px;border-top:1px solid #E2E8F0;">This email and any attachments are confidential and intended only for the named recipient. If you received it in error, please tell the sender and delete it. 42X Academy is an independent training provider and is not affiliated with SAP SE.</td></tr>`:'';
-  return `<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;max-width:560px;"><tr><td>
-<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;">
-<tr><td style="padding:0;">
-<div style="${font}font-size:17px;font-weight:bold;color:#0B1F44;line-height:1.25;">${name}</div>
-<div style="${font}font-size:13px;color:#475569;line-height:1.4;padding-bottom:8px;">${title}</div>
-<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;">${rows}</table>
-<div style="${font}font-size:12px;padding-top:8px;"><span style="color:#0091D1;font-weight:bold;">Skills for What&rsquo;s Next</span> &nbsp;<span style="color:#CBD5E1;">|</span>&nbsp; <a href="https://www.linkedin.com/company/42x-academy/" style="color:#6A2EE8;text-decoration:none;font-weight:bold;">LinkedIn</a> &nbsp;<a href="https://www.instagram.com/42xacademy" style="color:#6A2EE8;text-decoration:none;font-weight:bold;">Instagram</a></div>
-</td></tr>
-<tr><td style="padding:14px 0 0 0;"><table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;"><tr><td style="height:3px;width:300px;background:#6A2EE8;background-image:linear-gradient(90deg,#00B4FF,#7B3DFF);font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>
-<tr><td style="padding:12px 0 0 0;"><a href="https://42xacademy.com" style="text-decoration:none;"><img src="${logo}" width="230" height="40" alt="42X Academy" style="display:block;border:0;width:230px;height:40px;"></a></td></tr>
-</table>
-</td></tr>
-${addr}${disc}
+  if(mob) rows+=row('MOBILE',`<a href="${tel(mob)}" style="${link}">${esc(mob)}</a>`);
+  rows+=row('OFFICE',`<a href="${tel(OFFICE)}" style="${link}">${OFFICE}</a> &nbsp;<span style="color:#CBD5E1;">|</span>&nbsp; <a href="${WA}" style="color:#0F7A4A;text-decoration:none;font-weight:bold;">WhatsApp</a>`);
+  rows+=row('EMAIL',`<a href="mailto:${mail}" style="${link}">${mail}</a>`);
+  rows+=row('WEB',`<a href="${SITE}" style="${link}">42xacademy.com</a>`);
+  const addr=$('addr').checked?`<tr><td colspan="3" style="padding:10px 0 0 0;"><table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;"><tr><td style="${lbl}">VISIT</td><td style="${font}font-size:11px;line-height:1.5;color:#475569;padding:2px 0;">${ADDRESS}<br><a href="${MAPS}" style="color:#5B2BD9;text-decoration:none;font-weight:bold;">Get directions</a> &nbsp;<span style="color:#CBD5E1;">|</span>&nbsp; Live online &amp; classroom batches</td></tr></table></td></tr>`:'';
+  const game=$('game').checked?`<tr><td colspan="3" style="padding:16px 0 0 0;"><table cellpadding="0" cellspacing="0" border="0" role="presentation" width="100%" style="border-collapse:collapse;width:100%;max-width:560px;background:#0B1F44;border-radius:8px;"><tr>
+<td style="${font}padding:12px 14px;color:#FFFFFF;"><div style="font-size:10px;font-weight:bold;letter-spacing:1.5px;color:#00E5FF;">FREE 2-MINUTE GAME</div><div style="font-size:13px;font-weight:bold;line-height:1.35;color:#FFFFFF;padding-top:2px;">Not sure which SAP module fits you?</div><div style="font-size:11px;line-height:1.4;color:#C8D3E6;padding-top:2px;">FICO, MM, SD, EWM, ABAP or BASIS: play three quick levels and see your match.</div></td>
+<td align="right" style="padding:12px 14px 12px 0;white-space:nowrap;"><a href="${GAME}" style="${font}display:inline-block;background:#5B2BD9;background-image:linear-gradient(90deg,#0070C0,#7B3DFF);color:#FFFFFF;font-size:12px;font-weight:bold;text-decoration:none;padding:9px 14px;border-radius:6px;">Play the game &rarr;</a></td>
+</tr></table></td></tr>`:'';
+  const disc=$('disc').checked?`<tr><td colspan="3" style="${font}font-size:10px;line-height:1.45;color:#94A3B8;padding-top:14px;">This email and any attachments are confidential and intended only for the named recipient. If you received it in error, please tell the sender and delete it. 42X Academy is an independent training provider and is not affiliated with SAP SE.</td></tr>`:'';
+  return `<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;max-width:560px;">
+<tr>
+<td style="padding:0 18px 0 0;vertical-align:top;">
+<div style="${font}font-size:18px;font-weight:bold;color:#0B1F44;line-height:1.25;white-space:nowrap;">${name}</div>
+<div style="${font}font-size:12px;color:#475569;line-height:1.4;padding-top:2px;">${title}</div>
+<div style="${font}font-size:12px;font-weight:bold;color:#0B1F44;line-height:1.4;padding-top:6px;">42X Academy</div>
+<div style="${font}font-size:11px;font-weight:bold;color:#0091D1;line-height:1.4;">Skills for What&rsquo;s Next</div>
+<div style="${font}font-size:11px;padding-top:8px;white-space:nowrap;"><a href="https://www.linkedin.com/company/42x-academy/" style="color:#5B2BD9;text-decoration:none;font-weight:bold;">LinkedIn</a> &nbsp;<span style="color:#CBD5E1;">|</span>&nbsp; <a href="https://www.instagram.com/42xacademy" style="color:#5B2BD9;text-decoration:none;font-weight:bold;">Instagram</a></div>
+</td>
+<td style="width:3px;background:#6A2EE8;background-image:linear-gradient(180deg,#00B4FF,#7B3DFF);font-size:0;line-height:0;">&nbsp;</td>
+<td style="padding:0 0 0 16px;vertical-align:top;"><table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;">${rows}</table></td>
+</tr>
+<tr><td colspan="3" style="padding:14px 0 0 0;"><a href="${SITE}" style="text-decoration:none;"><img src="${logo}" width="200" height="35" alt="42X Academy" style="display:block;border:0;width:200px;height:35px;"></a></td></tr>
+${addr}${game}${disc}
 </table>`;
 }
 function render(){ $('preview').innerHTML=sig(LOGO_DATA); $('copySrc').innerHTML=sig(LOGO_URL); save(); }
 const ids=['name','title','mobile','email'];
-function save(){ try{localStorage.setItem('42x-sig',JSON.stringify({v:ids.map(i=>$(i).value),a:$('addr').checked,d:$('disc').checked}))}catch(e){} }
-try{const s=JSON.parse(localStorage.getItem('42x-sig'));if(s){ids.forEach((i,n)=>$(i).value=s.v[n]??$(i).value);$('addr').checked=s.a;$('disc').checked=s.d;}}catch(e){}
+function save(){ try{localStorage.setItem('42x-sig',JSON.stringify({v:ids.map(i=>$(i).value),a:$('addr').checked,g:$('game').checked,d:$('disc').checked}))}catch(e){} }
+try{const s=JSON.parse(localStorage.getItem('42x-sig'));if(s){ids.forEach((i,n)=>$(i).value=s.v[n]??$(i).value);$('addr').checked=s.a;$('game').checked=s.g??true;$('disc').checked=s.d;}}catch(e){}
 $('f').addEventListener('input',render);
 $('f').addEventListener('submit',e=>e.preventDefault());
 const say=m=>{$('status').textContent=m};
