@@ -9,6 +9,7 @@ const PREVIEW_COUNT = 2;
 
 // Courses with a designed PDF in public/syllabus/.
 const STATIC_SYLLABI = new Set([
+  "sap_fico",
   "sap_mm",
   "sap_sd",
   "sap_ewm",
