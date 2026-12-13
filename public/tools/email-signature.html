@@ -47,6 +47,7 @@ button.primary{background:linear-gradient(90deg,#0091D1,#5B2BD9);color:#FFFFFF;b
 .steps ol{margin:0;padding-left:20px;color:var(--soft)}
 .steps li{margin:3px 0}
 .note{font-size:13px;color:var(--soft);margin-top:16px}
+.mode{border:1px solid var(--line);border-radius:10px;padding:4px 14px 8px;margin:0 0 6px}.mode legend{font-size:14px;font-weight:600;padding:0 6px}.mode .chk{margin-top:4px}
 #copySrc{position:fixed;left:-9999px;top:0;background:#fff}
 @media(prefers-reduced-motion:no-preference){.paper table{animation:in .5s ease-out both}@keyframes in{from{opacity:0;transform:translateY(8px)}}}
 </style>
@@ -59,6 +60,10 @@ button.primary{background:linear-gradient(90deg,#0091D1,#5B2BD9);color:#FFFFFF;b
 <main class="wrap">
 <form class="card" id="f" autocomplete="off">
 <h2>Your details</h2>
+<fieldset class="mode"><legend>Signature type</legend>
+<label class="chk"><input type="radio" name="mode" value="full" checked> Full &ndash; for new emails</label>
+<label class="chk"><input type="radio" name="mode" value="compact"> Compact &ndash; for replies and forwards</label>
+</fieldset>
 <label for="name">Full name</label><input id="name" type="text" value="Aarti Kulkarni">
 <label for="title">Job title</label><input id="title" type="text" value="Academic Counsellor">
 <label for="mobile">Mobile (optional)</label><input id="mobile" type="tel" value="">
@@ -66,6 +71,7 @@ button.primary{background:linear-gradient(90deg,#0091D1,#5B2BD9);color:#FFFFFF;b
 <label for="email">Email</label><input id="email" type="email" value="contact@42xacademy.com">
 <label class="chk"><input id="addr" type="checkbox" checked> Show Pune office address</label>
 <label class="chk"><input id="game" type="checkbox" checked> Show &ldquo;Find your SAP module&rdquo; game banner</label>
+<p class="hint">Keep it on for students and enquiries. Turn it off for emails to suppliers, partners or companies.</p>
 <label class="chk"><input id="disc" type="checkbox" checked> Show confidentiality notice</label>
 <p class="note">Sample name and title shown; replace them with your own.</p>
 </form>
@@ -82,12 +88,13 @@ button.primary{background:linear-gradient(90deg,#0091D1,#5B2BD9);color:#FFFFFF;b
 <p class="status" id="status" role="status"></p>
 <div class="card steps">
 <h2>Add it to your email</h2>
+<p class="note" style="margin-top:0">Make two signatures: copy the <b>Full</b> one and save it as your default for new emails, then switch to <b>Compact</b>, copy again and set it for replies and forwards. Clicks on your links are tagged with your name, so the team can see in Google Analytics which signatures bring people to the website and the game.</p>
 <h3>Outlook on the web or new Outlook</h3>
-<ol><li>Settings › Account › Signatures › New signature.</li><li>Click in the box and paste (Ctrl+V). Save.</li><li>Pick it as the default for new messages and replies.</li></ol>
+<ol><li>Settings › Account › Signatures › New signature.</li><li>Click in the box and paste (Ctrl+V). Save.</li><li>Under &ldquo;Choose default signatures&rdquo;, pick Full for new messages and Compact for replies/forwards.</li></ol>
 <h3>Classic Outlook for Windows</h3>
-<ol><li>File › Options › Mail › Signatures › New.</li><li>Paste into the edit box and click OK.</li></ol>
+<ol><li>File › Options › Mail › Signatures › New.</li><li>Paste into the edit box and click OK. Under &ldquo;Choose default signature&rdquo;, set Full for new messages and Compact for replies/forwards.</li></ol>
 <h3>Gmail</h3>
-<ol><li>Settings › See all settings › General › Signature › Create new.</li><li>Paste, then Save changes at the bottom of the page.</li></ol>
+<ol><li>Settings › See all settings › General › Signature › Create new.</li><li>Paste, then under &ldquo;Signature defaults&rdquo; pick Full for new emails and Compact for reply/forward. Save changes at the bottom of the page.</li></ol>
 <p class="note">The logo loads from 42xacademy.com. Some email apps hide images until the reader allows them; the text and links still show.</p>
 </div>
 </section>
@@ -100,7 +107,9 @@ const LOGO_DATA='/email/42x-logo-signature.png';
 const OFFICE='+91 84848 34242';
 const WA='https://wa.me/918484834242';
 const SITE='https://42xacademy.com';
-const GAME='https://42xacademy.com/sap-module-finder?utm_source=email_signature&utm_medium=email&utm_campaign=module_finder';
+const slug=s=>String(s).toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,40)||'staff';
+const utm=(url,camp)=>url+(url.includes('?')?'&':'?')+'utm_source=email_signature&utm_medium=email&utm_campaign='+camp+'&utm_content='+slug($('name').value);
+const GAME='https://42xacademy.com/sap-module-finder';
 const ADDRESS='Office No. 15, 2nd Floor, Bhosale Shinde Arcade, Opp. Lenskart,<br>J.M. Road, Pune 411004, Maharashtra, India';
 const MAPS='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('42X Academy, Bhosale Shinde Arcade, J.M. Road, Pune 411004');
 const $=id=>document.getElementById(id);
@@ -108,29 +117,45 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const tel=s=>'tel:'+String(s).replace(/[^\d+]/g,'');
 const font='font-family:Arial,Helvetica,sans-serif;';
 const link='color:#1E293B;text-decoration:none;';
+const mode=()=>document.querySelector('input[name=mode]:checked').value;
+function compact(name,title,mob,mail){
+  const sep='&nbsp;<span style="color:#CBD5E1;">|</span>&nbsp;';
+  const sm=`${font}font-size:12px;color:#475569;line-height:1.6;`;
+  let c=[];
+  if(mob) c.push(`<a href="${tel(mob)}" style="${link}">${esc(mob)}</a>`);
+  c.push(`<a href="${tel(OFFICE)}" style="${link}">${OFFICE}</a>`);
+  c.push(`<a href="mailto:${mail}" style="${link}">${mail}</a>`);
+  c.push(`<a href="${utm(SITE,'signature')}" style="${link}">42xacademy.com</a>`);
+  const game=$('game').checked?`<tr><td style="${font}font-size:12px;padding-top:4px;"><a href="${utm(GAME,'module_finder')}" style="color:#5B2BD9;text-decoration:none;font-weight:bold;">Not sure which SAP module fits you? Find yours in a 2-minute game &rarr;</a></td></tr>`:'';
+  return `<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;max-width:520px;">
+<tr><td style="${font}font-size:13px;color:#0B1F44;line-height:1.5;padding-left:10px;border-left:3px solid #5B2BD9;"><b>${name}</b> &middot; ${title} &middot; <b>42X Academy</b><br><span style="${sm}">${c.join(sep)}</span></td></tr>
+${game}
+</table>`;
+}
 function sig(logo){
   const name=esc($('name').value.trim()||'Your Name');
   const title=esc($('title').value.trim()||'Job Title');
   const mob=$('mobile').value.trim();
   const mail=esc($('email').value.trim()||'contact@42xacademy.com');
   const lbl=`${font}font-size:10px;font-weight:bold;letter-spacing:1px;color:#5B2BD9;padding:2px 10px 2px 0;white-space:nowrap;vertical-align:top;`;
-  const val=`${font}font-size:12px;color:#1E293B;padding:2px 0;white-space:nowrap;vertical-align:top;`;
+  const val=`${font}font-size:12px;color:#1E293B;padding:2px 0;vertical-align:top;`;
   const row=(k,v)=>`<tr><td style="${lbl}">${k}</td><td style="${val}">${v}</td></tr>`;
   let rows='';
   if(mob) rows+=row('MOBILE',`<a href="${tel(mob)}" style="${link}">${esc(mob)}</a>`);
   rows+=row('OFFICE',`<a href="${tel(OFFICE)}" style="${link}">${OFFICE}</a> &nbsp;<span style="color:#CBD5E1;">|</span>&nbsp; <a href="${WA}" style="color:#0F7A4A;text-decoration:none;font-weight:bold;">WhatsApp</a>`);
   rows+=row('EMAIL',`<a href="mailto:${mail}" style="${link}">${mail}</a>`);
-  rows+=row('WEB',`<a href="${SITE}" style="${link}">42xacademy.com</a>`);
+  rows+=row('WEB',`<a href="${utm(SITE,'signature')}" style="${link}">42xacademy.com</a>`);
   const addr=$('addr').checked?`<tr><td colspan="3" style="padding:10px 0 0 0;"><table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;"><tr><td style="${lbl}">VISIT</td><td style="${font}font-size:11px;line-height:1.5;color:#475569;padding:2px 0;">${ADDRESS}<br><a href="${MAPS}" style="color:#5B2BD9;text-decoration:none;font-weight:bold;">Get directions</a> &nbsp;<span style="color:#CBD5E1;">|</span>&nbsp; Live online &amp; classroom batches</td></tr></table></td></tr>`:'';
-  const game=$('game').checked?`<tr><td colspan="3" style="padding:16px 0 0 0;"><table cellpadding="0" cellspacing="0" border="0" role="presentation" width="100%" style="border-collapse:collapse;width:100%;max-width:560px;background:#0B1F44;border-radius:8px;"><tr>
-<td style="${font}padding:12px 14px;color:#FFFFFF;"><div style="font-size:10px;font-weight:bold;letter-spacing:1.5px;color:#00E5FF;">FREE 2-MINUTE GAME</div><div style="font-size:13px;font-weight:bold;line-height:1.35;color:#FFFFFF;padding-top:2px;">Not sure which SAP module fits you?</div><div style="font-size:11px;line-height:1.4;color:#C8D3E6;padding-top:2px;">FICO, MM, SD, EWM, ABAP or BASIS: play three quick levels and see your match.</div></td>
-<td align="right" style="padding:12px 14px 12px 0;white-space:nowrap;"><a href="${GAME}" style="${font}display:inline-block;background:#5B2BD9;background-image:linear-gradient(90deg,#0070C0,#7B3DFF);color:#FFFFFF;font-size:12px;font-weight:bold;text-decoration:none;padding:9px 14px;border-radius:6px;">Play the game &rarr;</a></td>
+  const game=$('game').checked?`<tr><td colspan="3" style="padding:16px 0 0 0;"><table cellpadding="0" cellspacing="0" border="0" role="presentation" width="100%" style="border-collapse:collapse;width:100%;max-width:520px;background:#0B1F44;border-radius:8px;"><tr>
+<td style="${font}padding:12px 14px;color:#FFFFFF;"><div style="font-size:10px;font-weight:bold;letter-spacing:1.5px;color:#00E5FF;">FREE 2-MINUTE GAME</div><div style="font-size:13px;font-weight:bold;line-height:1.35;color:#FFFFFF;padding-top:2px;">Not sure which SAP module fits you?</div><div style="font-size:11px;line-height:1.4;color:#C8D3E6;padding-top:2px;">No SAP experience needed. Play three quick levels and get matched to FICO, MM, SD, EWM, ABAP or BASIS, with the reasons why.</div></td>
+<td align="right" style="padding:12px 14px 12px 0;white-space:nowrap;"><a href="${utm(GAME,'module_finder')}" style="${font}display:inline-block;background:#5B2BD9;background-image:linear-gradient(90deg,#0070C0,#7B3DFF);color:#FFFFFF;font-size:12px;font-weight:bold;text-decoration:none;padding:9px 14px;border-radius:6px;">Find my SAP module &rarr;</a></td>
 </tr></table></td></tr>`:'';
   const disc=$('disc').checked?`<tr><td colspan="3" style="${font}font-size:10px;line-height:1.45;color:#94A3B8;padding-top:14px;">This email and any attachments are confidential and intended only for the named recipient. If you received it in error, please tell the sender and delete it. 42X Academy is an independent training provider and is not affiliated with SAP SE.</td></tr>`:'';
-  return `<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;max-width:560px;">
+  if(mode()==='compact') return compact(name,title,mob,mail);
+  return `<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;max-width:520px;">
 <tr>
 <td style="padding:0 18px 0 0;vertical-align:top;">
-<div style="${font}font-size:18px;font-weight:bold;color:#0B1F44;line-height:1.25;white-space:nowrap;">${name}</div>
+<div style="${font}font-size:18px;font-weight:bold;color:#0B1F44;line-height:1.25;">${name}</div>
 <div style="${font}font-size:12px;color:#475569;line-height:1.4;padding-top:2px;">${title}</div>
 <div style="${font}font-size:12px;font-weight:bold;color:#0B1F44;line-height:1.4;padding-top:6px;">42X Academy</div>
 <div style="${font}font-size:11px;font-weight:bold;color:#0091D1;line-height:1.4;">Skills for What&rsquo;s Next</div>
@@ -139,14 +164,14 @@ function sig(logo){
 <td style="width:3px;background:#6A2EE8;background-image:linear-gradient(180deg,#00B4FF,#7B3DFF);font-size:0;line-height:0;">&nbsp;</td>
 <td style="padding:0 0 0 16px;vertical-align:top;"><table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;">${rows}</table></td>
 </tr>
-<tr><td colspan="3" style="padding:14px 0 0 0;"><a href="${SITE}" style="text-decoration:none;"><img src="${logo}" width="200" height="35" alt="42X Academy" style="display:block;border:0;width:200px;height:35px;"></a></td></tr>
+<tr><td colspan="3" style="padding:14px 0 0 0;"><a href="${utm(SITE,'signature')}" style="text-decoration:none;"><img src="${logo}" width="200" height="35" alt="42X Academy" style="display:block;border:0;width:200px;height:35px;"></a></td></tr>
 ${addr}${game}${disc}
 </table>`;
 }
 function render(){ $('preview').innerHTML=sig(LOGO_DATA); $('copySrc').innerHTML=sig(LOGO_URL); save(); }
 const ids=['name','title','mobile','email'];
-function save(){ try{localStorage.setItem('42x-sig',JSON.stringify({v:ids.map(i=>$(i).value),a:$('addr').checked,g:$('game').checked,d:$('disc').checked}))}catch(e){} }
-try{const s=JSON.parse(localStorage.getItem('42x-sig'));if(s){ids.forEach((i,n)=>$(i).value=s.v[n]??$(i).value);$('addr').checked=s.a;$('game').checked=s.g??true;$('disc').checked=s.d;}}catch(e){}
+function save(){ try{localStorage.setItem('42x-sig',JSON.stringify({v:ids.map(i=>$(i).value),a:$('addr').checked,g:$('game').checked,d:$('disc').checked,m:mode()}))}catch(e){} }
+try{const s=JSON.parse(localStorage.getItem('42x-sig'));if(s){ids.forEach((i,n)=>$(i).value=s.v[n]??$(i).value);$('addr').checked=s.a;$('game').checked=s.g??true;$('disc').checked=s.d;if(s.m){const r=document.querySelector(`input[name=mode][value=${s.m}]`);if(r)r.checked=true;}}}catch(e){}
 $('f').addEventListener('input',render);
 $('f').addEventListener('submit',e=>e.preventDefault());
 const say=m=>{$('status').textContent=m};
