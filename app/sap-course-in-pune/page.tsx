@@ -134,7 +134,14 @@ export default async function SapCourseInPunePage() {
               </div>
               <p className="mt-4 text-sm text-white/55">
                 Plan for 8–12 hours a week. Every course has the same syllabus
-                in class and online.
+                in class and online. Not sure which one fits you? Take the{" "}
+                <Link
+                  href="/sap-module-finder"
+                  className="text-blue-400 underline underline-offset-4 hover:text-blue-300"
+                >
+                  60-second SAP module finder
+                </Link>
+                .
               </p>
             </section>
 

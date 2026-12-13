@@ -142,6 +142,8 @@ Most bad module choices come from the same few mistakes: following hype or salar
 
 Answer three quick questions honestly. Do you enjoy writing code? Do you prefer working on business processes or on systems? Which industry or function do you already know? Your answers point to a module family, and then to a specific module. Use this as a starting point for a conversation, not a final verdict.
 
+Prefer to tap through it? Take our free [60-second SAP module finder quiz](/sap-module-finder). It asks about your background, experience and what you enjoy, then shows how each of the six modules matches you.
+
 **1. Do you enjoy writing code?**
 
 - **Yes, and I would like to do it every day:** go to question 2b.
@@ -170,7 +172,7 @@ If two answers conflict, that is normal. Read the comparison posts for the modul
 
 All six 42X SAP tracks run as live online classes, open to students anywhere, and as classroom batches at our centre on J.M. Road, Pune. The syllabus, mentors and capstone are the same in both modes. Each track takes 8 to 12 hours a week, so you can study alongside a job or college.
 
-If you will study from another city or country, our guide on how to [learn SAP online](/blog/learn-sap-online) explains what to look for in live online training. If you live in or near Pune and prefer to learn in person, see our guide to [SAP classes in Pune](/sap-course-in-pune). You can compare all five tracks side by side on the [courses](/courses) page.
+If you will study from another city or country, our guide on how to [learn SAP online](/blog/learn-sap-online) explains what to look for in live online training. If you live in or near Pune and prefer to learn in person, see our guide to [SAP classes in Pune](/sap-course-in-pune). You can compare all six tracks side by side on the [courses](/courses) page.
 
 Every track also includes professional skills used on real projects: Jira and Agile, professional communication, structured problem solving and meeting facilitation. For current fees and batch dates, book a free session or WhatsApp +91 84848 34242.
 
@@ -178,4 +180,4 @@ Every track also includes professional skills used on real projects: Jira and Ag
 
 ## Still unsure? Talk to a mentor
 
-If you have read this far and still cannot decide, that is fine. A short conversation about your degree, experience and interests usually settles it. [Book a free session](/contact?intent=demo&src=blog-which-sap-module-to-choose-body) with a mentor, online from anywhere or at our J.M. Road centre, and we will help you pick a module that fits you, not the trend.
+If you have read this far and still cannot decide, that is fine. Try the [SAP module finder](/sap-module-finder) first, or talk it through. A short conversation about your degree, experience and interests usually settles it. [Book a free session](/contact?intent=demo&src=blog-which-sap-module-to-choose-body) with a mentor, online from anywhere or at our J.M. Road centre, and we will help you pick a module that fits you, not the trend.
