@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Courses from "@/components/Courses";
+import QuizTeaser from "@/components/QuizTeaser";
 import Hero from "@/components/Hero";
 import HowItWorksVideo from "@/components/HowItWorksVideo";
 import LearningPath from "@/components/Path";
@@ -29,6 +30,7 @@ export default function Home() {
       <HowItWorksVideo />
       {/* <Problem /> */}
       <Courses />
+      <QuizTeaser />
       <WhyUs />
       <Perks />
       <Faculty />
