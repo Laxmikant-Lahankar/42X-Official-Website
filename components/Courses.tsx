@@ -27,7 +27,7 @@ const TRACK_SCENES: Record<string, SceneId> = {
 
 // Track badges shown on the SAP flagship card.
 // (Move these into COURSE_TRACKS as a `tracks` field if you'd rather keep them in data.)
-const SAP_TRACKS = ["MM", "SD", "EWM", "ABAP", "BASIS"];
+const SAP_TRACKS = ["FICO", "MM", "SD", "EWM", "ABAP", "BASIS"];
 
 // Very dark card, faint blue-tinted border, soft blue glow rising from the bottom
 const CARD =

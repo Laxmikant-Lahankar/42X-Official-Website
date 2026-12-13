@@ -16,6 +16,7 @@ const LINKS = [
 ];
 
 const POPULAR = [
+  { href: "/courses/sap-fico", label: "SAP FICO" },
   { href: "/courses/sap-mm", label: "SAP MM" },
   { href: "/courses/sap-sd", label: "SAP SD" },
   { href: "/courses/sap-ewm", label: "SAP EWM" },

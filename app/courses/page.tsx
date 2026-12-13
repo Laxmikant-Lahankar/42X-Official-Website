@@ -14,6 +14,7 @@ import { COURSES } from "@/data/courses";
 
 // Each card shows a live, animated version of its course scene.
 const SAP_SCENES: Record<string, SceneId> = {
+  fico: "finance",
   mm: "p2p",
   sd: "o2c",
   ewm: "warehouse",
@@ -41,7 +42,7 @@ const COURSE_LIST_SCHEMA = {
 
 export const metadata: Metadata = pageMeta({
   title: "SAP, Power BI & DevOps Courses – Online & Pune",
-  description: `Compare SAP MM, SD, EWM, ABAP, BASIS, Power BI, Power Platform and DevOps courses. Live online worldwide or in class at our Pune centre.`,
+  description: `Compare SAP FICO, MM, SD, EWM, ABAP, BASIS, Power BI, Power Platform and DevOps courses. Live online worldwide or in class at our Pune centre.`,
   path: "/courses",
 });
 
@@ -124,7 +125,7 @@ export default function CoursesPage() {
         </div>
       </Customsection>
 
-      {/* 1. SAP: all five tracks together */}
+      {/* 1. SAP: all six tracks together */}
       <Customsection>
         <div
           id="sap"
@@ -135,7 +136,7 @@ export default function CoursesPage() {
           <TrackHeader
             badge="SAP"
             title="SAP tracks"
-            intro="Five tracks. Each one ends in a capstone and the work consultants and developers actually do."
+            intro="Six tracks. Each one ends in a capstone and the work consultants and developers actually do."
           />
           <div className="mt-8 grid items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {SAP_TRACKS.map((track) => (

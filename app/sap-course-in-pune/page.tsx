@@ -15,8 +15,9 @@ const MAP_URL =
   "https://www.google.com/maps/search/?api=1&query=" +
   encodeURIComponent("42X Academy, Bhosale Shinde Arcade, J.M. Road, Pune 411004");
 
-/** The five SAP tracks taught in the Pune classroom (and online). */
+/** The six SAP tracks taught in the Pune classroom (and online). */
 const TRACKS: { slug: string; name: string; suits: string }[] = [
+  { slug: "sap-fico", name: "SAP FICO", suits: "Commerce, accounting and finance backgrounds" },
   { slug: "sap-mm", name: "SAP MM", suits: "Commerce, supply chain and mechanical backgrounds" },
   { slug: "sap-sd", name: "SAP SD", suits: "Commerce, sales and business backgrounds" },
   { slug: "sap-ewm", name: "SAP EWM", suits: "Logistics, warehouse and engineering backgrounds" },

@@ -37,7 +37,7 @@ faqs:
   - question: "How do I choose an SAP institute in Pune?"
     answer: "The best choice is the one that offers experienced mentors, hands-on practice, a clear curriculum and honest career guidance. Speak to a counsellor and review the course details before you decide."
   - question: "Which SAP tracks does 42X Academy offer?"
-    answer: "42X Academy offers SAP MM, SD, EWM, ABAP and BASIS, each with a capstone project."
+    answer: "42X Academy offers SAP FICO, MM, SD, EWM, ABAP and BASIS, each with a capstone project."
   - question: "What are SAP course fees in Pune at 42X Academy?"
     answer: "Fees depend on the track. Call 8484-83-4242 or send an enquiry through the contact page and the team will share current details."
   - question: "How long does the SAP course take?"
@@ -64,9 +64,9 @@ Pune combines a strong industrial base with a large IT services sector. Manufact
 
 It also helps to learn near where you will work. You can meet mentors in person, attend sessions without long travel, and build a local network of peers who are on the same path.
 
-## SAP Classes in Pune at 42X Academy: Five Tracks
+## SAP Classes in Pune at 42X Academy: Six Tracks
 
-42X Academy offers five SAP tracks. Each one is split into modules, built around the work consultants and developers do on real projects, and finished with a capstone. Every track also includes a Consultant Lab, where you analyse a business requirements document, challenge unclear requirements and write the specification your role produces, and a Project Delivery & Jira module covering SAP Activate phases, user stories, sprints, RAID logs and cutover. Your capstone then runs as three Jira sprints.
+42X Academy offers six SAP tracks. Each one is split into modules, built around the work consultants and developers do on real projects, and finished with a capstone. Every track also includes a Consultant Lab, where you analyse a business requirements document, challenge unclear requirements and write the specification your role produces, and a Project Delivery & Jira module covering SAP Activate phases, user stories, sprints, RAID logs and cutover. Your capstone then runs as three Jira sprints.
 
 SAP MM (Materials Management)
 
@@ -168,7 +168,7 @@ When you look for the best SAP institute in Pune, compare the depth of the curri
 
 ## Join SAP Classes in Pune at 42X Academy
 
-Cohort '26 is enrolling. [Compare all five SAP courses](/courses), pick a track, talk to an expert and take the next step towards a career in SAP. Can't attend in Pune? See how to [learn SAP online](/blog/learn-sap-online) with live classes.
+Cohort '26 is enrolling. [Compare all six SAP courses](/courses), pick a track, talk to an expert and take the next step towards a career in SAP. Can't attend in Pune? See how to [learn SAP online](/blog/learn-sap-online) with live classes.
 
 42X Academy is an independent training provider and is not affiliated with SAP SE.
 

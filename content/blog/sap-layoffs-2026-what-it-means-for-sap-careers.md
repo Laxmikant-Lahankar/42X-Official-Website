@@ -115,7 +115,7 @@ If you are not sure where to start, our guide on [which SAP module to choose](/b
 
 ## How 42X Academy can help
 
-We teach five SAP tracks, live online for students anywhere and in a classroom in Pune. Three of them map onto skills named in the 2026 sources: MM and EWM among the scarce modules, and ABAP for development. We do not teach FI/CO, so if finance is your path, look elsewhere for that module.
+We teach six SAP tracks, live online for students anywhere and in a classroom in Pune. Three of them map onto skills named in the 2026 sources: MM and EWM among the scarce modules, and ABAP for development. We do not teach FI/CO, so if finance is your path, look elsewhere for that module.
 
 - The [SAP MM course](/courses/sap-mm) covers procure-to-pay over about 16.5 weeks.
 - The [SAP EWM course](/courses/sap-ewm) covers warehouse operations, SAP's direction for warehousing in S/4HANA, over about 15.5 weeks.

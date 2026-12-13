@@ -6,6 +6,11 @@ export type InterestOption = {
 
 export const SAP_INTEREST: InterestOption[] = [
   {
+    id: "sap-fico",
+    label: "SAP FICO",
+    detail: "~15.5 weeks · Functional finance + embedded debugging/BASIS awareness + capstone",
+  },
+  {
     id: "sap-mm",
     label: "SAP MM",
     detail:

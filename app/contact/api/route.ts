@@ -4,6 +4,7 @@ import { checkLead } from "@/lib/spam";
 
 const ALLOWED_COURSES = [
   "sap",
+  "sap-fico",
   "sap-mm",
   "sap-sd",
   "sap-ewm",

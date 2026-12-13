@@ -40,7 +40,7 @@ export default function SapCourseDetails() {
             What you get in the SAP course
           </h1>
           <p className="mt-6 max-w-2xl text-sm leading-relaxed text-white/60 md:text-base">
-            Five SAP tracks. Each one is built around the work consultants and
+            Six SAP tracks. Each one is built around the work consultants and
             developers actually do: the process, the tools, a capstone, and the
             professional habits that sit around the system.
           </p>

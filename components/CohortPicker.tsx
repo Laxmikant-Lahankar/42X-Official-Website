@@ -20,7 +20,7 @@ import {
 const HEADING = "font-[family-name:var(--font-montserrat),Montserrat,sans-serif]";
 const BODY = "font-[family-name:var(--font-inter),Inter,sans-serif]";
 
-const SAP_MODULES = ["MM", "SD", "EWM", "ABAP", "BASIS"] as const;
+const SAP_MODULES = ["FICO", "MM", "SD", "EWM", "ABAP", "BASIS"] as const;
 
 type Track = {
   id: string;
@@ -217,7 +217,7 @@ export function CohortPicker({
                       </li>
                     ))}
                   </ul>
-                  <p className="mt-1.5 text-[11px] leading-relaxed text-[#AABAD6]">Five focused SAP tracks: MM, SD, EWM, ABAP and BASIS.</p>
+                  <p className="mt-1.5 text-[11px] leading-relaxed text-[#AABAD6]">Six focused SAP tracks: FICO, MM, SD, EWM, ABAP and BASIS.</p>
                 </div>
                 <button
                   type="button"

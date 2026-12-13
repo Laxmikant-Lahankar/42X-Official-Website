@@ -106,7 +106,7 @@ export function organizationSchema() {
         email: SITE.email,
         telephone: SITE.phone,
         description:
-          "42X Academy trains students in SAP (MM, SD, EWM, ABAP, BASIS), Power BI, Power Platform, Data Engineering and DevOps through live online classes worldwide and classroom batches in Pune.",
+          "42X Academy trains students in SAP (FICO, MM, SD, EWM, ABAP, BASIS), Power BI, Power Platform, Data Engineering and DevOps through live online classes worldwide and classroom batches in Pune.",
         address: { "@type": "PostalAddress", ...SITE.address },
         areaServed: "Worldwide",
         sameAs: SITE.sameAs,

@@ -53,7 +53,7 @@ Classic SAP WM (also called LE-WM) is the warehouse component of SAP ECC. SAP EW
 | Automation | Limited | Material flow system for conveyors and automated storage |
 | Future in S/4HANA | Compatibility scope with a final transition period (see timeline below) | SAP's direction for warehousing in S/4HANA |
 
-Not sure warehousing is your area at all? Our guide on [which SAP module to choose](/blog/which-sap-module-to-choose) compares all five tracks. If it is, the [SAP EWM course](/courses/sap-ewm) page has the full syllabus.
+Not sure warehousing is your area at all? Our guide on [which SAP module to choose](/blog/which-sap-module-to-choose) compares all six tracks. If it is, the [SAP EWM course](/courses/sap-ewm) page has the full syllabus.
 
 ## What classic SAP WM (LE-WM) is, and why so many warehouses still ran it
 

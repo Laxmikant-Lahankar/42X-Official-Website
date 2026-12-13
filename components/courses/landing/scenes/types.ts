@@ -15,6 +15,7 @@ export type SceneId =
   | "warehouse"
   | "p2p"
   | "o2c"
+  | "finance"
   | "abap"
   | "basis"
   | "powerbi"

@@ -66,7 +66,7 @@ export default function HowItWorksVideo() {
               poster={POSTER}
               disablePictureInPicture
               disableRemotePlayback
-              aria-label="Animation: search for an SAP course in Pune, find 42X Academy on J.M. Road or online, choose from five SAP tracks, work on a capstone project with a 1-on-1 mentor, and book a free session."
+              aria-label="Animation: search for an SAP course in Pune, find 42X Academy on J.M. Road or online, choose from six SAP tracks, work on a capstone project with a 1-on-1 mentor, and book a free session."
               className="block aspect-[2/1] w-full rounded-2xl bg-[#F5F5FA] object-cover sm:rounded-3xl"
             />
           </div>

@@ -16,7 +16,7 @@ import { faqSchema, pageMeta } from "@/lib/seo";
 export const metadata: Metadata = pageMeta({
   title: "SAP, Power BI & DevOps Training | Online & Pune | 42X Academy",
   absoluteTitle: true,
-  description: `SAP (MM, SD, EWM, ABAP, BASIS), Power BI, Power Platform and DevOps training with 1-on-1 mentorship and real projects. Live online or in Pune.`,
+  description: `SAP (FICO, MM, SD, EWM, ABAP, BASIS), Power BI, Power Platform and DevOps training with 1-on-1 mentorship and real projects. Live online or in Pune.`,
   path: "/",
 });
 

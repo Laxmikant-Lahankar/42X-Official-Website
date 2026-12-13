@@ -108,7 +108,7 @@ For context on what is happening at SAP itself, read our analysis of the [report
 
 ## Learning S/4HANA skills with 42X Academy
 
-We teach five SAP tracks, live online for students anywhere and in a classroom in Pune. Three of them line up directly with migration work:
+We teach six SAP tracks, live online for students anywhere and in a classroom in Pune. Three of them line up directly with migration work:
 
 - The [SAP MM course](/courses/sap-mm) (about 16.5 weeks) and the [SAP EWM course](/courses/sap-ewm) (about 15.5 weeks) for functional roles.
 - The [SAP BASIS course](/courses/sap-basis) (about 14 weeks) for system administration, patching and security.

@@ -140,8 +140,9 @@ Two red flags deserve a mention:
 
 42X Academy runs live online SAP classes that are open to students anywhere. They use the same syllabus, mentors and capstone as our classroom batches on J.M. Road, Pune. Every track includes 1-on-1 mentorship and a capstone built around an injected client issue or requirement. Plan for 8 to 12 hours a week.
 
-We teach five SAP tracks. You can compare them on the [courses page](/courses):
+We teach six SAP tracks. You can compare them on the [courses page](/courses):
 
+- [SAP FICO course](/courses/sap-fico): Finance and Controlling, record-to-report. About 15.5 weeks, 14 modules plus a capstone.
 - [SAP MM course](/courses/sap-mm): Materials Management, procure-to-pay. About 16.5 weeks, 15 modules plus a capstone.
 - [SAP SD course](/courses/sap-sd): Sales and Distribution, order-to-cash. About 14.5 weeks, 14 modules plus a capstone.
 - [SAP EWM course](/courses/sap-ewm): Extended Warehouse Management, basic and advanced. About 15.5 weeks, 13 modules plus a capstone.

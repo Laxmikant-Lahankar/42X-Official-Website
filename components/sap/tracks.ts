@@ -45,6 +45,76 @@ export const PROFESSIONAL_SKILLS = [
 
 export const SAP_TRACKS: SapTrack[] = [
   {
+    id: "fico",
+    code: "SAP FICO",
+    name: "Finance & Controlling",
+    focus: "Record-to-Report (R2R) functional program",
+    duration: "~15.5 weeks",
+    structure: "Functional, with embedded debugging and BASIS awareness, plus a capstone",
+    audience:
+      "Commerce graduates, accountants and finance professionals aiming at SAP FICO consulting.",
+    gains: [
+      "Enterprise structure, general ledger, payables, receivables and assets.",
+      "Indian taxation in SAP: GST and TDS.",
+      "Bank accounting and month-end and year-end closing.",
+      "Controlling: cost centres, internal orders, profit centres and product costing.",
+      "How FI connects to MM, SD and PP, and S/4HANA's Universal Journal.",
+      "Consultant skills most classes skip: questioning requirements, writing functional specs and testing what you build.",
+      "A capstone run like a real SAP project: Jira sprints, status reports, defects and a go-live checklist.",
+    ],
+    modules: [
+      { name: "Introduction & Enterprise Structure", focus: "Company code, chart of accounts, fiscal year, posting periods, currencies", duration: "1.5 weeks" },
+      { name: "General Ledger Accounting", focus: "GL master data, document types, posting keys, parking, recurring entries, accruals", duration: "1.5 weeks" },
+      { name: "Accounts Payable", focus: "Vendor master, invoices, down payments, automatic payment program", duration: "1.5 weeks" },
+      { name: "Accounts Receivable", focus: "Customer master, incoming payments, dunning, credit management", duration: "1.5 weeks" },
+      { name: "Asset Accounting", focus: "Asset classes, depreciation keys, acquisition, retirement, depreciation run", duration: "1 week" },
+      { name: "Bank Accounting", focus: "House banks, bank statements, reconciliation", duration: "0.5 week" },
+      { name: "Indian Taxation", focus: "GST setup and postings, TDS (withholding tax)", duration: "1 week" },
+      { name: "Period-End Closing", focus: "Foreign currency valuation, GR/IR clearing, financial statements, year-end", duration: "1 week" },
+      { name: "Controlling", focus: "Cost elements, cost centres, internal orders, profit centres, allocations", duration: "1.5 weeks" },
+      { name: "Product Costing & Profitability", focus: "Product costing overview and profitability analysis (CO-PA)", duration: "1 week" },
+      { name: "Integration", focus: "FI with MM (P2P), SD (O2C) and PP", duration: "1 week" },
+      { name: "S/4HANA Finance & Debugging", focus: "Universal Journal, Fiori apps, ABAP debugging for FI, BASIS awareness", duration: "1 week" },
+      {
+        name: "Consultant Lab: Requirement to Spec",
+        focus:
+          "Analyse and challenge a BRD, run Fit-to-Standard workshops, build a fit-gap sheet, write a functional spec, test scripts and UAT, handle change requests",
+        duration: "1 week",
+      },
+      {
+        name: "SAP Project Delivery & Jira",
+        focus:
+          "SAP Activate phases and team roles, Jira epics, stories and sprints, user stories with acceptance criteria, RAID log and status reports, SIT/UAT defects, cutover and hypercare",
+        duration: "0.5 week",
+      },
+    ],
+    skills: [
+      "Configure a company code end to end",
+      "Post and clear payables and receivables",
+      "Set up GST and TDS",
+      "Run month-end and year-end closing",
+      "Cost and profit centre accounting",
+      "Challenge a BRD and write a functional spec",
+      "Deliver work in Jira sprints",
+    ],
+    capstone:
+      "Set up finance for a simulated company, run as three Jira sprints: question the client's BRD, configure the company code, post procure-to-pay and order-to-cash with GST, close the month, give a stakeholder demo and resolve an injected issue such as a failed payment run.",
+    outcomes: [
+      "Explain how a company's books run in SAP.",
+      "Configure core FI and CO settings.",
+      "Post and reconcile everyday finance transactions.",
+      "Run a period-end close.",
+      "Trace integration between MM, SD and FI.",
+    ],
+    roles: [
+      "SAP FICO Consultant",
+      "SAP FI / CO Analyst",
+      "Finance systems and support roles",
+    ],
+    differentiator:
+      "Builds on the accounting commerce students already know, and adds the project skills a real SAP finance team expects.",
+  },
+  {
     id: "mm",
     code: "SAP MM",
     name: "Materials Management",
