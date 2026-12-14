@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SAP FICO Company Walk: Build the Books | 42X Academy</title>
+<meta name="description" content="Scroll through a 3D company and build its SAP FICO structure: company code, general ledger, payables, receivables, house bank, cost centres and closing.">
+<link rel="canonical" href="https://42xacademy.com/learn/sap-fico-company">
+<meta property="og:title" content="Walk the company. Build its books in SAP FICO.">
+<meta property="og:description" content="A short scroll-through tutorial from 42X Academy.">
+<meta property="og:image" content="https://42xacademy.com/learn/sap-fico-company/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#081633">
+<link rel="icon" href="/favicon.ico">
+<link rel="preload" href="/learn/sap-ewm-warehouse/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/learn/sap-ewm-warehouse/walk.css">
+</head>
+<body>
+<h1 class="sr">SAP FICO company walk: build the books</h1>
+<a class="skip" href="#blueprint">Skip the walk, go to the blueprint table</a>
+
+<a class="logo" href="/" aria-label="42X Academy home"><img src="/logo-42x.png" alt="" width="365" height="152"></a>
+
+<nav class="bp" aria-label="Blueprint components">
+  <p class="bp__head"><span>Blueprint</span><b id="bp-count">0 / 7</b></p>
+  <ol id="bp-list"></ol>
+</nav>
+
+<main>
+  <div id="world"></div>
+
+  <section class="after" id="blueprint" tabindex="-1">
+    <div class="wrap">
+      <h2>Your blueprint on one page</h2>
+      <p class="lead">These are the finance decisions you walked past, in order. Take the questions into your first finance workshop.</p>
+      <table>
+        <thead><tr><th scope="col">Component</th><th scope="col">In our company</th><th scope="col">Ask the business</th><th scope="col">Where it lives in SAP</th></tr></thead>
+        <tbody id="bp-rows"></tbody>
+      </table>
+      <p class="note">Codes such as 42X1 and HB01, and all amounts, are examples made up for this walk. The example leaves out opening balances, TDS and tax on profit, and shows GST before input tax is set off. Transactions and app names can differ by SAP release and edition.</p>
+      <div class="next">
+        <div><h3>Now build it in a real system</h3><p>In the SAP FICO course you configure a company yourself, post its purchases and sales, then close the month.</p></div>
+        <div class="next__btns"><a class="btn btn--main" href="/contact?intent=demo&amp;src=fico-company-walk">Book a free session</a><a class="btn" href="/courses/sap-fico">View the SAP FICO course</a></div>
+      </div>
+      <p class="again"><a href="#world" id="again">Walk the company again</a></p>
+    </div>
+  </section>
+</main>
+
+<script src="/learn/sap-ewm-warehouse/scrub-engine.js"></script>
+<script src="/learn/sap-fico-company/walk.js"></script>
+</body>
+</html>

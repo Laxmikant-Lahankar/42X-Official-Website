@@ -9,10 +9,51 @@ export const SAP_FICO_LANDING: CourseLanding = {
   totalWeeks: "~15.5",
   reading: ["which-sap-module-to-choose", "what-is-sap-course", "learn-sap-online"],
   scene: "finance",
+  walk: {
+    base: "/walks/sap-fico",
+    // Facts come from the modules, highlights and capstone in data/courses.ts.
+    beats: [
+      {
+        title: "Build the ledger",
+        body: "Create the G/L accounts everything posts to, then set up document types, recurring entries and accruals.",
+        module: "General ledger accounting, 1.5 weeks",
+      },
+      {
+        title: "Pay every supplier",
+        body: "Post vendor invoices and down payments, then set up the automatic payment program to pay what is due.",
+        module: "Accounts payable, 1.5 weeks",
+      },
+      {
+        title: "Get paid on time",
+        body: "Post customer invoices and incoming payments, and set up dunning for the customers who pay late.",
+        module: "Accounts receivable, 1.5 weeks",
+      },
+      {
+        title: "Match every bank line",
+        body: "Set up house banks and bank accounts, then reconcile each bank statement with your ledger.",
+        module: "Bank accounting, 0.5 week",
+      },
+      {
+        title: "Show where the money went",
+        body: "Use cost centres, internal orders and profit centres to show managers what each part of the business costs and earns.",
+        module: "Controlling, 1.5 weeks",
+      },
+      {
+        title: "Then close the month",
+        body: "Your capstone runs a simulated company in three Jira sprints: purchases, sales, GST, month-end and an issue to fix.",
+        module: "Capstone project",
+      },
+    ],
+    lesson: {
+      text: "New to FICO? Start with a free 3D lesson on how a company's books are built in SAP.",
+      label: "Walk the company",
+      href: "/learn/sap-fico-company",
+    },
+  },
   roles: [
     { title: "AP / AR Process Analyst", station: "ap" },
     { title: "SAP FICO Consultant", station: "gl" },
-    { title: "Treasury & Banking Analyst", station: "bank" },
+    { title: "Bank Accounting Analyst", station: "bank" },
     { title: "GST & Tax Systems Analyst", station: "tax" },
     { title: "Cost Controlling Analyst", station: "co" },
     { title: "Financial Close Analyst", station: "close" },
@@ -40,7 +81,7 @@ export const SAP_FICO_LANDING: CourseLanding = {
     {
       question: "I'm a B.Com student. Is SAP FICO a good fit for me?",
       answer:
-        "Usually, yes. FICO is where the accounting you studied runs in real companies: ledgers, payables, receivables, GST, assets and costing. You don't need to code. What you add is how SAP is configured and how projects are delivered, which is what this course teaches.",
+        "Usually, yes. FICO is where the accounting you studied runs in real companies: ledgers, payables, receivables, GST, assets and costing. You don't need to write code, though you learn basic debugging. What you add is how SAP is configured and how projects are delivered, which is what this course teaches.",
     },
     ...CONSULTANT_FAQS,
   ],

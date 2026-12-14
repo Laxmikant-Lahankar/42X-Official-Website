@@ -179,7 +179,7 @@ export function CourseLanding({
                     <div className="mt-7 flex flex-col gap-3 min-[420px]:flex-row">
                       <TrackedLink
                         event="walk-free-session"
-                        href={withSrc(href.session, "ewm-walk-end")}
+                        href={withSrc(href.session, `${course.slug}-walk-end`)}
                         className={BTN_PRIMARY}
                       >
                         Book a free session

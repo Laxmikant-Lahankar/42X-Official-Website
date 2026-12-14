@@ -24,6 +24,16 @@ Same scene with the `promo` switch: 42X signs, extra forklifts, moving conveyor,
 
 The page copy lives in `data/course-landing/sap-ewm.ts` (`walk`), the player in `components/courses/landing/WarehouseWalk.tsx`.
 
+## SAP FICO company (`/learn/sap-fico-company`, `/courses/sap-fico`)
+
+Same renderer with a different building: `fico.js` instead of `scene.js`, chosen by `SCENE=fico`. Renderer fixes belong in both files.
+
+1. Put `SCENE=fico` in front of the render commands above, with different frame folders.
+2. Tutorial: `bash encode.sh <desktop> <phone> <repo>/public/learn/sap-fico-company 28 28`
+3. Course page: `bash encode-promo.sh <repo>/public/walks/sap-fico <walk> <walk-phone> <intro> <intro-phone>`
+
+The boards in the film show one worked example (buy 1,00,000, sell 1,50,000, 18% GST). The same figures are in `walk.js`, so change both together and check that the balance sheet still balances. The tutorial page shares its CSS, fonts and engine with the EWM walk.
+
 ## Both films
 
 Text on the tutorial page lives in `walk.js`. Each clip's last frame is the next clip's first frame: keep it that way or the joins will jump.

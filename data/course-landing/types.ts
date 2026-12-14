@@ -80,7 +80,7 @@ export const CONSULTANT_FAQS: LandingFaq[] = [
   {
     question: "Will I learn to analyse a BRD and write specifications?",
     answer:
-      "Yes. Every SAP track includes a Consultant Lab. You work through a sample business requirements document for your track, raise clarifying questions, decide what standard SAP can cover, and write the document your role produces: a functional specification for MM, SD and EWM, a technical specification for ABAP, or a change plan and runbook for BASIS. Your mentor reviews it against a clear checklist, and you use the same skills again in your capstone.",
+      "Yes. Every SAP track includes a Consultant Lab. You work through a sample business requirements document for your track, raise clarifying questions, decide what standard SAP can cover, and write the document your role produces: a functional specification for FICO, MM, SD and EWM, a technical specification for ABAP, or a change plan and runbook for BASIS. Your mentor reviews it against a clear checklist, and you use the same skills again in your capstone.",
   },
   {
     question: "Will I learn Jira and how SAP projects are actually run?",
