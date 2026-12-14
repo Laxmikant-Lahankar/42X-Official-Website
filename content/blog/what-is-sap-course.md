@@ -62,7 +62,7 @@ SAP has many modules. These are the ones learners ask about most:
 | SAP ABAP | Programming reports, enhancements and interfaces | Technical |
 | SAP BASIS | Installing, running and securing SAP systems | Technical |
 
-42X Academy teaches six of these: FICO, MM, SD, EWM, ABAP and BASIS. We do not teach PP. If you are unsure which suits you, our guide to [which SAP module to choose](/blog/which-sap-module-to-choose) matches modules to degrees and experience.
+42X Academy teaches six of these: FICO, MM, SD, EWM, ABAP and BASIS. We do not teach PP. If you are unsure which suits you, our guide to [which SAP module to choose](/blog/which-sap-module-to-choose) matches modules to degrees and experience. You can also take the free [SAP module finder quiz](/sap-module-finder), which compares these six for you in about 2 minutes.
 
 ## SAP course details: what you learn
 

@@ -111,17 +111,17 @@ A few practical points follow from the sources:
 - **Add the surrounding skills over time.** Fiori, BTP and API integration came up repeatedly. You do not need all of them on day one, but a plan to grow into them helps.
 - **Be wary of anyone using news like this to rush you.** A good training decision is made calmly, based on your background and goals.
 
-If you are not sure where to start, our guide on [which SAP module to choose](/blog/which-sap-module-to-choose) matches modules to degrees and experience. If you are deciding between buying-side and selling-side processes, see [SAP MM vs SAP SD](/blog/sap-mm-vs-sap-sd).
+If you are not sure where to start, our guide on [which SAP module to choose](/blog/which-sap-module-to-choose) matches modules to degrees and experience, and the free [SAP module finder quiz](/sap-module-finder) does the matching for you. If you are deciding between buying-side and selling-side processes, see [SAP MM vs SAP SD](/blog/sap-mm-vs-sap-sd).
 
 ## How 42X Academy can help
 
-We teach six SAP tracks, live online for students anywhere and in a classroom in Pune. Three of them map onto skills named in the 2026 sources: MM and EWM among the scarce modules, and ABAP for development. We do not teach FI/CO, so if finance is your path, look elsewhere for that module.
+We teach six SAP tracks, live online for students anywhere and in a classroom in Pune. Five of them map onto skills named in the 2026 sources: FICO, SD, MM and EWM among the scarce modules, and ABAP for development.
 
 - The [SAP MM course](/courses/sap-mm) covers procure-to-pay over about 16.5 weeks.
 - The [SAP EWM course](/courses/sap-ewm) covers warehouse operations, SAP's direction for warehousing in S/4HANA, over about 15.5 weeks.
 - The [SAP ABAP course](/courses/sap-abap) runs about 15 weeks, from fundamentals through enhancements, OO ABAP, BAPIs and RFCs to Fiori/UI5 and OData basics. It does not cover RAP, CDS views or ABAP Cloud. Those are sensible next steps, using SAP's free learning resources.
 
-You can compare all tracks, including SD and BASIS, on the [courses page](/courses). If you will study from another city or country, read how to [learn SAP online](/blog/learn-sap-online). If you are near Pune, see our guide to [SAP classes in Pune](/sap-course-in-pune). Our course certificate is not an SAP certification; SAP runs its own exams separately.
+You can compare all tracks, including [SAP FICO](/courses/sap-fico), SD and BASIS, on the [courses page](/courses). If you will study from another city or country, read how to [learn SAP online](/blog/learn-sap-online). If you are near Pune, see our guide to [SAP classes in Pune](/sap-course-in-pune). Our course certificate is not an SAP certification; SAP runs its own exams separately.
 
 42X Academy is an independent training provider and is not affiliated with SAP SE.
 

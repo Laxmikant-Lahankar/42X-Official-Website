@@ -99,7 +99,7 @@ For learners, that points to a practical plan: learn one module's business proce
 
 ## How 42X Academy can help
 
-We teach six SAP tracks: [FICO](/courses/sap-fico), [MM](/courses/sap-mm), [SD](/courses/sap-sd), [EWM](/courses/sap-ewm), [ABAP](/courses/sap-abap) and [BASIS](/courses/sap-basis), live online for students anywhere and in our [Pune classroom](/sap-course-in-pune). If you are not sure where to start, read [which SAP module to choose](/blog/which-sap-module-to-choose), or compare all [courses](/courses). Our course certificate is not an SAP certification; SAP runs its own exams separately.
+We teach six SAP tracks: [FICO](/courses/sap-fico), [MM](/courses/sap-mm), [SD](/courses/sap-sd), [EWM](/courses/sap-ewm), [ABAP](/courses/sap-abap) and [BASIS](/courses/sap-basis), live online for students anywhere and in our [Pune classroom](/sap-course-in-pune). If you are not sure where to start, try our free [SAP module finder](/sap-module-finder), read [which SAP module to choose](/blog/which-sap-module-to-choose), or compare all [courses](/courses). Our course certificate is not an SAP certification; SAP runs its own exams separately.
 
 42X Academy is an independent training provider and is not affiliated with SAP SE.
 

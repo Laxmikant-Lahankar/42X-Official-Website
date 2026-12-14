@@ -1,6 +1,7 @@
 import { Customsection } from "@/app/CustomSection";
 import { JsonLd } from "@/components/JsonLd";
 import ModuleFinder from "@/components/ModuleFinder";
+import ModuleFinderGuide from "@/components/ModuleFinderGuide";
 import { breadcrumbSchema, pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
@@ -26,6 +27,9 @@ export default function SapModuleFinderPage() {
           className="pointer-events-none absolute -top-32 left-1/2 h-72 w-[min(560px,100%)] -translate-x-1/2 rounded-full bg-[#1749a8]/20 blur-[120px]"
         />
         <ModuleFinder />
+      </Customsection>
+      <Customsection>
+        <ModuleFinderGuide />
       </Customsection>
     </div>
   );

@@ -47,7 +47,7 @@ The name comes from the technical foundation layer of SAP's older R/3 architectu
 
 A useful way to see the difference is to follow one problem. A sales user says an order screen is slow. An SD consultant checks whether the configuration is right. An ABAP developer checks whether custom code is inefficient. A BASIS administrator checks whether the server, database, work processes or background jobs are the bottleneck. On a real project, all three often work the same ticket.
 
-If you are still comparing BASIS with development or functional work, our guide on [which SAP module to choose](/blog/which-sap-module-to-choose) puts all six tracks side by side. If BASIS already sounds like you, the [SAP BASIS course](/courses/sap-basis) page shows how we teach it.
+If you are still comparing BASIS with development or functional work, our guide on [which SAP module to choose](/blog/which-sap-module-to-choose) puts all six tracks side by side, and our free [SAP module quiz](/sap-module-finder) shows how well BASIS matches you. If BASIS already sounds like you, the [SAP BASIS course](/courses/sap-basis) page shows how we teach it.
 
 ## SAP BASIS full form and meaning
 

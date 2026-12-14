@@ -9,6 +9,8 @@ import {
   User,
 } from "lucide-react";
 import { getAllPosts, getPost } from "@/lib/posts";
+import { BLOG_QUIZ } from "@/lib/blogQuiz";
+import QuizBanner from "@/components/QuizBanner";
 import { Customsection } from "@/app/CustomSection";
 import { BlogImage } from "@/components/blog/BlogImage";
 import { BlogShareSection } from "@/components/blog/BlogShareSection";
@@ -229,10 +231,20 @@ export default async function BlogPostPage({ params }: Props) {
                 prose-code:rounded prose-code:bg-white/10 prose-code:px-1.5 prose-code:py-0.5 prose-code:text-sm prose-code:text-blue-300 prose-code:before:content-none prose-code:after:content-none
                 prose-pre:rounded-xl prose-pre:border prose-pre:border-white/10 prose-pre:bg-[#121316]
                 prose-li:my-1 prose-li:text-white/80
+                [&_table]:block [&_table]:max-w-full [&_table]:overflow-x-auto
                 prose-img:rounded-xl prose-img:border prose-img:border-white/10
                 prose-hr:my-10 prose-hr:border-white/10"
               dangerouslySetInnerHTML={{ __html: post.html }}
             />
+
+            {/* SAP module finder quiz, with copy written for this post */}
+            {BLOG_QUIZ[post.slug] && (
+              <QuizBanner
+                {...BLOG_QUIZ[post.slug]}
+                from={`blog_${post.slug}`}
+                className="mt-14"
+              />
+            )}
 
             {/* FAQs */}
             {post.faqs.length > 0 && (

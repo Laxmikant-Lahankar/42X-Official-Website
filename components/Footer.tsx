@@ -23,6 +23,7 @@ export const Footer = () => {
     { name: "Home", href: "/" },
     { name: "Courses", href: "/courses" },
     { name: "SAP Course in Pune", href: "/sap-course-in-pune" },
+    { name: "SAP Module Finder", href: "/sap-module-finder" },
     { name: "Blogs", href: "/blog" },
     { name: "About", href: "/about" },
     { name: "FAQ", href: "/#faq" },

@@ -3,6 +3,7 @@ import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowRight, BookOpen, Calendar, Clock } from "lucide-react";
 import { getAllPosts } from "@/lib/posts";
+import QuizBanner from "@/components/QuizBanner";
 import { Customsection } from "@/app/CustomSection";
 import { BlogImage } from "@/components/blog/BlogImage";
 
@@ -60,6 +61,12 @@ export default function BlogIndex() {
       <Customsection>
         <div className="px-6 py-12 md:px-12 md:py-16">
           <div className="mx-auto max-w-5xl">
+            <QuizBanner
+              heading="Not sure which SAP module to learn?"
+              text="Match your degree, experience and interests to SAP FICO, MM, SD, EWM, ABAP or BASIS, then read the guides for your module."
+              from="blog_index"
+              className="mb-10"
+            />
             {posts.length === 0 ? (
               <div className="flex flex-col items-center justify-center rounded-2xl border border-white/10 bg-[#101114] py-16 text-center">
                 <BookOpen className="size-10 text-white/30" />

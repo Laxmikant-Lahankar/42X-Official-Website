@@ -216,7 +216,7 @@ For more on how EWM fits into a wider S/4HANA migration, see our guide to [SAP E
 
 Explain the inbound and outbound flows aloud until you can do it without notes. Then practise in a real system: create deliveries, confirm tasks on RF screens and check the results in the warehouse monitor. Hands-on practice is what makes your answers specific.
 
-If you are still deciding whether EWM is right for you, read [which SAP module to choose](/blog/which-sap-module-to-choose). If you prefer the buying side of logistics, our [SAP P2P process walkthrough](/blog/sap-p2p-process-with-tcodes) shows how purchasing feeds the warehouse.
+If you are still deciding whether EWM is right for you, read [which SAP module to choose](/blog/which-sap-module-to-choose) or see your EWM match in the free [SAP module finder](/sap-module-finder). If you prefer the buying side of logistics, our [SAP P2P process walkthrough](/blog/sap-p2p-process-with-tcodes) shows how purchasing feeds the warehouse.
 
 Our [SAP EWM course](/courses/sap-ewm) runs about 15.5 weeks across 13 modules, from EWM structure and master data through inbound, outbound, the warehouse monitor and RF framework, to advanced topics such as yard, slotting, cross-docking and kitting. Classes run live online for students anywhere and in a classroom in Pune. You can compare it with our other tracks on the [courses page](/courses), or read about [SAP classes in Pune](/sap-course-in-pune). Our course certificate is not an SAP certification; SAP runs its own exams separately.
 

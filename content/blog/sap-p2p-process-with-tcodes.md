@@ -138,7 +138,7 @@ Most P2P issues fall into a few patterns. Knowing where to look is what support 
 
 P2P touches almost every other area: MRP creates requisitions, the warehouse receives the goods, finance pays the supplier and controlling sees the costs. Sales has a mirror-image process, order-to-cash, explained in our guide to [SAP MM vs SAP SD](/blog/sap-mm-vs-sap-sd).
 
-If you are deciding which SAP area to learn, start with [which SAP module to choose](/blog/which-sap-module-to-choose). If you plan to study from another city or country, see how to [learn SAP online](/blog/learn-sap-online).
+If you are deciding which SAP area to learn, start with [which SAP module to choose](/blog/which-sap-module-to-choose), or [find out which SAP module fits you](/sap-module-finder) in about 2 minutes. If you plan to study from another city or country, see how to [learn SAP online](/blog/learn-sap-online).
 
 Preparing for interviews? Our [SAP MM interview questions](/blog/sap-mm-interview-questions) cover P2P, movement types, valuation, MRP and real scenarios.
 

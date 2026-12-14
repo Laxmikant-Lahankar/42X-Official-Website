@@ -52,7 +52,7 @@ SAP MM manages everything a company buys: requisitions, purchase orders, goods r
 | Key master data | Material master, supplier (business partner), info records, source lists | Customer (business partner), material sales views, pricing condition records |
 | Typical SAP roles | SAP MM Consultant, procurement and materials SAP roles | SAP SD Consultant, sales and order-management SAP roles |
 
-If you already know which side of the business you understand better, that is usually your answer. Both are full tracks at 42X: the [SAP MM course](/courses/sap-mm) and the [SAP SD course](/courses/sap-sd). If you are still weighing all five options, read our guide on [which SAP module to choose](/blog/which-sap-module-to-choose) first.
+If you already know which side of the business you understand better, that is usually your answer. Both are full tracks at 42X: the [SAP MM course](/courses/sap-mm) and the [SAP SD course](/courses/sap-sd). If you are still weighing all six options, read our guide on [which SAP module to choose](/blog/which-sap-module-to-choose) first.
 
 ## What SAP MM does: procure-to-pay
 
@@ -149,7 +149,7 @@ Choose the module that matches the business process you already understand. If y
 | Sales, inside sales or key accounts | SAP SD | Quotations, orders and pricing match your experience |
 | Customer service or order desk | SAP SD | Order status, deliveries and complaints are familiar ground |
 | B.Com, BBA, or MBA in marketing | SAP SD (MM also works) | Billing, pricing and receivables connect to commerce; MM suits those who like operations |
-| Undecided, or none of the above | Start with the hub guide | Compare all six tracks in [which SAP module to choose](/blog/which-sap-module-to-choose) |
+| Undecided, or none of the above | Start with the hub guide | Compare all six tracks in [which SAP module to choose](/blog/which-sap-module-to-choose), or take the [SAP module quiz](/sap-module-finder) |
 
 If you enjoy logistics but want to go deeper than stock and purchasing, also look at warehouse management. If you would rather write code, functional modules may not be the right starting point at all.
 

@@ -139,7 +139,7 @@ export default async function SapCourseInPunePage() {
                   href="/sap-module-finder"
                   className="text-blue-400 underline underline-offset-4 hover:text-blue-300"
                 >
-                  60-second SAP module finder
+                  2-minute SAP module finder
                 </Link>
                 .
               </p>

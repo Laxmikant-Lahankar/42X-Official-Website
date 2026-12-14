@@ -114,7 +114,7 @@ We teach six SAP tracks, live online for students anywhere and in a classroom in
 - The [SAP BASIS course](/courses/sap-basis) (about 14 weeks) for system administration, patching and security.
 - The [SAP ABAP course](/courses/sap-abap) (about 15 weeks) for development.
 
-We also teach [SAP SD](/courses/sap-sd). We do not teach FI/CO. Not sure which track suits you? Start with [which SAP module to choose](/blog/which-sap-module-to-choose), or compare all [courses](/courses). Our course certificate is not an SAP certification; SAP runs its own exams separately.
+We also teach [SAP SD](/courses/sap-sd) and [SAP FICO](/courses/sap-fico). Not sure which track suits you? [Find your SAP module](/sap-module-finder) with our free quiz, start with [which SAP module to choose](/blog/which-sap-module-to-choose), or compare all [courses](/courses). Our course certificate is not an SAP certification; SAP runs its own exams separately.
 
 42X Academy is an independent training provider and is not affiliated with SAP SE.
 

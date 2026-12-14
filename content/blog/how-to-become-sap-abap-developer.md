@@ -51,7 +51,7 @@ ABAP (Advanced Business Application Programming) is SAP's own programming langua
 
 Here is a realistic defect, taken from our capstone. A custom report times out in the QA system. You run an SQL trace (transaction ST05) and find the root cause: a database SELECT inside a loop, hitting the database thousands of times instead of once. You rewrite the query, the report runs in seconds, and the fix goes through code review. Most ABAP jobs involve problems like this.
 
-If you are still deciding between development, administration and functional work, start with our guide on [which SAP module to choose](/blog/which-sap-module-to-choose). If you already know you want to code, keep reading. Our [SAP ABAP course](/courses/sap-abap) follows the same roadmap as stages 1 to 7 below.
+If you are still deciding between development, administration and functional work, start with our guide on [which SAP module to choose](/blog/which-sap-module-to-choose), or take the free [SAP module finder quiz](/sap-module-finder) to see how ABAP scores for you. If you already know you want to code, keep reading. Our [SAP ABAP course](/courses/sap-abap) follows the same roadmap as stages 1 to 7 below.
 
 ## Do you need a programming background?
 
@@ -164,7 +164,7 @@ Choose ABAP if you enjoy writing code and solving logic problems. Choose a funct
 | Typical ticket | "Report times out" | "Order blocked on credit" | "Background job chain failed overnight" |
 | Suits | Programmers, logical thinkers | Commerce, supply chain, sales backgrounds | Sysadmins, infra and support engineers |
 
-If administration sounds closer to you, read [what is SAP BASIS](/blog/what-is-sap-basis) or look at the [SAP BASIS course](/courses/sap-basis). For the full comparison across all five tracks, see [which SAP module to choose](/blog/which-sap-module-to-choose).
+If administration sounds closer to you, read [what is SAP BASIS](/blog/what-is-sap-basis) or look at the [SAP BASIS course](/courses/sap-basis). For the full comparison across all six tracks, see [which SAP module to choose](/blog/which-sap-module-to-choose).
 
 On careers, we are not quoting salary figures. Pay varies widely by country, company and experience, and the numbers circulating online rarely show a source. Common entry points include SAP ABAP Developer, SAP Technical Consultant, SAP Data Migration Developer and SAP Integration Developer roles. Progress comes from project exposure, not from the certificate alone.
 

@@ -142,7 +142,7 @@ Most bad module choices come from the same few mistakes: following hype or salar
 
 Answer three quick questions honestly. Do you enjoy writing code? Do you prefer working on business processes or on systems? Which industry or function do you already know? Your answers point to a module family, and then to a specific module. Use this as a starting point for a conversation, not a final verdict.
 
-Prefer to tap through it? Take our free [60-second SAP module finder quiz](/sap-module-finder). It asks about your background, experience and what you enjoy, then shows how each of the six modules matches you.
+Prefer to tap through it? Take our free [2-minute SAP module finder quiz](/sap-module-finder). It asks about your background, experience and what you enjoy, then shows how each of the six modules matches you.
 
 **1. Do you enjoy writing code?**
 

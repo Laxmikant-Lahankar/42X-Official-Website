@@ -11,6 +11,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { SceneThumb } from "@/components/courses/SceneThumb";
 import type { SceneId } from "@/components/courses/landing/scenes/types";
 import { COURSES } from "@/data/courses";
+import QuizBanner from "@/components/QuizBanner";
 
 // Each card shows a live, animated version of its course scene.
 const SAP_SCENES: Record<string, SceneId> = {
@@ -170,6 +171,12 @@ export default function CoursesPage() {
               </span>
             </Link>
           </div>
+          <QuizBanner
+            heading="Which SAP course should you take?"
+            text="Compare SAP FICO, MM, SD, EWM, ABAP and BASIS against your own background and interests, and see your best-fit module."
+            from="courses_page"
+            className="mt-8"
+          />
         </div>
       </Customsection>
 

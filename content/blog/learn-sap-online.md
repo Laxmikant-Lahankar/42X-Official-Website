@@ -49,7 +49,7 @@ SAP's own training uses similar labels. On its [course booking FAQ](https://lear
 - **Classroom.** The same live teaching, in a physical room with the trainer and other learners.
 - **Self-paced e-learning.** Recorded videos, reading and exercises you work through alone. [SAP Learning](https://learning.sap.com/), SAP's official portal, offers learning journeys you can study at your own pace.
 
-If you have not yet picked a module, read our guide on [which SAP module to choose](/blog/which-sap-module-to-choose) first. Format is the second decision; the module is the first.
+If you have not yet picked a module, read our guide on [which SAP module to choose](/blog/which-sap-module-to-choose) first, or take the 2-minute [SAP module quiz](/sap-module-finder). Format is the second decision; the module is the first.
 
 ## Live online vs classroom vs self-paced: a comparison
 

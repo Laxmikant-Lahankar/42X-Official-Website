@@ -113,7 +113,7 @@ The SAP–Claude partnership shifts which skills matter. If you are starting now
 2. **Hands-on SAP practice.** Configuration, master data and real transactions. Theory alone will not set you apart.
 3. **S/4HANA.** Many companies are moving to S/4HANA as [SAP ECC mainstream maintenance ends in 2027](/blog/sap-ecc-end-of-support-2027), and SAP's newest AI features are built for it.
 4. **Working with AI.** Use AI tools to write specs, test cases and code faster, and always check the result. Learn the basics of Joule and how AI agents connect to systems through MCP.
-5. **One clear track.** Pick a module that fits your background (MM, SD, EWM, ABAP or BASIS) using our guide on [which SAP module to choose](/blog/which-sap-module-to-choose), then compare the [42X SAP courses](/courses).
+5. **One clear track.** Pick a module that fits your background (FICO, MM, SD, EWM, ABAP or BASIS) using our guide on [which SAP module to choose](/blog/which-sap-module-to-choose) or the free [SAP module finder quiz](/sap-module-finder), then compare the [42X SAP courses](/courses).
 
 New to SAP? Start with [what an SAP course is and how to choose one](/blog/what-is-sap-course).
 
