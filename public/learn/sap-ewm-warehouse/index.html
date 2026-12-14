@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SAP EWM Warehouse Walk: Build the Blueprint | 42X Academy</title>
+<meta name="description" content="Scroll through a 3D warehouse and build its SAP EWM structure: warehouse number, doors, staging, work center, storage types, bins and activity areas.">
+<link rel="canonical" href="https://42xacademy.com/learn/sap-ewm-warehouse">
+<meta property="og:title" content="Walk the warehouse. Build the SAP EWM blueprint.">
+<meta property="og:description" content="A short scroll-through tutorial from 42X Academy.">
+<meta property="og:image" content="https://42xacademy.com/learn/sap-ewm-warehouse/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#081633">
+<link rel="icon" href="/favicon.ico">
+<link rel="preload" href="/learn/sap-ewm-warehouse/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/learn/sap-ewm-warehouse/walk.css">
+</head>
+<body>
+<h1 class="sr">SAP EWM warehouse walk: build the blueprint</h1>
+<a class="skip" href="#blueprint">Skip the walk, go to the blueprint table</a>
+
+<a class="logo" href="/" aria-label="42X Academy home"><img src="/logo-42x.png" alt="" width="365" height="152"></a>
+
+<nav class="bp" aria-label="Blueprint components">
+  <p class="bp__head"><span>Blueprint</span><b id="bp-count">0 / 7</b></p>
+  <ol id="bp-list"></ol>
+</nav>
+
+<main>
+  <div id="world"></div>
+
+  <section class="after" id="blueprint" tabindex="-1">
+    <div class="wrap">
+      <h2>Your blueprint on one page</h2>
+      <p class="lead">These are the structure decisions you walked past, in order. Take the questions into your first warehouse workshop.</p>
+      <table>
+        <thead><tr><th scope="col">Component</th><th scope="col">In our warehouse</th><th scope="col">Ask the business</th><th scope="col">Where it lives in SAP</th></tr></thead>
+        <tbody id="bp-rows"></tbody>
+      </table>
+      <p class="note">Codes such as 42X1 and 0010 are examples made up for this walk. Menu paths and app names can differ by EWM release.</p>
+      <div class="next">
+        <div><h3>Now build it in a real system</h3><p>In the SAP EWM course you configure this structure yourself, then run goods through it from receipt to issue.</p></div>
+        <div class="next__btns"><a class="btn btn--main" href="/contact?intent=demo&amp;src=ewm-warehouse-walk">Book a free session</a><a class="btn" href="/courses/sap-ewm">View the SAP EWM course</a></div>
+      </div>
+      <p class="again"><a href="#world" id="again">Walk the warehouse again</a></p>
+    </div>
+  </section>
+</main>
+
+<script src="/learn/sap-ewm-warehouse/scrub-engine.js"></script>
+<script src="/learn/sap-ewm-warehouse/walk.js"></script>
+</body>
+</html>

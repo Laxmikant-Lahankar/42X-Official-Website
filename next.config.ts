@@ -21,6 +21,11 @@ const nextConfig: NextConfig = {
       { source: "/admin", destination: "/admin/index.html" },
       // Internal tool: unlisted (not in nav or sitemap) and noindex.
       { source: "/email-signature", destination: "/tools/email-signature.html" },
+      // Scroll-through SAP EWM tutorial: static page, see public/learn/.
+      {
+        source: "/learn/sap-ewm-warehouse",
+        destination: "/learn/sap-ewm-warehouse/index.html",
+      },
     ];
   },
   async redirects() {

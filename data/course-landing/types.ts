@@ -21,6 +21,13 @@ export type CourseLanding = {
   /** Fact-strip override when a course has several projects instead of one capstone. */
   projects?: { count: string; label: string };
   scene: SceneId;
+  /** Scroll-driven film hero (components/courses/landing/WarehouseWalk). Six beats, one per clip after the opening. */
+  walk?: {
+    base: string;
+    beats: { title: string; body: string; module: string }[];
+    /** Free lesson linked under the career roles. */
+    lesson?: { text: string; label: string; href: string };
+  };
   /** Blog post slugs shown as "Guides for this course" (internal links). */
   reading?: string[];
   /** IT roles around the illustration (max 6; order = left col, right col). */

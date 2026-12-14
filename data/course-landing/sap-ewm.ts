@@ -9,6 +9,47 @@ export const SAP_EWM_LANDING: CourseLanding = {
   totalWeeks: "~15.5",
   reading: ["sap-wm-vs-ewm", "which-sap-module-to-choose", "learn-sap-online"],
   scene: "warehouse",
+  walk: {
+    base: "/walks/sap-ewm",
+    // Facts come from the modules, highlights and capstone in data/courses.ts.
+    beats: [
+      {
+        title: "Bring the goods in",
+        body: "Set up goods receipt, unloading and putaway, then run a delivery through every step you configured.",
+        module: "Inbound processing, 1.5 weeks",
+      },
+      {
+        title: "Practise in a real SAP system",
+        body: "Split mixed pallets, pack handling units and test each process yourself. You get 3 months of system access.",
+        module: "Hands-on through the course",
+      },
+      {
+        title: "Decide where everything goes",
+        body: "Design storage types, sections and bins, and choose the rules that send each product to the right place.",
+        module: "EWM structure and master data, 1.5 weeks",
+      },
+      {
+        title: "Find out why a task is stuck",
+        body: "Read queues and logs, trace how a warehouse task was created, and hand the ABAP developer a clear case.",
+        module: "ABAP debugging for EWM, 1 week",
+      },
+      {
+        title: "Keep the floor moving",
+        body: "Set up the RF screens, queues and resources that tell each forklift driver what to do next.",
+        module: "Warehouse monitor and RF, 1 week",
+      },
+      {
+        title: "Then run the whole warehouse",
+        body: "Your capstone goes from inbound to outbound in three Jira sprints, with your mentor acting as the client.",
+        module: "Capstone project",
+      },
+    ],
+    lesson: {
+      text: "New to EWM? Start with a free 3D lesson on how a warehouse is structured in SAP.",
+      label: "Walk the warehouse blueprint",
+      href: "/learn/sap-ewm-warehouse",
+    },
+  },
   roles: [
     { title: "SAP EWM Consultant", station: "racks" },
     { title: "Warehouse Functional Consultant", station: "dock" },

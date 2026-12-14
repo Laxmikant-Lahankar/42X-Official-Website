@@ -16,6 +16,7 @@ import {
   TrackedLink,
 } from "./motion";
 import { RoleScene } from "./RoleScene";
+import { WarehouseWalk } from "./WarehouseWalk";
 import { SceneThumb } from "@/components/courses/SceneThumb";
 import type { SceneId } from "./scenes/types";
 import Link from "next/link";
@@ -86,6 +87,54 @@ export function CourseLanding({
   const withSrc = (base: string, src: string) =>
     `${base}${base.includes("?") ? "&" : "?"}src=${src}`;
 
+  const heroButtons = (
+    <>
+      <TrackedLink
+        event="hero-free-session"
+        href={withSrc(href.session, "ewm-hero")}
+        className={BTN_PRIMARY}
+      >
+        Book a free session <span aria-hidden="true">→</span>
+      </TrackedLink>
+      <TrackedLink
+        event="hero-syllabus"
+        href="#syllabus"
+        className={BTN_SECONDARY}
+      >
+        View syllabus
+      </TrackedLink>
+    </>
+  );
+  const facts = (
+    <dl className="relative mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-3xl border border-white/10 bg-white/10 md:grid-cols-4">
+      {[
+        { value: <>{copy.totalWeeks} weeks</>, label: "Duration" },
+        {
+          value: <CountUp to={course.modules.length} />,
+          label: "Modules",
+        },
+        {
+          value: <>{copy.projects?.count ?? "1"}</>,
+          label: copy.projects?.label ?? "Capstone project",
+        },
+        { value: <>1-on-1</>, label: "Mentorship" },
+      ].map((f, i) => (
+        <FadeIn
+          key={f.label}
+          delay={0.05 * i}
+          y={12}
+          className="bg-[#07070d] p-5 text-center sm:p-6"
+        >
+          <dt className="sr-only">{f.label}</dt>
+          <dd className="font-[family-name:var(--font-montserrat)] text-2xl font-bold text-white sm:text-3xl">
+            {f.value}
+          </dd>
+          <dd className="mt-1 text-sm text-[#94A3B8]">{f.label}</dd>
+        </FadeIn>
+      ))}
+    </dl>
+  );
+
   return (
     <LandingMotion>
       <div
@@ -93,7 +142,93 @@ export function CourseLanding({
       >
         <JsonLd data={faqSchema(copy.faqs)} />
 
-        {/* ───────── HERO: headline + warehouse scene ───────── */}
+        {copy.walk ? (
+          <>
+            {/* ───────── HERO: scroll-driven film ───────── */}
+            <WarehouseWalk
+              base={copy.walk.base}
+              hero={
+                <>
+                  <h1 className="font-[family-name:var(--font-montserrat)] text-[34px] font-bold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-[56px]">
+                    {course.title} Course
+                    <span className={`mt-2 block ${GRADIENT_TEXT}`}>
+                      {copy.headlineAccent}
+                    </span>
+                  </h1>
+                  <p className="mt-4 max-w-[46ch] text-base leading-relaxed text-white/85 sm:text-[17px]">
+                    {copy.lede}
+                  </p>
+                  <p className="mt-3 text-[15px] font-medium text-[#C8B8FF]">
+                    {copy.eyebrow}
+                  </p>
+                  <div className="mt-6 flex flex-col gap-3 min-[420px]:flex-row">
+                    {heroButtons}
+                  </div>
+                </>
+              }
+              beats={copy.walk.beats.map((b, i, all) => (
+                <div key={b.title}>
+                  <h2 className={H2}>{b.title}</h2>
+                  <p className="mt-4 max-w-[44ch] text-[17px] leading-relaxed text-white/85">
+                    {b.body}
+                  </p>
+                  <p className="mt-4 text-[15px] font-medium text-[#7fdcff]">
+                    {b.module}
+                  </p>
+                  {i === all.length - 1 && (
+                    <div className="mt-7 flex flex-col gap-3 min-[420px]:flex-row">
+                      <TrackedLink
+                        event="walk-free-session"
+                        href={withSrc(href.session, "ewm-walk-end")}
+                        className={BTN_PRIMARY}
+                      >
+                        Book a free session
+                      </TrackedLink>
+                      <TrackedLink
+                        event="walk-syllabus"
+                        href="#syllabus"
+                        className={BTN_SECONDARY}
+                      >
+                        View syllabus
+                      </TrackedLink>
+                    </div>
+                  )}
+                </div>
+              ))}
+            />
+            <Section>
+              <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
+                <h2 className={`${H2} text-balance`}>Jobs that run on {course.title}</h2>
+                <div>
+                  <ul className="grid gap-x-8 sm:grid-cols-2">
+                    {copy.roles.map((role) => (
+                      <li
+                        key={role.title}
+                        className="border-b border-white/12 py-4 text-[17px] text-white"
+                      >
+                        {role.title}
+                      </li>
+                    ))}
+                  </ul>
+                  {copy.walk.lesson && (
+                    <p className="mt-8 max-w-[60ch] text-[15px] leading-relaxed text-white/75">
+                      {copy.walk.lesson.text}{" "}
+                      {/* Static page outside the app router, so a plain link. */}
+                      <a
+                        href={copy.walk.lesson.href}
+                        className="font-medium text-white underline decoration-[#00B4FF]/60 underline-offset-4 hover:decoration-[#00E5FF]"
+                      >
+                        {copy.walk.lesson.label}
+                      </a>
+                    </p>
+                  )}
+                </div>
+              </div>
+              {facts}
+            </Section>
+          </>
+        ) : (
+        /* ───────── HERO: headline + course scene ───────── */
         <Customsection>
           <div className="relative overflow-hidden px-5 pb-14 pt-12 sm:px-8 md:px-12 md:pb-20 md:pt-16">
             <div
@@ -122,20 +257,7 @@ export function CourseLanding({
                 {copy.lede}
               </p>
               <div className="animate-fade-up mt-8 flex flex-col justify-center gap-3 [animation-delay:240ms] sm:flex-row">
-                <TrackedLink
-                  event="hero-free-session"
-                  href={withSrc(href.session, "ewm-hero")}
-                  className={BTN_PRIMARY}
-                >
-                  Book a free session <span aria-hidden="true">→</span>
-                </TrackedLink>
-                <TrackedLink
-                  event="hero-syllabus"
-                  href="#syllabus"
-                  className={BTN_SECONDARY}
-                >
-                  View syllabus
-                </TrackedLink>
+                {heroButtons}
               </div>
             </div>
 
@@ -151,35 +273,10 @@ export function CourseLanding({
             </div>
 
             {/* Fact strip */}
-            <dl className="relative mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-3xl border border-white/10 bg-white/10 md:grid-cols-4">
-              {[
-                { value: <>{copy.totalWeeks} weeks</>, label: "Duration" },
-                {
-                  value: <CountUp to={course.modules.length} />,
-                  label: "Modules",
-                },
-                {
-                  value: <>{copy.projects?.count ?? "1"}</>,
-                  label: copy.projects?.label ?? "Capstone project",
-                },
-                { value: <>1-on-1</>, label: "Mentorship" },
-              ].map((f, i) => (
-                <FadeIn
-                  key={f.label}
-                  delay={0.05 * i}
-                  y={12}
-                  className="bg-[#07070d] p-5 text-center sm:p-6"
-                >
-                  <dt className="sr-only">{f.label}</dt>
-                  <dd className="font-[family-name:var(--font-montserrat)] text-2xl font-bold text-white sm:text-3xl">
-                    {f.value}
-                  </dd>
-                  <dd className="mt-1 text-sm text-[#94A3B8]">{f.label}</dd>
-                </FadeIn>
-              ))}
-            </dl>
+            {facts}
           </div>
         </Customsection>
+        )}
 
         {/* ───────── ROADMAP + SYLLABUS ───────── */}
         <Section id="syllabus">
